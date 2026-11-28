@@ -31,7 +31,7 @@ l'historique, ajouter en bas de « Historique ».
 
 ## File de tâches (prendre la première non cochée)
 
-- [ ] [EN COURS (début 2026-11-28T15:42Z, routine VM : 8 tâches, 4 en parallèle, map → polir → modes)] **DEMANDE VM n° 12 (session locale, 2026-11-28 ~15:45Z) : modèle final η ≡ 0 sur 2022** (spec §8.126, critères figés AVANT lecture ; le Mac a été arrêté sur cette étape, aucun résultat lu). Variante `cercle_ra_fid_sigdyn30_eta0`, même séquence que P4c 2022 (§8.87-8.89) : `map_screen --election 2022 --inits 6 --pas 20000 --decroissant --lse-officiel`, puis `polir` (`JAX_ENABLE_X64=1`, `--n 6 --lse-officiel`), puis `modes` (`--n 6 --lse-officiel`), avec `PRES2027_B_QUAD=100 PRES2027_N_CHAINES=6`, sur 8 tâches (au plus 4 en parallèle) :
+- [x] [FAIT VM 28/11 ~21:25Z, §8.126 « Résultat 2022 » : 2022 EN ÉCHEC — MAE V2 5,01 > 3,59 (Macron – Pécresse +17,3 ; les 3 autres paires ≤ 1,2) ; V1-LOHO 9,63 ≤ 14 ✓ ; σ_LP/σ_M 1,29 ✓ ; |z_pos| finalistes à identifier (indice 11 à −3,0/−3,5) ; JSON committés] **DEMANDE VM n° 12 (session locale, 2026-11-28 ~15:45Z) : modèle final η ≡ 0 sur 2022** (spec §8.126, critères figés AVANT lecture ; le Mac a été arrêté sur cette étape, aucun résultat lu). Variante `cercle_ra_fid_sigdyn30_eta0`, même séquence que P4c 2022 (§8.87-8.89) : `map_screen --election 2022 --inits 6 --pas 20000 --decroissant --lse-officiel`, puis `polir` (`JAX_ENABLE_X64=1`, `--n 6 --lse-officiel`), puis `modes` (`--n 6 --lse-officiel`), avec `PRES2027_B_QUAD=100 PRES2027_N_CHAINES=6`, sur 8 tâches (au plus 4 en parallèle) :
   - données complètes (lecture `modes` sans option) ;
   - 4 V2 avec `PRES2027_SANS_PAIRE` = « Emmanuel Macron|Eric Zemmour », « Emmanuel Macron|Marine Le Pen », « Emmanuel Macron|Jean-Luc Mélenchon », « Emmanuel Macron|Valérie Pécresse » (stem `..._v2sans_<alnum>`, lecture `--v2-paire --sans-criteres`) ;
   - 3 V1-LOHO avec `PRES2027_SANS_HYP` = « Macron – Zemmour », « Mélenchon – Macron », « Macron – Pécresse » (stem `..._sans_<alnum>`, lecture `--v1-modes --sans-criteres`).
@@ -1083,6 +1083,8 @@ Résultats : `model/backtest/results/*.json` (committés).
 
 ## Arbitrages ouverts (pour l'utilisateur — ne pas trancher seul)
 
+- ARBITRAGE À TRANCHER (§8.126, résultat 2022, 28/11 ~21:30Z) : η ≡ 0 échoue au critère V2 2022 figé (5,01 > 3,59), à cause du seul duel Macron – Pécresse (+17,3), tout en améliorant les 3 autres duels et V1-LOHO. Garder η hiérarchique (historique) ou η ≡ 0 (2027 + parcimonie), ou tester une valence limitée aux candidats à faible notoriété ?
+
 - ARBITRAGE À TRANCHER (revue routine 28/11 ~08:15Z, point 3) : la comparaison décisive cercle contre segment est-elle « à η égal » (critère strict ÉCHOUE, 8/13) ou « chaque géométrie dans sa configuration retenue » (9/13, règle posée après lecture) ? Et faut-il retirer η en production (`ETA_HIER_T2`) avant les backtests 2017/2022 du modèle final ?
 
 - ARBITRAGE À TRANCHER (revue routine 23/11 20:15Z) : V2 2022 = développement ; confirmation par V2 en paire retirée sur 2027 (11 paires) et 2017, avec témoin de régression T1.
@@ -1213,6 +1215,7 @@ conservé pour l'historique.
 
 ## Historique
 
+- 2026-11-28 21:30Z (routine) : DEMANDE VM n° 12 faite — η ≡ 0 ÉCHOUE au critère V2 2022 (MAE 5,01 > 3,59, porté par Macron – Pécresse +17,3) ; V1-LOHO et σ_LP/σ_M tenus ; verdict §8.126 : η ≡ 0 non confirmé, ARBITRAGE.
 - 2026-11-28 15:42Z (routine) : DEMANDE VM n° 12 lancée (cercle_ra_fid_sigdyn30_eta0, 2022 : complet + 4 V2 + 3 V1-LOHO, 4 en parallèle).
 - 2026-11-28 15:05Z (routine) : DEMANDE VM n° 11 faite (~22 min) — η ≡ 0 tient les 3 critères 2017 (T1 1,87 ; V2 Fillon – Le Pen 5,2 ; σ_LP/σ_M 0,86) ; stabilité faible (2/6, V2 1/6) ; 2022 attend le Mac.
 - 2026-11-28 14:36Z (routine) : DEMANDE VM n° 11 lancée (cercle_ra_fid_sigdyn30_eta0, 2017, complet + V2 Fillon – Le Pen).

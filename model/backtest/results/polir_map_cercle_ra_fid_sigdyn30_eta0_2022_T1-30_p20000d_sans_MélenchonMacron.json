@@ -1,0 +1,84 @@
+{
+ "spec": "§8.79",
+ "variante": "cercle_ra_fid_sigdyn30_eta0",
+ "stem": "map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d_sans_MélenchonMacron",
+ "x64": true,
+ "env": {
+  "PRES2027_SANS_PAIRE": null,
+  "PRES2027_SANS_HYP": "Mélenchon – Macron",
+  "PRES2027_ARC_FIXE": null
+ },
+ "inits": [
+  {
+   "init": 0,
+   "U_adam": -12483.93,
+   "U_poli": -12483.93,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0032129098499987137,
+   "iterations": 181,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 1,
+   "U_adam": -12474.85,
+   "U_poli": -12474.87,
+   "delta_U": 0.03,
+   "norme_gradient": 0.0026789583414891715,
+   "iterations": 404,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 2,
+   "U_adam": -12474.87,
+   "U_poli": -12474.87,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0026321151762870396,
+   "iterations": 27,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 3,
+   "U_adam": -12474.87,
+   "U_poli": -12474.87,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0021430453628145585,
+   "iterations": 40,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 4,
+   "U_adam": -12474.87,
+   "U_poli": -12474.87,
+   "delta_U": 0.0,
+   "norme_gradient": 0.002942907167384307,
+   "iterations": 641,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 5,
+   "U_adam": -12483.93,
+   "U_poli": -12483.93,
+   "delta_U": 0.0,
+   "norme_gradient": 0.002581608473725444,
+   "iterations": 132,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  }
+ ],
+ "meilleur": 0,
+ "a_1_nat": [
+  0,
+  5
+ ]
+}

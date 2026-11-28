@@ -6421,6 +6421,27 @@ Rapportés, sans seuil : Mélenchon 2017, le mode retenu et son nombre d'inits, 
 
 JSON : `results/{polir,modes,points}_map_cercle_ra_fid_sigdyn30_eta0_2017_T1-30_p20000d*.json`, `results/v2paire_…_v2sans_FrançoisFillonMarineLePen_poli.json`. Le verdict d'ensemble attend 2022 (Mac).
 
+**Résultat 2022 (VM, DEMANDE n° 12, 28/11 ~21:25Z ; critères ci-dessus, lus tels quels).** Même protocole que 2017 (6 inits, MAP 20 000 pas `--decroissant`, polissage float64, `--lse-officiel`, B = 100). Les 3 V1-LOHO Mélenchon – Macron et Macron – Pécresse ont été relancés de zéro après un redémarrage du conteneur (~19:45Z) ; le V1-LOHO Macron – Zemmour n'a refait que polir et modes.
+
+| Critère 2022 | Seuil | P4c (rappel, mêmes lecteurs) | η ≡ 0 | Verdict |
+|---|---|---|---|---|
+| MAE V2 sur 4 paires (mode retenu par lp) | ≤ 3,59 | 3,09 | **5,01** | **✗** |
+| V1-LOHO (moyenne des `mae_partages`, 3 hypothèses) | ≤ 14,0 | 13,02 | 9,63 | ✓ |
+| σ_LP/σ_M (données complètes, mode dominant) | < 1,5 | 1,27 | 1,29 | ✓ |
+| \|z_pos\| des finalistes | ≤ 3 | — | non tranché ici (voir ci-dessous) | ? |
+
+Détail V2 (écart modèle − observé, mode retenu) : Macron – Zemmour −1,2 (P4c +6,2) ; Macron – Mélenchon +0,7 (−0,4) ; Macron – Le Pen −0,9 (+4,2) ; **Macron – Pécresse +17,3** (+1,6 ; observé 59,2, modèle 76,5, un seul mode sur 6 inits). η ≡ 0 améliore nettement les trois duels « Macron contre X » sondés en masse et rate Pécresse ; le MAE tient à ce seul duel (sans lui : 0,9 contre 3,6).
+
+Détail V1-LOHO (`mae_partages`) : Macron – Pécresse 6,2 (P4c 23,5) ; Macron – Zemmour 10,8 (5,5) ; Mélenchon – Macron 11,9 (10,1).
+
+**|z_pos| :** le lecteur ne nomme pas les candidats ; sur tous les candidats, au meilleur point, max |z_pos| = 3,1 (complet), 3,0 à 3,5 (V2), toujours au même indice (11) ; 2,8-3,0 à l'indice 2. À identifier par la session locale (Procuste et noms) : si l'indice 11 est un finaliste, le critère échoue aussi.
+
+Rapportés sans seuil : mode dominant 3/6 en données complètes (U = −12 644,0 ; les 3 autres à −12 633,4) ; ΔU contre P4c −12 644,0 contre −12 805,7 (priors différents, indicatif) ; arc 3,13 rad (complet), 1,9 à 3,9 selon la paire retirée ; T1 MAE 3,03 (P4c 3,04).
+
+**Verdict (règle figée ci-dessus) : 2022 en échec ⇒ η ≡ 0 n'est PAS confirmé sur l'historique.** Le modèle final redevient une question ouverte (2027 contre l'historique) : ARBITRAGE. 2017 tenu (résultat précédent).
+
+JSON : `results/{polir,modes,points,v2paire,v1loho}_map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d*.json`.
+
 ## 9. Audit Codex (d7b1575, 7dcb84a) — résumé
 
 Détails : note de session `recherche-t2-01-audit-codex.md`.
