@@ -1,0 +1,84 @@
+{
+ "spec": "§8.79",
+ "variante": "cercle_ra_fid_sigdyn30_eta0",
+ "stem": "map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d_v2sans_EmmanuelMacronMarineLePen",
+ "x64": true,
+ "env": {
+  "PRES2027_SANS_PAIRE": "Emmanuel Macron|Marine Le Pen",
+  "PRES2027_SANS_HYP": null,
+  "PRES2027_ARC_FIXE": null
+ },
+ "inits": [
+  {
+   "init": 0,
+   "U_adam": -11967.1,
+   "U_poli": -11967.1,
+   "delta_U": 0.0,
+   "norme_gradient": 0.002446129189620711,
+   "iterations": 158,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 1,
+   "U_adam": -11955.97,
+   "U_poli": -11956.02,
+   "delta_U": 0.05,
+   "norme_gradient": 0.003305393977493837,
+   "iterations": 815,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 2,
+   "U_adam": -11956.02,
+   "U_poli": -11956.02,
+   "delta_U": 0.0,
+   "norme_gradient": 0.003975379313211922,
+   "iterations": 32,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 3,
+   "U_adam": -11956.02,
+   "U_poli": -11956.02,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0022115630173489367,
+   "iterations": 180,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 4,
+   "U_adam": -11955.47,
+   "U_poli": -11956.02,
+   "delta_U": 0.55,
+   "norme_gradient": 0.0029547248935143343,
+   "iterations": 1106,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 5,
+   "U_adam": -11967.1,
+   "U_poli": -11967.1,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0023182476240078136,
+   "iterations": 32,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  }
+ ],
+ "meilleur": 0,
+ "a_1_nat": [
+  0,
+  5
+ ]
+}
