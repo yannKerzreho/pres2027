@@ -1,0 +1,408 @@
+{
+ "spec": "spec_second_tour §8.50-8.51",
+ "variante": "cercle_ra_fid_sigdyn30_eta0",
+ "stem": "map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d_sans_MacronZemmour_poli",
+ "election": 2022,
+ "coupure": "T1-30",
+ "B_quad": 100,
+ "chaines": [
+  {
+   "chaine": 0,
+   "lp": 12122.0,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     61.4,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     68.2,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.1,
+     87.5
+    ],
+    "Éric Zemmour": [
+     18.7,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     41.8,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.5,
+     29.9
+    ],
+    "Yannick Jadot": [
+     37.0,
+     33.3
+    ],
+    "Éric Zemmour": [
+     16.4,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.1768,
+   "sigma_lp_sur_macron": 1.329,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.022,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  },
+  {
+   "chaine": 1,
+   "lp": 12101.0,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     62.6,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     68.5,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.2,
+     87.5
+    ],
+    "Éric Zemmour": [
+     19.5,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     42.8,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.6,
+     29.9
+    ],
+    "Yannick Jadot": [
+     37.0,
+     33.3
+    ],
+    "Éric Zemmour": [
+     16.9,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.165,
+   "sigma_lp_sur_macron": 1.197,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.017,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  },
+  {
+   "chaine": 2,
+   "lp": 12101.3,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     61.9,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     68.3,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.1,
+     87.5
+    ],
+    "Éric Zemmour": [
+     19.0,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     42.7,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.6,
+     29.9
+    ],
+    "Yannick Jadot": [
+     37.1,
+     33.3
+    ],
+    "Éric Zemmour": [
+     16.8,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.1738,
+   "sigma_lp_sur_macron": 1.263,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.017,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  },
+  {
+   "chaine": 3,
+   "lp": 12102.0,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     63.8,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     69.3,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.3,
+     87.5
+    ],
+    "Éric Zemmour": [
+     20.6,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     42.8,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.6,
+     29.9
+    ],
+    "Yannick Jadot": [
+     36.6,
+     33.3
+    ],
+    "Éric Zemmour": [
+     17.0,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.1313,
+   "sigma_lp_sur_macron": 1.078,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.022,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  },
+  {
+   "chaine": 4,
+   "lp": 12102.0,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     63.8,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     69.3,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.3,
+     87.5
+    ],
+    "Éric Zemmour": [
+     20.6,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     42.8,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.6,
+     29.9
+    ],
+    "Yannick Jadot": [
+     36.6,
+     33.3
+    ],
+    "Éric Zemmour": [
+     17.0,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.1313,
+   "sigma_lp_sur_macron": 1.078,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.022,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  },
+  {
+   "chaine": 5,
+   "lp": 12122.0,
+   "partages": {
+    "Jean-Luc Mélenchon": [
+     61.4,
+     63.0
+    ],
+    "Valérie Pécresse": [
+     68.2,
+     65.0
+    ],
+    "Yannick Jadot": [
+     87.1,
+     87.5
+    ],
+    "Éric Zemmour": [
+     18.7,
+     9.4
+    ]
+   },
+   "aucun": {
+    "Jean-Luc Mélenchon": [
+     41.8,
+     43.6
+    ],
+    "Valérie Pécresse": [
+     15.5,
+     29.9
+    ],
+    "Yannick Jadot": [
+     37.0,
+     33.3
+    ],
+    "Éric Zemmour": [
+     16.4,
+     12.7
+    ]
+   },
+   "sigma_melenchon": 0.1768,
+   "sigma_lp_sur_macron": 1.329,
+   "nu": null,
+   "log_nu_sd": null,
+   "nu_q95": null,
+   "t1_mae": 3.022,
+   "t1_couv": "0/12",
+   "monotonie_gauche": NaN
+  }
+ ],
+ "partition": {
+  "dominant": [
+   0,
+   5
+  ],
+  "autres": [
+   [
+    3,
+    4
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ "v1_modes_retenus_lp": [
+  {
+   "chaines": [
+    0,
+    5
+   ],
+   "mae_partages": 10.77,
+   "mae_aucun": 5.33,
+   "mae_U": 22.67,
+   "mae_Ufid": 20.0,
+   "loho_ok_U": true,
+   "max_abs_z_pos": 3.51
+  }
+ ],
+ "v1_tous_modes": {
+  "par_mode": [
+   {
+    "chaines": [
+     0,
+     5
+    ],
+    "mae_partages": 10.77,
+    "mae_5050": 28.6,
+    "mae_U": 22.67,
+    "loho_ok_U": true,
+    "mae_Ufid": 20.0,
+    "mae_aucun": 5.33,
+    "loho_ok_Ufid": true,
+    "temoin_structurel": 25.9,
+    "mae_ok": true,
+    "LP_ecart": -3.2,
+    "LP_ok": true,
+    "Zemmour_ecart": null,
+    "Zemmour_ok": false,
+    "lp_max": 12122.0,
+    "retenu_lp": true,
+    "max_abs_z_pos": 3.51,
+    "z_pos_force": true
+   },
+   {
+    "chaines": [
+     3,
+     4
+    ],
+    "mae_partages": 11.42,
+    "mae_5050": 28.6,
+    "mae_U": 22.33,
+    "loho_ok_U": true,
+    "mae_Ufid": 19.53,
+    "mae_aucun": 4.82,
+    "loho_ok_Ufid": true,
+    "temoin_structurel": 25.9,
+    "mae_ok": true,
+    "LP_ecart": -3.1,
+    "LP_ok": true,
+    "Zemmour_ecart": null,
+    "Zemmour_ok": false,
+    "lp_max": 12102.0,
+    "retenu_lp": false,
+    "max_abs_z_pos": 4.36,
+    "z_pos_force": true
+   },
+   {
+    "chaines": [
+     1,
+     2
+    ],
+    "mae_partages": 11.15,
+    "mae_5050": 28.6,
+    "mae_U": 22.47,
+    "loho_ok_U": true,
+    "mae_Ufid": 19.8,
+    "mae_aucun": 4.93,
+    "loho_ok_Ufid": true,
+    "temoin_structurel": 25.9,
+    "mae_ok": true,
+    "LP_ecart": -2.6,
+    "LP_ok": true,
+    "Zemmour_ecart": null,
+    "Zemmour_ok": false,
+    "lp_max": 12101.3,
+    "retenu_lp": false,
+    "max_abs_z_pos": 4.01,
+    "z_pos_force": true
+   }
+  ],
+  "mediane": 11.15,
+  "pire": 11.42
+ },
+ "provenance": {
+  "lse_officiel": true,
+  "plateforme": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "sans_hyp": "Macron – Zemmour"
+ }
+}
