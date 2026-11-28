@@ -1,0 +1,84 @@
+{
+ "spec": "§8.79",
+ "variante": "cercle_ra_fid_sigdyn30_eta0",
+ "stem": "map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d_v2sans_EmmanuelMacronJeanLucMélenchon",
+ "x64": true,
+ "env": {
+  "PRES2027_SANS_PAIRE": "Emmanuel Macron|Jean-Luc Mélenchon",
+  "PRES2027_SANS_HYP": null,
+  "PRES2027_ARC_FIXE": null
+ },
+ "inits": [
+  {
+   "init": 0,
+   "U_adam": -12453.36,
+   "U_poli": -12453.36,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0022774753476152293,
+   "iterations": 176,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 1,
+   "U_adam": -12445.96,
+   "U_poli": -12445.98,
+   "delta_U": 0.02,
+   "norme_gradient": 0.003827210056700231,
+   "iterations": 460,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 2,
+   "U_adam": -12445.98,
+   "U_poli": -12445.98,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0028161946502014623,
+   "iterations": 44,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 3,
+   "U_adam": -12445.98,
+   "U_poli": -12445.98,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0032082165252648163,
+   "iterations": 42,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 4,
+   "U_adam": -12445.98,
+   "U_poli": -12445.98,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0026682618965670497,
+   "iterations": 396,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 5,
+   "U_adam": -12453.36,
+   "U_poli": -12453.36,
+   "delta_U": 0.0,
+   "norme_gradient": 0.003957625880295361,
+   "iterations": 92,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  }
+ ],
+ "meilleur": 0,
+ "a_1_nat": [
+  0,
+  5
+ ]
+}

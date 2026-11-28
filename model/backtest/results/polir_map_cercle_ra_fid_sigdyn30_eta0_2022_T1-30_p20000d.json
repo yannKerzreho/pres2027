@@ -1,0 +1,85 @@
+{
+ "spec": "§8.79",
+ "variante": "cercle_ra_fid_sigdyn30_eta0",
+ "stem": "map_cercle_ra_fid_sigdyn30_eta0_2022_T1-30_p20000d",
+ "x64": true,
+ "env": {
+  "PRES2027_SANS_PAIRE": null,
+  "PRES2027_SANS_HYP": null,
+  "PRES2027_ARC_FIXE": null
+ },
+ "inits": [
+  {
+   "init": 0,
+   "U_adam": -12644.03,
+   "U_poli": -12644.03,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0023374922575229756,
+   "iterations": 218,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 1,
+   "U_adam": -12633.36,
+   "U_poli": -12633.39,
+   "delta_U": 0.03,
+   "norme_gradient": 0.002898582034968213,
+   "iterations": 643,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 2,
+   "U_adam": -12633.39,
+   "U_poli": -12633.39,
+   "delta_U": 0.0,
+   "norme_gradient": 0.003023481379271842,
+   "iterations": 29,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 3,
+   "U_adam": -12644.03,
+   "U_poli": -12644.03,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0024264658796815095,
+   "iterations": 33,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 4,
+   "U_adam": -12633.38,
+   "U_poli": -12633.39,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0031176076511301126,
+   "iterations": 626,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  },
+  {
+   "init": 5,
+   "U_adam": -12644.03,
+   "U_poli": -12644.03,
+   "delta_U": 0.0,
+   "norme_gradient": 0.0031095394934941394,
+   "iterations": 120,
+   "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+   "adam_converge": true,
+   "arret_maxiter": false
+  }
+ ],
+ "meilleur": 0,
+ "a_1_nat": [
+  0,
+  3,
+  5
+ ]
+}
