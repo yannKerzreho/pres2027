@@ -31,7 +31,7 @@ l'historique, ajouter en bas de « Historique ».
 
 ## File de tâches (prendre la première non cochée)
 
-- [ ] **DEMANDE VM n° 12 (session locale, 2026-11-28 ~15:45Z) : modèle final η ≡ 0 sur 2022** (spec §8.126, critères figés AVANT lecture ; le Mac a été arrêté sur cette étape, aucun résultat lu). Variante `cercle_ra_fid_sigdyn30_eta0`, même séquence que P4c 2022 (§8.87-8.89) : `map_screen --election 2022 --inits 6 --pas 20000 --decroissant --lse-officiel`, puis `polir` (`JAX_ENABLE_X64=1`, `--n 6 --lse-officiel`), puis `modes` (`--n 6 --lse-officiel`), avec `PRES2027_B_QUAD=100 PRES2027_N_CHAINES=6`, sur 8 tâches (au plus 4 en parallèle) :
+- [ ] [EN COURS (début 2026-11-28T15:42Z, routine VM : 8 tâches, 4 en parallèle, map → polir → modes)] **DEMANDE VM n° 12 (session locale, 2026-11-28 ~15:45Z) : modèle final η ≡ 0 sur 2022** (spec §8.126, critères figés AVANT lecture ; le Mac a été arrêté sur cette étape, aucun résultat lu). Variante `cercle_ra_fid_sigdyn30_eta0`, même séquence que P4c 2022 (§8.87-8.89) : `map_screen --election 2022 --inits 6 --pas 20000 --decroissant --lse-officiel`, puis `polir` (`JAX_ENABLE_X64=1`, `--n 6 --lse-officiel`), puis `modes` (`--n 6 --lse-officiel`), avec `PRES2027_B_QUAD=100 PRES2027_N_CHAINES=6`, sur 8 tâches (au plus 4 en parallèle) :
   - données complètes (lecture `modes` sans option) ;
   - 4 V2 avec `PRES2027_SANS_PAIRE` = « Emmanuel Macron|Eric Zemmour », « Emmanuel Macron|Marine Le Pen », « Emmanuel Macron|Jean-Luc Mélenchon », « Emmanuel Macron|Valérie Pécresse » (stem `..._v2sans_<alnum>`, lecture `--v2-paire --sans-criteres`) ;
   - 3 V1-LOHO avec `PRES2027_SANS_HYP` = « Macron – Zemmour », « Mélenchon – Macron », « Macron – Pécresse » (stem `..._sans_<alnum>`, lecture `--v1-modes --sans-criteres`).
@@ -1213,6 +1213,7 @@ conservé pour l'historique.
 
 ## Historique
 
+- 2026-11-28 15:42Z (routine) : DEMANDE VM n° 12 lancée (cercle_ra_fid_sigdyn30_eta0, 2022 : complet + 4 V2 + 3 V1-LOHO, 4 en parallèle).
 - 2026-11-28 15:05Z (routine) : DEMANDE VM n° 11 faite (~22 min) — η ≡ 0 tient les 3 critères 2017 (T1 1,87 ; V2 Fillon – Le Pen 5,2 ; σ_LP/σ_M 0,86) ; stabilité faible (2/6, V2 1/6) ; 2022 attend le Mac.
 - 2026-11-28 14:36Z (routine) : DEMANDE VM n° 11 lancée (cercle_ra_fid_sigdyn30_eta0, 2017, complet + V2 Fillon – Le Pen).
 - 2026-11-28 14:10Z (routine) : fusion d'origin/main (maj quotidienne des données, sans conflit) ; backtests 2017/2022 du modèle final en cours sur le Mac, rien d'actionnable côté VM.
