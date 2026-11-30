@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-29",
- "genere_le": "2026-11-29",
+ "as_of": "2026-11-30",
+ "genere_le": "2026-11-30",
  "regle": {
   "n_recents": 10,
   "n_max": 3,
@@ -26,31 +26,6 @@
  },
  "listes": [
   {
-   "cle": "arthaud|attal|dupont aignan|glucksmann|le pen|lisnard|melenchon|retailleau|roussel|tondelier|zemmour",
-   "id": "0a2f81fb",
-   "candidats": [
-    "Arthaud",
-    "Attal",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Lisnard",
-    "Mélenchon",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "n_recents": 5,
-   "n_total": 5,
-   "rang": 1,
-   "reference": false,
-   "libelle": "avec Attal, Lisnard, sans Philippe",
-   "dans_le_classement_depuis": "2026-11-16",
-   "fichier": "gp-listes/0a2f81fb.json",
-   "n_sondages_ajustes": 5
-  },
-  {
    "cle": "arthaud|dupont aignan|glucksmann|le pen|lisnard|melenchon|philippe|retailleau|roussel|tondelier|zemmour",
    "id": "79b20d02",
    "candidats": [
@@ -68,12 +43,37 @@
    ],
    "n_recents": 4,
    "n_total": 7,
-   "rang": 2,
+   "rang": 1,
    "reference": false,
    "libelle": "avec Lisnard",
    "dans_le_classement_depuis": "2026-11-16",
    "fichier": "gp-listes/79b20d02.json",
    "n_sondages_ajustes": 7
+  },
+  {
+   "cle": "arthaud|attal|dupont aignan|glucksmann|le pen|lisnard|melenchon|retailleau|roussel|tondelier|zemmour",
+   "id": "0a2f81fb",
+   "candidats": [
+    "Arthaud",
+    "Attal",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Lisnard",
+    "Mélenchon",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "n_recents": 4,
+   "n_total": 5,
+   "rang": 2,
+   "reference": false,
+   "libelle": "avec Attal, Lisnard, sans Philippe",
+   "dans_le_classement_depuis": "2026-11-16",
+   "fichier": "gp-listes/0a2f81fb.json",
+   "n_sondages_ajustes": 5
   },
   {
    "cle": "arthaud|attal|dupont aignan|glucksmann|le pen|lisnard|melenchon|philippe|retailleau|roussel|tondelier|zemmour",
@@ -92,7 +92,7 @@
     "Tondelier",
     "Zemmour"
    ],
-   "n_recents": 4,
+   "n_recents": 3,
    "n_total": 4,
    "rang": 3,
    "reference": false,
