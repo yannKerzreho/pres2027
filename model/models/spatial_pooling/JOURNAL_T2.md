@@ -7,7 +7,7 @@ l'historique, ajouter en bas de « Historique ».
 
 ## État (mis à jour à chaque réveil)
 
-- Dernière revue Opus : 2026-11-28 ~08:15Z (routine)
+- Dernière revue Opus : 2026-11-30 ~20:30Z (routine)
 - OBJECTIF (utilisateur, via l'orchestrateur, 2026-11-14) : « un modèle qui est
   backé par le passé mais qui représente bien les sondages et tendances
   actuels ». 2017/2022 servent à CALIBRER et VALIDER ; le critère final est la
@@ -30,6 +30,9 @@ l'historique, ajouter en bas de « Historique ».
   (voir Faits établis) ; fusion/push = orchestrateur.
 
 ## File de tâches (prendre la première non cochée)
+
+- [ ] (0 fit, revue 30/11 points 2, 6, 8) Macron – Pécresse 2022 par chaîne (deux points μ 0,805 / 0,647) ; η et s_eta au meilleur point P4c 2022 ; essai 2027 : ΣΔ séparé paires voisines (|Δμ| < 0,15) / éloignées.
+- [ ] (VM possible, revue 30/11 point 4 ; critère à figer d'abord) V2 2017 sans Macron – Fillon, η ≡ 0 et P4c : |écart η≡0| ≤ |écart P4c| + 3.
 
 - [x] [FAIT VM 28/11 ~21:25Z, §8.126 « Résultat 2022 » : 2022 EN ÉCHEC — MAE V2 5,01 > 3,59 (Macron – Pécresse +17,3 ; les 3 autres paires ≤ 1,2) ; V1-LOHO 9,63 ≤ 14 ✓ ; σ_LP/σ_M 1,29 ✓ ; |z_pos| finalistes à identifier (indice 11 à −3,0/−3,5) ; JSON committés] **DEMANDE VM n° 12 (session locale, 2026-11-28 ~15:45Z) : modèle final η ≡ 0 sur 2022** (spec §8.126, critères figés AVANT lecture ; le Mac a été arrêté sur cette étape, aucun résultat lu). Variante `cercle_ra_fid_sigdyn30_eta0`, même séquence que P4c 2022 (§8.87-8.89) : `map_screen --election 2022 --inits 6 --pas 20000 --decroissant --lse-officiel`, puis `polir` (`JAX_ENABLE_X64=1`, `--n 6 --lse-officiel`), puis `modes` (`--n 6 --lse-officiel`), avec `PRES2027_B_QUAD=100 PRES2027_N_CHAINES=6`, sur 8 tâches (au plus 4 en parallèle) :
   - données complètes (lecture `modes` sans option) ;
@@ -1083,6 +1086,8 @@ Résultats : `model/backtest/results/*.json` (committés).
 
 ## Arbitrages ouverts (pour l'utilisateur — ne pas trancher seul)
 
+- ARBITRAGE À TRANCHER (revue routine 30/11, point 7) : tester une valence non hiérarchique à échelle fixe 0,15 (critères figés proposés dans la revue du 30/11) avant de trancher η hiérarchique contre η ≡ 0 ?
+
 - ARBITRAGE À TRANCHER (§8.126, résultat 2022, 28/11 ~21:30Z) : η ≡ 0 échoue au critère V2 2022 figé (5,01 > 3,59), à cause du seul duel Macron – Pécresse (+17,3), tout en améliorant les 3 autres duels et V1-LOHO. Garder η hiérarchique (historique) ou η ≡ 0 (2027 + parcimonie), ou tester une valence limitée aux candidats à faible notoriété ?
 
 - ARBITRAGE À TRANCHER (revue routine 28/11 ~08:15Z, point 3) : la comparaison décisive cercle contre segment est-elle « à η égal » (critère strict ÉCHOUE, 8/13) ou « chaque géométrie dans sa configuration retenue » (9/13, règle posée après lecture) ? Et faut-il retirer η en production (`ETA_HIER_T2`) avant les backtests 2017/2022 du modèle final ?
@@ -1215,6 +1220,7 @@ conservé pour l'historique.
 
 ## Historique
 
+- 2026-11-30 20:30Z (routine) : fusion d'origin/main (maj 29-30/11) ; revue Opus intégrée (8 points : chiffres 2022 confirmés ; Macron – Pécresse = deux points fusionnés ; hypothèse « duels entre voisins » ; indice 11 = Lassalle, critère z_pos tenu ; alternative η fixe 0,15 proposée) ; 2 tâches en file.
 - 2026-11-28 21:30Z (routine) : DEMANDE VM n° 12 faite — η ≡ 0 ÉCHOUE au critère V2 2022 (MAE 5,01 > 3,59, porté par Macron – Pécresse +17,3) ; V1-LOHO et σ_LP/σ_M tenus ; verdict §8.126 : η ≡ 0 non confirmé, ARBITRAGE.
 - 2026-11-28 15:42Z (routine) : DEMANDE VM n° 12 lancée (cercle_ra_fid_sigdyn30_eta0, 2022 : complet + 4 V2 + 3 V1-LOHO, 4 en parallèle).
 - 2026-11-28 15:05Z (routine) : DEMANDE VM n° 11 faite (~22 min) — η ≡ 0 tient les 3 critères 2017 (T1 1,87 ; V2 Fillon – Le Pen 5,2 ; σ_LP/σ_M 0,86) ; stabilité faible (2/6, V2 1/6) ; 2022 attend le Mac.
@@ -1393,6 +1399,19 @@ conservé pour l'historique.
   instables (R̂ 7,5) et s_ab +0,7 pt ⇒ phase 2 à faire.
 
 
+
+## Revue Opus 2026-11-30 ~20:30Z (routine) — backtests 2017/2022 du modèle η ≡ 0 (§8.126) : intégration point par point
+
+Relecteur : sous-agent Opus, lecture seule ; ordre des candidats lu par `build_roster` (sans fit). Point 2 vérifié par la routine (μ_Pécresse par init dans `points_…_v2sans_EmmanuelMacronValériePécresse_poli.json`).
+
+1. **Chiffres 2022 exacts** (MAE V2 5,01 contre 3,09 ; V1-LOHO 9,63 contre 13,02). INTÉGRÉ : échec V2 acquis selon la règle figée (bloquant).
+2. **Le « mode unique » Macron – Pécresse fusionne deux points** : inits 0/4/5 (μ_Pécresse 0,805, lp 12 126,0) et 1/2/3 (μ 0,647, lp 12 122,1), regroupés par `modes.partition` (< 10 nats). Le 76,5 est la moyenne des deux. P4c a lui aussi un mode secondaire (+11,4). INTÉGRÉ, vérifié. Test en file (0 fit) : duel par chaîne via `eval_r2.reconstruire` ; rapporter l'écart de chaque point, sans changer le verdict figé.
+3. **Pas un problème de notoriété** : Pécresse avait 58 duels avec Macron (17 sur 30 jours), plus que Mélenchon qui est bien prédit. Lecture structurelle : sans η, un duel entre **voisins** (Macron 0,54-0,58, Pécresse 0,65-0,80) n'est fixé que par la géométrie. INTÉGRÉ comme hypothèse (un seul cas).
+4. **2017 n'a testé aucune paire voisine** (seulement Fillon – Le Pen). INTÉGRÉ : V2 2017 sans Macron – Fillon, critère à figer avant : |écart| ≤ |écart P4c| + 3. En file (VM possible).
+5. **L'indice 11 est Jean Lassalle, pas un finaliste** (ancre mal posée, signe instable selon l'init). Finalistes : |z| max Macron 2,18, Le Pen 0,99 ⇒ critère |z_pos| **tenu**. L'indice 2 (Mélenchon) atteint 3,02 en V2 sans Macron – Zemmour ; la spec doit dire si « finaliste » couvre les paires hypothétiques. INTÉGRÉ (§8.126 « Résultat 2022 » : le « ? » devient ✓ hors cette réserve).
+6. **η hiérarchique au MAP fragile** (entonnoir), et les η de P4c ne sont pas sauvegardés. INTÉGRÉ : sauvegarder η et s_eta au meilleur point P4c, et regarder η_Pécresse − η_Macron.
+7. **Alternative minimale proposée : η non hiérarchique à échelle fixe 0,15**, une seule valeur. Critères à figer avant : 2022 MAE V2 ≤ 3,09 avec chaque paire bien sondée à |écart| ≤ 2,5 et V1-LOHO ≤ 11,0 ; 2017 T1 ≤ 2,07, Fillon – Le Pen ≤ 15 et Macron – Fillon (point 4) ; 2027 ΣΔ ≥ −2 nats contre η ≡ 0. Sortie : un seul échec ⇒ η ≡ 0 gardé avec la réserve « duels entre voisins ». → ARBITRAGE (choix de structure).
+8. **Conséquence 2027** : les duels qui comptent sont surtout centre/droite contre RN, des paires éloignées. INTÉGRÉ : sur l'essai 2027, ΣΔ séparé pour |Δμ| < 0,15 et les autres (0 fit), en file.
 
 ## Revue Opus 2026-11-28 ~08:15Z (routine) — §8.116-8.123, chaîne de simplifications : intégration point par point
 

@@ -6428,7 +6428,7 @@ JSON : `results/{polir,modes,points}_map_cercle_ra_fid_sigdyn30_eta0_2017_T1-30_
 | MAE V2 sur 4 paires (mode retenu par lp) | ≤ 3,59 | 3,09 | **5,01** | **✗** |
 | V1-LOHO (moyenne des `mae_partages`, 3 hypothèses) | ≤ 14,0 | 13,02 | 9,63 | ✓ |
 | σ_LP/σ_M (données complètes, mode dominant) | < 1,5 | 1,27 | 1,29 | ✓ |
-| \|z_pos\| des finalistes | ≤ 3 | — | non tranché ici (voir ci-dessous) | ? |
+| \|z_pos\| des finalistes | ≤ 3 | — | Macron 2,18, Le Pen 0,99 (indice 11 = Lassalle, non finaliste ; revue du 30/11) | ✓ |
 
 Détail V2 (écart modèle − observé, mode retenu) : Macron – Zemmour −1,2 (P4c +6,2) ; Macron – Mélenchon +0,7 (−0,4) ; Macron – Le Pen −0,9 (+4,2) ; **Macron – Pécresse +17,3** (+1,6 ; observé 59,2, modèle 76,5, un seul mode sur 6 inits). η ≡ 0 améliore nettement les trois duels « Macron contre X » sondés en masse et rate Pécresse ; le MAE tient à ce seul duel (sans lui : 0,9 contre 3,6).
 
