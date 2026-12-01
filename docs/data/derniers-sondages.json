@@ -3,20 +3,20 @@
  "genere_le": "2026-12-01",
  "noms": {
   "Arthaud": {
-   "dernier": "2026-11-26",
-   "n_sondages": 86
+   "dernier": "2026-11-30",
+   "n_sondages": 88
   },
   "Arthaud (LO)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 86
+   "dernier": "2026-11-30",
+   "n_sondages": 88
   },
   "Asselineau": {
    "dernier": "2026-11-26",
    "n_sondages": 2
   },
   "Attal": {
-   "dernier": "2026-11-26",
-   "n_sondages": 73
+   "dernier": "2026-11-30",
+   "n_sondages": 75
   },
   "Autres": {
    "dernier": "2026-09-04",
@@ -43,8 +43,8 @@
    "n_sondages": 1
   },
   "Bouamrane": {
-   "dernier": "2026-11-12",
-   "n_sondages": 4
+   "dernier": "2026-11-30",
+   "n_sondages": 6
   },
   "Braun-Pivet": {
    "dernier": "2023-09-04",
@@ -67,20 +67,20 @@
    "n_sondages": 1
   },
   "Dupont-Aignan": {
-   "dernier": "2026-11-26",
-   "n_sondages": 82
+   "dernier": "2026-11-30",
+   "n_sondages": 84
   },
   "Faure": {
    "dernier": "2026-09-29",
    "n_sondages": 24
   },
   "Glucksmann": {
-   "dernier": "2026-11-26",
-   "n_sondages": 70
+   "dernier": "2026-11-30",
+   "n_sondages": 72
   },
   "Glucksmann (PP)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 70
+   "dernier": "2026-11-30",
+   "n_sondages": 72
   },
   "Guedj": {
    "dernier": "2026-09-29",
@@ -115,16 +115,16 @@
    "n_sondages": 7
   },
   "Le Pen": {
-   "dernier": "2026-11-26",
-   "n_sondages": 82
+   "dernier": "2026-11-30",
+   "n_sondages": 84
   },
   "Lecornu": {
    "dernier": "2026-03-27",
    "n_sondages": 2
   },
   "Lisnard": {
-   "dernier": "2026-11-26",
-   "n_sondages": 28
+   "dernier": "2026-11-30",
+   "n_sondages": 30
   },
   "Macron": {
    "dernier": "2023-10-20",
@@ -135,24 +135,24 @@
    "n_sondages": 1
   },
   "Mélenchon": {
-   "dernier": "2026-11-26",
-   "n_sondages": 89
+   "dernier": "2026-11-30",
+   "n_sondages": 91
   },
   "Mélenchon (LFI)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 89
+   "dernier": "2026-11-30",
+   "n_sondages": 91
   },
   "Philippe": {
-   "dernier": "2026-11-26",
-   "n_sondages": 83
+   "dernier": "2026-11-30",
+   "n_sondages": 85
   },
   "Philippe (Horizons)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 83
+   "dernier": "2026-11-30",
+   "n_sondages": 85
   },
   "Polony": {
-   "dernier": "2026-11-26",
-   "n_sondages": 6
+   "dernier": "2026-11-30",
+   "n_sondages": 7
   },
   "Poutou": {
    "dernier": "2025-04-24",
@@ -163,32 +163,32 @@
    "n_sondages": 6
   },
   "RN": {
-   "dernier": "2026-11-26",
-   "n_sondages": 82
+   "dernier": "2026-11-30",
+   "n_sondages": 84
   },
   "Retailleau": {
-   "dernier": "2026-11-26",
-   "n_sondages": 70
+   "dernier": "2026-11-30",
+   "n_sondages": 72
   },
   "Retailleau (LR)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 70
+   "dernier": "2026-11-30",
+   "n_sondages": 72
   },
   "Riner": {
-   "dernier": "2026-11-26",
-   "n_sondages": 7
+   "dernier": "2026-11-30",
+   "n_sondages": 9
   },
   "Rousseau": {
    "dernier": "2024-09-12",
    "n_sondages": 2
   },
   "Roussel": {
-   "dernier": "2026-11-26",
-   "n_sondages": 87
+   "dernier": "2026-11-30",
+   "n_sondages": 89
   },
   "Roussel (PCF)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 87
+   "dernier": "2026-11-30",
+   "n_sondages": 89
   },
   "Royal": {
    "dernier": "2026-09-29",
@@ -199,16 +199,16 @@
    "n_sondages": 18
   },
   "Tondelier": {
-   "dernier": "2026-11-26",
-   "n_sondages": 76
+   "dernier": "2026-11-30",
+   "n_sondages": 78
   },
   "Tondelier (EELV)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 76
+   "dernier": "2026-11-30",
+   "n_sondages": 78
   },
   "Villepin": {
-   "dernier": "2026-11-26",
-   "n_sondages": 25
+   "dernier": "2026-11-30",
+   "n_sondages": 27
   },
   "Villiers": {
    "dernier": "2025-10-31",
@@ -219,12 +219,12 @@
    "n_sondages": 18
   },
   "Zemmour": {
-   "dernier": "2026-11-26",
-   "n_sondages": 88
+   "dernier": "2026-11-30",
+   "n_sondages": 90
   },
   "Zemmour (Reconquête)": {
-   "dernier": "2026-11-26",
-   "n_sondages": 88
+   "dernier": "2026-11-30",
+   "n_sondages": 90
   }
  }
 }
