@@ -121,7 +121,9 @@ ORDER_GROUPS: list[tuple[str, list[str]]] = [
     ("LO",         ["Arthaud", "Poutou"]),
     ("LFI",        ["Mélenchon", "Ruffin"]),
     ("coco_ecolo", ["Roussel", "Tondelier"]),
-    ("PS",         ["Glucksmann", "Hollande", "Faure"]),
+    # Bouamrane (2026-12-01, maire PS de Saint-Ouen) : groupe PS, par appartenance
+    # partisane comme Hollande et Faure (même règle, pas un nouveau placement).
+    ("PS",         ["Glucksmann", "Hollande", "Faure", "Bouamrane"]),
     ("Villepin",   ["Villepin"]),
     ("Attal",      ["Attal", "Lecornu"]),
     # Riner, Polony : apparus le 2026-11-18 (5 notices chacun). Groupes PROPRES,

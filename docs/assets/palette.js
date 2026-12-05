@@ -51,6 +51,7 @@
     "Glucksmann":     { parti: "PP",   couleur: "#E4548C" },
     "Hollande":       { parti: "PS",   couleur: "#B2426F" },
     "Faure":          { parti: "PS",   couleur: "#F07FA6" },  // rose PS de référence
+    "Bouamrane":      { parti: "PS",   couleur: "#9C2E8C" },  // prune PS : ΔE Lab ≥ 28 avec tout le reste
     "Tondelier":      { parti: "EELV", couleur: "#3B9E56" },
     "Villepin":       { parti: "DVD",  couleur: "#96805C" },
     "Attal":          { parti: "RE",   couleur: "#DFA300" },  // jaune Renaissance, assombri

@@ -36,7 +36,8 @@ INSTITUT_PATTERNS = [
     # AVANT "Harris Interactive" : LH2 (ex-Louis Harris France, 2002-2012) est
     # un institut distinct de Harris Interactive.
     ("LH2", ("lh2", "louis harris")),
-    ("Opinion Way", ("opinionway", "opinion way", "opinion-way")),
+    ("Opinion Way", ("opinionway", "opinion way", "opinion-way",
+                     "opinonway")),  # « OpinonWay » : coquille WP 2026-12
     ("Harris Interactive", ("harris", "toluna")),
     ("Elabe", ("elabe",)),
     ("Ipsos", ("ipsos", "ispos")),  # « Ispos » : coquille de la page 2012
