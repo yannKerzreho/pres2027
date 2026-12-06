@@ -5,8 +5,8 @@
     "genere_le": "2026-12-06",
     "as_of": "2026-12-06",
     "scrutin_t1": "2027-04-18",
-    "n_sondages": 61,
-    "n_sondages_disponibles": 93,
+    "n_sondages": 62,
+    "n_sondages_disponibles": 94,
     "horizon_prevision_jours": 133,
     "instituts": [
       "Cluster17",
@@ -22,534 +22,534 @@
   },
   "nowcast": {
     "Arthaud (LO)": {
-      "mean": 0.006,
+      "mean": 0.0061,
       "ic90": [
-        0.0051,
-        0.0068
+        0.0054,
+        0.0069
       ]
     },
     "Mélenchon (LFI)": {
-      "mean": 0.186,
+      "mean": 0.1789,
       "ic90": [
-        0.1791,
-        0.193
+        0.1742,
+        0.1838
       ]
     },
     "Roussel (PCF)": {
-      "mean": 0.02,
+      "mean": 0.0203,
       "ic90": [
-        0.0179,
-        0.022
+        0.0187,
+        0.0221
       ]
     },
     "Tondelier (EELV)": {
-      "mean": 0.0273,
+      "mean": 0.0279,
       "ic90": [
-        0.0245,
-        0.0305
+        0.0257,
+        0.0301
       ]
     },
     "Glucksmann (PP)": {
-      "mean": 0.1205,
+      "mean": 0.1297,
       "ic90": [
-        0.1115,
-        0.1303
+        0.124,
+        0.1355
       ]
     },
     "Philippe (Horizons)": {
-      "mean": 0.1428,
+      "mean": 0.1364,
       "ic90": [
-        0.1317,
-        0.154
+        0.1283,
+        0.1442
       ]
     },
     "Retailleau (LR)": {
-      "mean": 0.073,
+      "mean": 0.0776,
       "ic90": [
-        0.0635,
-        0.0831
+        0.0708,
+        0.0846
       ]
     },
     "Dupont-Aignan": {
-      "mean": 0.0206,
+      "mean": 0.021,
       "ic90": [
-        0.0185,
+        0.0191,
         0.0228
       ]
     },
     "RN": {
-      "mean": 0.3655,
+      "mean": 0.3631,
       "ic90": [
-        0.3542,
-        0.3763
+        0.3551,
+        0.3712
       ]
     },
     "Zemmour (Reconquête)": {
-      "mean": 0.0385,
+      "mean": 0.0389,
       "ic90": [
-        0.0346,
-        0.0425
+        0.0359,
+        0.042
       ]
     }
   },
   "forecast_scrutin": {
     "Arthaud (LO)": {
-      "part_moyenne": 0.0064,
+      "part_moyenne": 0.0066,
       "ic90": [
-        0.0019,
-        0.0146
+        0.002,
+        0.0152
       ],
       "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0019,
-        0.0036,
-        0.0054,
-        0.008,
-        0.0146
+        0.002,
+        0.0037,
+        0.0055,
+        0.0082,
+        0.0152
       ],
       "densite": {
-        "x0": 0.001,
-        "dx": 0.001068,
+        "x0": 0.0011,
+        "dx": 0.001042,
         "y": [
           40,
           88,
           100,
-          93,
-          75,
-          72,
-          47,
-          37,
-          31,
+          94,
+          83,
+          77,
+          48,
+          39,
+          35,
           19,
+          17,
           14,
-          9,
-          9,
-          8,
-          3,
-          5,
-          3,
+          7,
+          6,
+          6,
+          6,
           4,
+          5,
           2,
           2,
+          1,
+          1,
           0,
-          2,
-          0,
-          1
+          2
         ]
       }
     },
     "Mélenchon (LFI)": {
-      "part_moyenne": 0.1857,
+      "part_moyenne": 0.1789,
       "ic90": [
-        0.0701,
-        0.353
+        0.0669,
+        0.3424
       ],
-      "p_qualifie_top2": 0.535,
-      "p_arrive_premier": 0.15,
+      "p_qualifie_top2": 0.5,
+      "p_arrive_premier": 0.14,
       "quantiles": [
-        0.0701,
-        0.1192,
-        0.1693,
-        0.2354,
-        0.353
+        0.0669,
+        0.1142,
+        0.1624,
+        0.225,
+        0.3424
       ],
       "densite": {
-        "x0": 0.0417,
-        "dx": 0.018723,
+        "x0": 0.0399,
+        "dx": 0.018243,
         "y": [
-          27,
-          46,
-          68,
+          24,
+          48,
+          71,
+          99,
           100,
           95,
-          96,
-          93,
-          78,
-          80,
-          65,
-          48,
-          49,
+          89,
+          83,
+          76,
+          63,
           44,
-          26,
-          22,
-          22,
-          15,
-          15,
+          54,
+          36,
+          33,
+          17,
+          25,
+          13,
+          12,
           5,
           6,
-          4,
           6,
+          5,
           3,
           3
         ]
       }
     },
     "Roussel (PCF)": {
-      "part_moyenne": 0.0213,
+      "part_moyenne": 0.0217,
       "ic90": [
-        0.0069,
-        0.0445
+        0.0072,
+        0.045
       ],
       "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0069,
-        0.0121,
-        0.0182,
-        0.0266,
-        0.0445
+        0.0072,
+        0.0123,
+        0.0183,
+        0.0271,
+        0.045
       ],
       "densite": {
-        "x0": 0.0038,
-        "dx": 0.003437,
+        "x0": 0.004,
+        "dx": 0.003464,
         "y": [
-          33,
-          80,
+          35,
+          87,
           100,
-          85,
-          78,
+          89,
+          80,
           61,
-          43,
-          38,
-          27,
+          46,
+          41,
+          29,
           23,
-          16,
-          11,
-          5,
+          18,
+          10,
           4,
           4,
-          3,
+          6,
           3,
           2,
-          1,
-          2,
+          3,
           2,
           0,
           1,
-          1
+          2,
+          0,
+          0
         ]
       }
     },
     "Tondelier (EELV)": {
-      "part_moyenne": 0.0292,
+      "part_moyenne": 0.0298,
       "ic90": [
-        0.0096,
-        0.0675
+        0.0098,
+        0.069
       ],
-      "p_qualifie_top2": 0.0006,
+      "p_qualifie_top2": 0.0019,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0096,
-        0.0164,
-        0.0241,
-        0.0357,
-        0.0675
+        0.0098,
+        0.0167,
+        0.0247,
+        0.037,
+        0.069
       ],
       "densite": {
-        "x0": 0.0057,
-        "dx": 0.00434,
+        "x0": 0.0062,
+        "dx": 0.004726,
         "y": [
-          41,
-          79,
+          48,
+          91,
           100,
-          94,
-          85,
-          60,
-          52,
-          35,
-          26,
-          21,
-          18,
-          17,
-          10,
-          7,
+          88,
+          86,
+          51,
+          41,
+          33,
+          24,
+          20,
+          16,
+          9,
           8,
+          9,
           6,
-          6,
-          3,
+          5,
+          2,
+          2,
+          2,
           2,
           1,
-          3,
+          0,
           1,
-          2,
-          1
+          0
         ]
       }
     },
     "Glucksmann (PP)": {
-      "part_moyenne": 0.1239,
+      "part_moyenne": 0.1328,
       "ic90": [
-        0.0456,
-        0.2542
+        0.0501,
+        0.2695
       ],
-      "p_qualifie_top2": 0.1975,
-      "p_arrive_premier": 0.0369,
+      "p_qualifie_top2": 0.2444,
+      "p_arrive_premier": 0.0519,
       "quantiles": [
-        0.0456,
-        0.0745,
-        0.1091,
-        0.1584,
-        0.2542
+        0.0501,
+        0.0806,
+        0.1179,
+        0.1686,
+        0.2695
       ],
       "densite": {
-        "x0": 0.0256,
-        "dx": 0.014138,
+        "x0": 0.0284,
+        "dx": 0.014775,
         "y": [
-          25,
-          61,
-          89,
+          26,
+          57,
+          76,
           100,
-          92,
-          97,
-          79,
-          63,
+          81,
+          94,
+          74,
+          66,
           60,
-          56,
-          37,
-          25,
-          33,
-          20,
+          52,
+          36,
+          29,
+          30,
+          22,
+          13,
           15,
-          14,
-          14,
-          10,
+          15,
+          9,
           5,
-          5,
+          7,
           1,
+          4,
           2,
-          3,
-          3
+          2
         ]
       }
     },
     "Philippe (Horizons)": {
-      "part_moyenne": 0.1419,
+      "part_moyenne": 0.1357,
       "ic90": [
-        0.0519,
-        0.2766
+        0.0487,
+        0.2659
       ],
-      "p_qualifie_top2": 0.2919,
-      "p_arrive_premier": 0.0638,
+      "p_qualifie_top2": 0.2706,
+      "p_arrive_premier": 0.0544,
       "quantiles": [
-        0.0519,
-        0.0881,
-        0.1279,
-        0.1778,
-        0.2766
+        0.0487,
+        0.0837,
+        0.1222,
+        0.1706,
+        0.2659
       ],
       "densite": {
-        "x0": 0.0297,
-        "dx": 0.015723,
+        "x0": 0.0282,
+        "dx": 0.015629,
         "y": [
           28,
-          57,
-          81,
-          95,
-          90,
-          100,
-          91,
-          76,
-          70,
           63,
-          44,
-          31,
-          28,
+          84,
+          92,
+          100,
+          98,
+          90,
+          68,
+          76,
+          52,
+          39,
+          32,
+          23,
           26,
           17,
-          17,
+          11,
+          6,
           8,
-          7,
           4,
           5,
           5,
+          2,
           1,
-          4,
-          5
+          3
         ]
       }
     },
     "Retailleau (LR)": {
-      "part_moyenne": 0.0763,
+      "part_moyenne": 0.0809,
       "ic90": [
-        0.0242,
-        0.1664
+        0.0254,
+        0.1775
       ],
-      "p_qualifie_top2": 0.0581,
-      "p_arrive_premier": 0.0088,
+      "p_qualifie_top2": 0.0656,
+      "p_arrive_premier": 0.0119,
       "quantiles": [
-        0.0242,
-        0.043,
-        0.066,
-        0.0963,
-        0.1664
+        0.0254,
+        0.0462,
+        0.0707,
+        0.1028,
+        0.1775
       ],
       "densite": {
-        "x0": 0.0151,
-        "dx": 0.009793,
+        "x0": 0.0166,
+        "dx": 0.009968,
         "y": [
           45,
-          83,
+          84,
+          99,
+          91,
           100,
-          98,
-          93,
-          81,
-          72,
-          63,
-          44,
-          42,
-          27,
-          28,
-          16,
-          16,
-          12,
+          87,
+          71,
+          71,
+          46,
+          46,
+          35,
+          25,
+          25,
+          15,
+          13,
+          9,
           10,
-          8,
+          9,
           5,
           5,
+          3,
           4,
           3,
-          5,
-          1,
           3
         ]
       }
     },
     "Dupont-Aignan": {
-      "part_moyenne": 0.022,
+      "part_moyenne": 0.0223,
       "ic90": [
-        0.007,
-        0.0474
+        0.0072,
+        0.0487
       ],
       "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.007,
-        0.0126,
-        0.0187,
-        0.0277,
-        0.0474
+        0.0072,
+        0.0127,
+        0.0189,
+        0.0282,
+        0.0487
       ],
       "densite": {
-        "x0": 0.0043,
-        "dx": 0.003336,
+        "x0": 0.0045,
+        "dx": 0.003458,
         "y": [
-          40,
-          81,
+          48,
           98,
           100,
-          70,
-          69,
-          46,
-          42,
-          31,
-          28,
-          15,
-          9,
+          94,
+          86,
+          72,
+          48,
+          43,
+          36,
+          23,
+          16,
+          10,
           12,
           6,
+          5,
           3,
-          6,
-          4,
+          5,
+          3,
+          3,
           1,
-          1,
-          3,
-          3,
           1,
           2,
+          0,
           1
         ]
       }
     },
     "RN": {
-      "part_moyenne": 0.3525,
+      "part_moyenne": 0.3502,
       "ic90": [
-        0.1623,
-        0.5674
+        0.1624,
+        0.5659
       ],
       "p_qualifie_top2": 0.9137,
-      "p_arrive_premier": 0.7406,
+      "p_arrive_premier": 0.7419,
       "quantiles": [
-        0.1623,
-        0.2571,
-        0.3433,
-        0.4425,
-        0.5674
+        0.1624,
+        0.2559,
+        0.3398,
+        0.4403,
+        0.5659
       ],
       "densite": {
-        "x0": 0.0997,
-        "dx": 0.025603,
+        "x0": 0.0986,
+        "dx": 0.025543,
         "y": [
-          12,
+          13,
           30,
-          36,
-          48,
-          77,
-          70,
-          77,
-          88,
-          91,
+          39,
+          52,
+          81,
+          74,
           82,
+          89,
+          91,
+          94,
           100,
-          73,
-          59,
-          60,
+          81,
+          55,
           64,
-          48,
-          38,
-          35,
-          25,
-          12,
-          10,
+          73,
+          44,
+          43,
+          31,
+          30,
           9,
-          1,
-          4
+          12,
+          8,
+          3,
+          3
         ]
       }
     },
     "Zemmour (Reconquête)": {
-      "part_moyenne": 0.0407,
+      "part_moyenne": 0.0412,
       "ic90": [
-        0.0139,
-        0.0859
+        0.0141,
+        0.0871
       ],
-      "p_qualifie_top2": 0.0031,
+      "p_qualifie_top2": 0.0037,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0139,
-        0.0238,
-        0.0349,
-        0.0499,
-        0.0859
+        0.0141,
+        0.0246,
+        0.0352,
+        0.0511,
+        0.0871
       ],
       "densite": {
-        "x0": 0.0076,
-        "dx": 0.005759,
+        "x0": 0.0078,
+        "dx": 0.00581,
         "y": [
-          27,
-          67,
-          100,
+          28,
+          72,
           92,
-          89,
-          77,
-          58,
-          53,
-          29,
-          24,
-          26,
+          93,
+          100,
+          79,
+          60,
+          51,
+          33,
+          22,
+          28,
           16,
+          11,
           12,
-          13,
-          5,
+          4,
           6,
+          5,
           2,
           3,
           3,
-          2,
-          2,
-          2,
           1,
-          1
+          1,
+          1,
+          2
         ]
       }
     }
@@ -560,53 +560,53 @@
         "Mélenchon (LFI)",
         "RN"
       ],
-      "probabilite": 0.4675
+      "probabilite": 0.4363
     },
     {
       "candidats": [
         "Philippe (Horizons)",
         "RN"
       ],
-      "probabilite": 0.2369
+      "probabilite": 0.22
     },
     {
       "candidats": [
         "Glucksmann (PP)",
         "RN"
       ],
-      "probabilite": 0.1575
+      "probabilite": 0.1994
     },
     {
       "candidats": [
         "Retailleau (LR)",
         "RN"
       ],
-      "probabilite": 0.0481
+      "probabilite": 0.0537
     },
     {
       "candidats": [
         "Mélenchon (LFI)",
         "Philippe (Horizons)"
       ],
-      "probabilite": 0.0375
+      "probabilite": 0.0312
     },
     {
       "candidats": [
         "Mélenchon (LFI)",
         "Glucksmann (PP)"
       ],
-      "probabilite": 0.0244
+      "probabilite": 0.0281
     },
     {
       "candidats": [
         "Glucksmann (PP)",
         "Philippe (Horizons)"
       ],
-      "probabilite": 0.0144
+      "probabilite": 0.0138
     },
     {
       "candidats": [
-        "Mélenchon (LFI)",
+        "Philippe (Horizons)",
         "Retailleau (LR)"
       ],
       "probabilite": 0.0056
@@ -614,35 +614,35 @@
   ],
   "drift_modele": "aucune (dérive appliquée par le modèle)",
   "diagnostics": {
-    "n_noeuds": 271,
+    "n_noeuds": 276,
     "n_candidats": 20,
     "candidats_retires": [
       "Bardella"
     ],
-    "n_champs_distincts": 90,
+    "n_champs_distincts": 94,
     "n_dynamiques": 9,
     "K_composantes": 15,
-    "temps_secondes": 1348.1,
-    "rhat_max": 1.022,
+    "temps_secondes": 1319.6,
+    "rhat_max": 1.017,
     "rhat_pires_sites": [
       [
         "w_now",
-        1.022
+        1.017
       ],
       [
         "z_m",
-        1.021
+        1.016
       ],
       [
         "w_level",
-        1.021
+        1.016
       ]
     ],
-    "ess_min": 250.7,
+    "ess_min": 276.5,
     "n_divergences": 0,
     "pas_leapfrog_median": 255,
-    "sigma_w": 0.5414,
-    "sigma_global": 0.1173,
+    "sigma_w": 0.5373,
+    "sigma_global": 0.1155,
     "scenario": "champ SLOTS (= champ le plus testé sur 2026)",
     "candidats_hors_scenario": [
       "Ruffin",
@@ -738,6 +738,86 @@
       "part": 0.0566,
       "notice": "Harris Interactive 2-3 décembre (WP)",
       "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Arthaud (LO)",
+      "part": 0.0062,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Mélenchon (LFI)",
+      "part": 0.2157,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Roussel (PCF)",
+      "part": 0.0247,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Tondelier (EELV)",
+      "part": 0.0357,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Glucksmann (PP)",
+      "part": 0.155,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Philippe (Horizons)",
+      "part": 0.1142,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Retailleau (LR)",
+      "part": 0.0727,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Dupont-Aignan",
+      "part": 0.0247,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "RN",
+      "part": 0.3868,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Ipsos",
+      "slot": "Zemmour (Reconquête)",
+      "part": 0.0392,
+      "notice": "Ipsos 26 novembre - 3 décembre (WP)",
+      "notice_url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf"
     },
     {
       "date_fin": "2026-11-30",

@@ -4,11 +4,11 @@
  "noms": {
   "Arthaud": {
    "dernier": "2026-12-03",
-   "n_sondages": 90
+   "n_sondages": 91
   },
   "Arthaud (LO)": {
    "dernier": "2026-12-03",
-   "n_sondages": 90
+   "n_sondages": 91
   },
   "Asselineau": {
    "dernier": "2026-11-26",
@@ -16,7 +16,7 @@
   },
   "Attal": {
    "dernier": "2026-12-03",
-   "n_sondages": 77
+   "n_sondages": 78
   },
   "Autres": {
    "dernier": "2026-09-04",
@@ -68,7 +68,7 @@
   },
   "Dupont-Aignan": {
    "dernier": "2026-12-03",
-   "n_sondages": 86
+   "n_sondages": 87
   },
   "Faure": {
    "dernier": "2026-09-29",
@@ -76,11 +76,11 @@
   },
   "Glucksmann": {
    "dernier": "2026-12-03",
-   "n_sondages": 74
+   "n_sondages": 75
   },
   "Glucksmann (PP)": {
    "dernier": "2026-12-03",
-   "n_sondages": 74
+   "n_sondages": 75
   },
   "Guedj": {
    "dernier": "2026-09-29",
@@ -116,7 +116,7 @@
   },
   "Le Pen": {
    "dernier": "2026-12-03",
-   "n_sondages": 86
+   "n_sondages": 87
   },
   "Lecornu": {
    "dernier": "2026-03-27",
@@ -124,7 +124,7 @@
   },
   "Lisnard": {
    "dernier": "2026-12-03",
-   "n_sondages": 32
+   "n_sondages": 33
   },
   "Macron": {
    "dernier": "2023-10-20",
@@ -136,23 +136,23 @@
   },
   "Mélenchon": {
    "dernier": "2026-12-03",
-   "n_sondages": 93
+   "n_sondages": 94
   },
   "Mélenchon (LFI)": {
    "dernier": "2026-12-03",
-   "n_sondages": 93
+   "n_sondages": 94
   },
   "Philippe": {
    "dernier": "2026-12-03",
-   "n_sondages": 87
+   "n_sondages": 88
   },
   "Philippe (Horizons)": {
    "dernier": "2026-12-03",
-   "n_sondages": 87
+   "n_sondages": 88
   },
   "Polony": {
-   "dernier": "2026-11-30",
-   "n_sondages": 7
+   "dernier": "2026-12-03",
+   "n_sondages": 8
   },
   "Poutou": {
    "dernier": "2025-04-24",
@@ -164,19 +164,19 @@
   },
   "RN": {
    "dernier": "2026-12-03",
-   "n_sondages": 86
+   "n_sondages": 87
   },
   "Retailleau": {
    "dernier": "2026-12-03",
-   "n_sondages": 74
+   "n_sondages": 75
   },
   "Retailleau (LR)": {
    "dernier": "2026-12-03",
-   "n_sondages": 74
+   "n_sondages": 75
   },
   "Riner": {
    "dernier": "2026-12-03",
-   "n_sondages": 11
+   "n_sondages": 12
   },
   "Rousseau": {
    "dernier": "2024-09-12",
@@ -184,11 +184,11 @@
   },
   "Roussel": {
    "dernier": "2026-12-03",
-   "n_sondages": 91
+   "n_sondages": 92
   },
   "Roussel (PCF)": {
    "dernier": "2026-12-03",
-   "n_sondages": 91
+   "n_sondages": 92
   },
   "Royal": {
    "dernier": "2026-09-29",
@@ -200,15 +200,15 @@
   },
   "Tondelier": {
    "dernier": "2026-12-03",
-   "n_sondages": 80
+   "n_sondages": 81
   },
   "Tondelier (EELV)": {
    "dernier": "2026-12-03",
-   "n_sondages": 80
+   "n_sondages": 81
   },
   "Villepin": {
    "dernier": "2026-12-03",
-   "n_sondages": 29
+   "n_sondages": 30
   },
   "Villiers": {
    "dernier": "2025-10-31",
@@ -220,11 +220,11 @@
   },
   "Zemmour": {
    "dernier": "2026-12-03",
-   "n_sondages": 92
+   "n_sondages": 93
   },
   "Zemmour (Reconquête)": {
    "dernier": "2026-12-03",
-   "n_sondages": 92
+   "n_sondages": 93
   }
  }
 }
