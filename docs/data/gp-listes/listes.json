@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-09",
- "genere_le": "2026-12-09",
+ "as_of": "2026-12-10",
+ "genere_le": "2026-12-10",
  "regle": {
   "n_recents": 10,
   "n_max": 3,
@@ -349,42 +349,24 @@
   {
    "date": "2026-09-03",
    "type": "sortie",
-   "id": "39fd3710",
+   "id": "1e7ab50b",
    "candidats": [
     "Arthaud",
+    "Attal",
     "Dupont-Aignan",
     "Glucksmann",
     "Le Pen",
     "Mélenchon",
-    "Philippe",
     "Retailleau",
     "Roussel",
     "Tondelier",
     "Zemmour"
    ],
-   "libelle": "liste de la prévision"
+   "libelle": "avec Attal, sans Philippe"
   },
   {
    "date": "2026-09-03",
    "type": "sortie",
-   "id": "1e7ab50b",
-   "candidats": [
-    "Arthaud",
-    "Attal",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Mélenchon",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "libelle": "avec Attal, sans Philippe"
-  },
-  {
-   "date": "2026-09-09",
-   "type": "entree",
    "id": "39fd3710",
    "candidats": [
     "Arthaud",
@@ -417,6 +399,24 @@
     "Zemmour"
    ],
    "libelle": "avec Attal, sans Philippe"
+  },
+  {
+   "date": "2026-09-09",
+   "type": "entree",
+   "id": "39fd3710",
+   "candidats": [
+    "Arthaud",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Mélenchon",
+    "Philippe",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "liste de la prévision"
   },
   {
    "date": "2026-09-09",
