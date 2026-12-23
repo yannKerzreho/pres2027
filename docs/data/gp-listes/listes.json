@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-22",
- "genere_le": "2026-12-22",
+ "as_of": "2026-12-23",
+ "genere_le": "2026-12-23",
  "regle": {
   "n_recents": 10,
   "n_max": 3,
@@ -306,25 +306,6 @@
   {
    "date": "2026-09-03",
    "type": "entree",
-   "id": "4986b374",
-   "candidats": [
-    "Arthaud",
-    "Attal",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Mélenchon",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Villepin",
-    "Zemmour"
-   ],
-   "libelle": "avec Attal, Villepin, sans Philippe"
-  },
-  {
-   "date": "2026-09-03",
-   "type": "entree",
    "id": "26fa8eae",
    "candidats": [
     "Arthaud",
@@ -340,6 +321,25 @@
     "Zemmour"
    ],
    "libelle": "avec Attal"
+  },
+  {
+   "date": "2026-09-03",
+   "type": "entree",
+   "id": "4986b374",
+   "candidats": [
+    "Arthaud",
+    "Attal",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Mélenchon",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Villepin",
+    "Zemmour"
+   ],
+   "libelle": "avec Attal, Villepin, sans Philippe"
   },
   {
    "date": "2026-09-03",
@@ -454,25 +454,6 @@
   {
    "date": "2026-11-16",
    "type": "entree",
-   "id": "79b20d02",
-   "candidats": [
-    "Arthaud",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Lisnard",
-    "Mélenchon",
-    "Philippe",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "libelle": "avec Lisnard"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "entree",
    "id": "0a2f81fb",
    "candidats": [
     "Arthaud",
@@ -488,6 +469,25 @@
     "Zemmour"
    ],
    "libelle": "avec Attal, Lisnard, sans Philippe"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "entree",
+   "id": "79b20d02",
+   "candidats": [
+    "Arthaud",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Lisnard",
+    "Mélenchon",
+    "Philippe",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "avec Lisnard"
   },
   {
    "date": "2026-11-16",
