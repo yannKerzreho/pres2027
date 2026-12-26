@@ -44,7 +44,11 @@ jobs:
     env:
       ALERTES_JSONL: /tmp/alertes-${{ github.run_id }}.jsonl
     steps:
+      # `ref` = pointe ACTUELLE de la branche, pas le commit du déclenchement : un
+      # run mis en attente (`concurrency`) partait sinon d'un dépôt périmé et ses
+      # résultats entraient en conflit avec ceux du run précédent (26/12/2026).
       - uses: actions/checkout@v7
+        with: { ref: "${{ github.ref_name }}" }
       - uses: actions/setup-python@v7
         with: { python-version: "3.11", cache: pip }
       - run: pip install -r requirements.txt
