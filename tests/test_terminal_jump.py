@@ -124,7 +124,7 @@ def test_blocs_couvrent_ceux_des_slots_du_modele(jump_bank):
     # `forecast_from_draws` fait un lookup `.at(bloc=...)` pour CHAQUE slot :
     # un bloc présent dans SLOTS mais absent de la Bank ferait planter la
     # prévision en production, pas en test unitaire du modèle.
-    from model.core.live_dataset import SLOTS
+    from model.models.bayesian_nowcast.slots import SLOTS
     connus = set(jump_bank.jump_loc.mean.coords["bloc"].values.tolist())
     attendus = {bloc for bloc, _names in SLOTS.values()}
     assert attendus <= connus, f"blocs sans saut terminal calibré : {attendus - connus}"

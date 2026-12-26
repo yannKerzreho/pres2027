@@ -78,7 +78,7 @@ def main():
             # (`used_polls`), pas à ceux disponibles : un modèle à roster exact
             # peut n'en retenir que 2 là où `raw` en compte 15, et publier un
             # point de courbe reposant sur deux sondages serait trompeur.
-            n_utiles = int(mdl.used_polls(raw)["notice"].nunique())
+            n_utiles = int(mdl.used_polls(raw, as_of)["notice"].nunique())
             if n_utiles < args.min_sondages:
                 print(f"  {as_of} [{mid}] : ignoré ({n_utiles} sondage(s) utilisable(s) "
                       f"sur {raw['notice'].nunique()}, minimum {args.min_sondages})")

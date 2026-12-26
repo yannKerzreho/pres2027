@@ -105,17 +105,27 @@ def _notices_publiees(path: Path) -> set[str] | None:
     return {p["notice"] for p in snap.get("polls", []) if p.get("notice")}
 
 
-def _notices_attendues(mdl, raw: pd.DataFrame, jour: str) -> set[str]:
-    """Notices que `mdl` consommerait s'il tournait à cette date avec les
-    données d'aujourd'hui. `used_polls` (et pas `raw`) : c'est le filtre PROPRE
-    au modèle — roster exact pour `gp-pooling`, date plancher + roster pour
-    `spatial-pooling` — donc un sondage ingéré mais écarté par le modèle ne
-    déclenche pas un rejeu perpétuel."""
+def _liste_publiee(path: Path) -> set[str]:
+    """Candidats de la liste étudiée par un snapshot déjà publié."""
+    return set(json.loads(path.read_text()).get("nowcast", {}))
+
+
+def _attendu(mdl, raw: pd.DataFrame, jour: str) -> tuple[set[str], set[str] | None]:
+    """(notices, liste de candidats) que `mdl` consommerait s'il tournait à cette
+    date avec les données d'aujourd'hui. `used_polls` (et pas `raw`) : c'est le
+    filtre PROPRE au modèle — liste du jour pour `gp-pooling`, date plancher +
+    roster pour `spatial-pooling` — donc un sondage ingéré mais écarté par le
+    modèle ne déclenche pas un rejeu perpétuel. La liste compte autant que les
+    notices : les MÊMES sondages peuvent tester deux listes. `None` si le modèle
+    ne parle pas en `slot`."""
     en_date = raw[raw["date_fin"] <= pd.Timestamp(jour)]
     if en_date.empty:
-        return set()
-    used = mdl.used_polls(en_date)
-    return set() if used.empty else set(used["notice"].unique())
+        return set(), None
+    used = mdl.used_polls(en_date, jour)
+    if used.empty:
+        return set(), None
+    return (set(used["notice"].unique()),
+            set(used["slot"].dropna()) if "slot" in used else None)
 
 
 def dates_a_produire(mdl, raw: pd.DataFrame, as_of: str,
@@ -142,19 +152,21 @@ def dates_a_produire(mdl, raw: pd.DataFrame, as_of: str,
     idx = mdir / "index.json"
     publiees = set(json.loads(idx.read_text())) if idx.exists() else set()
 
-    used = mdl.used_polls(raw)
+    used = mdl.used_polls(raw, as_of)
     terrains = set() if used.empty else {
         str(d)[:10] for d in pd.to_datetime(used["date_fin"]).dropna()}
 
     candidates = sorted({d for d in publiees | terrains if d < as_of})
     perimees = []
     for d in candidates:
-        attendues = _notices_attendues(mdl, raw, d)
+        attendues, liste = _attendu(mdl, raw, d)
         if not attendues:
             # Aucun sondage exploitable à cette date : le modèle ne peut pas
             # tourner. On n'invente pas un point sur une courbe.
             continue
-        if _notices_publiees(mdir / f"{d}.json") != attendues:
+        chemin = mdir / f"{d}.json"
+        if _notices_publiees(chemin) != attendues or (
+                liste is not None and _liste_publiee(chemin) != liste):
             perimees.append(d)
 
     # Les plus récentes d'abord quand le plafond mord, puis retour à l'ordre
@@ -293,9 +305,12 @@ def _produit(mid, mdl, raw, as_of, rejeu, max_rejeu) -> None:
         raw_jour = raw if jour == as_of else raw[raw["date_fin"] <= pd.Timestamp(jour)]
         snap = mdl.run(raw_jour, jour)
         path = write_snapshot(snap)
-        rn = snap["forecast_scrutin"].get("RN", {}).get("p_qualifie_top2")
+        fc = snap["forecast_scrutin"]
+        tete = max(fc, key=lambda c: fc[c]["p_qualifie_top2"])
         print(f"[{mid}] {jour} : {snap['meta']['n_sondages']} sondages, "
-              f"P(RN top2)={rn} -> {path.name}")
+              f"P({tete} top2)={fc[tete]['p_qualifie_top2']} -> {path.name}")
+        if jour == as_of:
+            print(f"    liste : {', '.join(sorted(fc))}")
         diag = snap.get("diagnostics")
         if diag and "hyperparametres" in diag:
             # Schéma bayesian-nowcast (NUTS) — PAS imposé par le framework

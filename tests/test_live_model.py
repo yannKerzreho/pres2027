@@ -8,7 +8,8 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from model.core.live_dataset import map_candidate, load_live_observations, SLOTS
+from model.core.live_dataset import load_live_observations, load_raw_polls
+from model.models.bayesian_nowcast.slots import SLOTS, map_candidate, projette_slots
 
 PARSED = ROOT / "data" / "parsed" / "intentions_2027_wiki.csv"
 needs_data = pytest.mark.skipif(not PARSED.exists(), reason="intentions_2027_wiki.csv absent")
@@ -38,7 +39,10 @@ def test_observations_horizon_positif():
     obs = load_live_observations()
     assert len(obs) > 0
     assert (obs["horizon"] >= 0).all()
-    assert obs["slot"].isin(SLOTS).all()
+    # publié : un candidat = un slot, sous son nom ; le vocabulaire figé est au labo
+    assert "Attal" in set(obs["slot"])
+    labo = projette_slots(load_raw_polls())
+    assert labo["slot"].dropna().isin(SLOTS).all()
 
 
 def test_forecast_from_draws_probabilites_bien_formees():

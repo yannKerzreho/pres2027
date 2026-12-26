@@ -87,7 +87,7 @@ jobs:
         if: ${{ github.event_name == 'schedule' }}
         run: |
           jour=$(date -u +%F)
-          if git diff --quiet -- data/parsed/intentions_2027_wiki.csv; then
+          if git diff --quiet -- data/parsed/intentions_2027_wiki.csv data/parsed/retraits_2027.csv; then
             for idx in docs/data/*/index.json; do
               if [ ! -f "$(dirname "$idx")/$jour.json" ]; then
                 echo "manque $(dirname "$idx")/$jour.json"; exit 0
@@ -125,9 +125,9 @@ jobs:
           # n'écrit déjà rien quand un garde-fou mord ; ce test couvre en plus un
           # échec APRÈS l'écriture.) Inchangé -> `git add` n'ajoute rien.
           if [ "${{ steps.ingestion.outcome }}" = "success" ]; then
-            git add data/parsed/intentions_2027_wiki.csv
+            git add data/parsed/intentions_2027_wiki.csv data/parsed/retraits_2027.csv
           else
-            git checkout -- data/parsed/intentions_2027_wiki.csv 2>/dev/null || true
+            git checkout -- data/parsed/intentions_2027_wiki.csv data/parsed/retraits_2027.csv 2>/dev/null || true
           fi
           git diff --cached --quiet && echo "rien à committer" && exit 0
           git commit -m "chore: maj quotidienne du modèle et des sondages"

@@ -26,8 +26,8 @@ version de la spec (elle dégrade la vraisemblance de 465 unités).
 
 Roster exact
 ------------
-On ne consomme que les hypothèses testant EXACTEMENT les slots du modèle
-(`filter_scenarios_by_exact_slots`). Le CLR suppose un champ complet, et deux
+On ne consomme que les hypothèses testant EXACTEMENT la liste du jour : la plus
+testée des derniers sondages, sans candidat retiré (`model/core/champs.py`). Le CLR suppose un champ complet, et deux
 champs différents ne mesurent pas la même quantité. C'est ce qui rend ce modèle
 nettement plus simple que sa première version : aucune imputation des slots
 manquants n'est nécessaire.
@@ -43,9 +43,8 @@ import xarray as xr
 
 from model.core.bank import Bank
 from model.core.base import ForecastModel, Nowcast, register
-from model.core.live_dataset import (
-    ELECTION_T1, SLOTS, aggregate_to_slots, filter_scenarios_by_exact_slots,
-)
+from model.core.champs import champ_du_jour, champs
+from model.core.live_dataset import ELECTION_T1, aggregate_to_slots
 from model.core.simulate import forecast_from_draws
 from model.core.opinion import load_law
 from model.core.projection import delta_draws
@@ -165,8 +164,10 @@ class GPPooling(ForecastModel):
                    "s'écarte toujours un peu des intentions déclarées. Ces deux effets sont "
                    "mesurés sur les campagnes de 2017 et 2022.")
     avertissement = ("Attention : ce sont des probabilités, pas des prédictions. Seuls "
-                     "les sondages testant exactement la liste de candidats que nous "
-                     "modélisons sont exploitables, d'où le faible nombre de points.")
+                     "les sondages testant exactement la même liste de candidats sont "
+                     "comparables, d'où le faible nombre de points. La prévision porte sur "
+                     "la liste la plus testée du moment : un candidat absent de cette liste "
+                     "n'y figure pas, même s'il est en campagne.")
     trains_on_history = True
     # Rubrique « Suivi des intentions » : les quatre critères d'acceptation de la
     # spec §8 sont atteints (couverture prédictive 0,870 / 0,900 / 0,906 / 0,900
@@ -186,20 +187,22 @@ class GPPooling(ForecastModel):
                        "sigma2": law["sigma2"] * FACTEUR_DIFFUSION,
                        "tau": law["tau"] * FACTEUR_DIFFUSION}
 
-    def slots_modele(self) -> list[str]:
-        """Vocabulaire du modèle, dans l'ordre des colonnes. Surchargé par
-        `model/listes.py`, qui ajuste le MÊME modèle sur d'autres champs de
-        candidats ; ici, les slots du modèle de base."""
-        return list(SLOTS)
+    def cle_liste(self, raw_polls, as_of=None) -> str | None:
+        """Clé de la liste étudiée à `as_of`. Surchargée par `model/listes.py`,
+        qui ajuste le MÊME modèle sur les autres listes du classement."""
+        champ = champ_du_jour(raw_polls, as_of)
+        return champ["cle"] if champ else None
 
-    def used_polls(self, raw_polls):
-        return filter_scenarios_by_exact_slots(raw_polls, set(SLOTS))
+    def used_polls(self, raw_polls, as_of=None):
+        ch = champs(raw_polls)
+        sids = ch.loc[ch["cle"] == self.cle_liste(raw_polls, as_of), "scenario_id"]
+        return raw_polls[raw_polls["scenario_id"].isin(set(sids))].reset_index(drop=True)
 
     def nowcast(self, raw_polls, as_of) -> Nowcast:
-        slots = self.slots_modele()
-        retenu = self.used_polls(raw_polls)
+        retenu = self.used_polls(raw_polls, as_of)
         if retenu.empty:
             raise ValueError(f"aucune hypothèse au roster exact à la date {as_of}")
+        slots = sorted(retenu["slot"].unique())
         parts, n, h, inst_idx, instituts = scenarios_matrix(retenu, slots)
 
         Z = clr_rows(parts)

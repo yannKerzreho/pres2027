@@ -14,7 +14,8 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from model.core.live_dataset import SLOTS, load_raw_polls
+from model.core.live_dataset import load_raw_polls
+from model.core.champs import champ_du_jour
 from model.listes import (
     GPListe, champs, classement, cle_champ, historique, id_champ, libelle_liste, produire,
 )
@@ -95,13 +96,44 @@ def test_historique_note_entrees_et_sorties():
 
 
 def test_libelle_dit_la_difference_avec_la_prevision():
-    assert libelle_liste(A, A) == "liste de la prévision"
+    assert libelle_liste(A, A) == "la plus testée"
     assert libelle_liste(B, A) == "avec Attal, sans Philippe"
     assert libelle_liste(A + ["Attal"], A) == "avec Attal"
 
 
-def test_gp_pooling_inchange():
-    assert GPPooling().slots_modele() == list(SLOTS)
+def _retraits(**k):
+    return {n.lower(): pd.Timestamp(d) for n, d in k.items()}
+
+
+def test_retrait_ecarte_les_listes_des_le_jour_de_l_annonce():
+    raw = _raw([(f"s{i}", f"2026-10-0{i + 1}", [B]) for i in range(4)]
+               + [("t1", "2026-10-05", [A]), ("t2", "2026-10-06", [A])])
+    r = _retraits(Attal="2026-10-10")
+    assert champ_du_jour(raw, "2026-10-09", r)["cle"] == cle_champ(B)
+    # aucun sondage nouveau : c'est la date du retrait qui fait basculer ; A n'a
+    # que 2 sondages, sous le plancher, mais une liste périmée serait pire.
+    assert champ_du_jour(raw, "2026-10-10", r)["cle"] == cle_champ(A)
+    assert cle_champ(B) not in {x["cle"] for x in classement(champs(raw), "2026-10-10", retraits=r)}
+
+
+def test_historique_note_la_sortie_au_jour_du_retrait():
+    raw = _raw([(f"s{i}", f"2026-10-0{i + 1}", [B]) for i in range(4)])
+    evts, _ = historique(champs(raw), "2026-10-31", retraits=_retraits(Attal="2026-10-10"))
+    assert ("2026-10-10", "sortie") in {(e["date"], e["type"]) for e in evts}
+
+
+def test_prevision_sans_liste_ecrite_a_la_main():
+    """gp-pooling suit la liste la plus testée, quels que soient les candidats."""
+    X = ["Inconnu", "Nouveau", "Le Pen"]
+    raw = _raw([(f"s{i}", f"2026-10-0{i + 1}", [X]) for i in range(3)] + [("t", "2026-10-09", [A])])
+    raw["slot"] = raw["candidat"]
+    used = GPPooling().used_polls(raw, "2026-10-31")
+    assert set(used["slot"]) == set(X) and used["notice"].nunique() == 3
+
+
+def test_tondelier_absente_de_la_prevision_apres_son_retrait():
+    raw = load_raw_polls(as_of="2026-12-17")
+    assert "Tondelier" not in champ_du_jour(raw, "2026-12-17")["candidats"]
 
 
 @pytest.fixture(scope="module")
@@ -117,7 +149,7 @@ def test_l_ajustement_utilise_tout_l_historique_de_la_liste(raw_reel):
         mdl = GPListe(e["cle"], e["candidats"])
         used = mdl.used_polls(raw_reel)
         assert used["notice"].nunique() == e["n_total"]           # pas seulement les récents
-        assert set(used["slot"]) == set(mdl.slots_modele())       # champ complet, rien de perdu
+        assert set(used["slot"]) == set(e["candidats"])           # champ complet, rien de perdu
 
 
 def test_liste_de_reference_est_le_champ_de_gp_pooling(raw_reel):
@@ -130,6 +162,7 @@ def test_produire_ecrit_le_manifeste_et_nettoie(raw_reel, tmp_path):
     m = produire(raw_reel, "2026-11-13", dossier=tmp_path)
     assert not (tmp_path / "perimee.json").exists()
     assert 1 <= len(m["listes"]) <= 3
+    assert m["listes"][0]["reference"]             # la plus testée EST la prévision
     for x in m["listes"]:
         if x["reference"]:
             assert x["fichier"] is None            # le front réutilise le snapshot gp-pooling

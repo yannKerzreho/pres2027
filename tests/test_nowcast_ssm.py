@@ -21,7 +21,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from model.core.live_dataset import SLOTS
+from model.models.bayesian_nowcast.slots import SLOTS
 from model.core.utils import SinhArcsinh
 
 from model.models.bayesian_nowcast.latent import helmert_basis, ilr_decode

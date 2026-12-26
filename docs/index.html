@@ -41,6 +41,7 @@
   <p class="legend">Barre et chiffre = part moyenne · trait = IC 90 % ·
     à droite, la probabilité d'être qualifié·e au 2<sup>nd</sup> tour et celle d'arriver
     en tête au 1<sup>er</sup>. <b>Survolez une ligne</b> pour voir la distribution complète.</p>
+  <p class="legend" id="listePrevision" hidden></p>
   <div id="forecast"></div>
   <div class="masques" id="masques" hidden></div>
 
@@ -309,8 +310,9 @@ function renderDuels(latest){
 // Les sondages ne se comparent qu'à champ identique : chaque liste testée est
 // une courbe à part, ajustée sur TOUT son historique. `listes.json` dit quelles
 // listes sont les plus testées en ce moment ; la courbe d'une liste n'est
-// chargée qu'au clic (l'accueil reste à un seul snapshot). La liste de la
-// prévision n'a pas de fichier : c'est le snapshot du modèle, déjà chargé.
+// chargée qu'au clic (l'accueil reste à un seul snapshot). La plus testée est
+// aussi celle de la prévision : elle n'a pas de fichier, c'est le snapshot du
+// modèle, déjà chargé.
 let LISTES=null, LISTE=null;
 const COURBES={};
 
@@ -322,11 +324,28 @@ function boutonsListes(){
   // toujours, même le jour où elle sort du classement.
   if(!ls.some(x=>x.reference) && LISTES?.reference?.id)
     ls.unshift({id:LISTES.reference.id, reference:true, fichier:null,
-                libelle:"liste de la prévision", hors_classement:true});
+                libelle:"liste de la prévision", candidats:LISTES.reference.candidats, hors_classement:true});
   return ls;
 }
 
+// Sur quelle liste porte la prévision, et qui n'y est PAS : un candidat testé
+// ailleurs mais absent de cette liste disparaît des barres, le lecteur doit
+// savoir que c'est la liste et non un score nul.
+function renderListePrevision(){
+  const p=document.getElementById("listePrevision");
+  const ref=LISTES?.reference?.candidats;
+  p.hidden=!(COURANT==="gp-pooling" && ref);
+  if(p.hidden) return;
+  const n=LISTES.regle?.n_recents??10;
+  const absents=[...new Set((LISTES.listes||[]).flatMap(x=>x.candidats||[]))]
+    .filter(c=>!ref.includes(c)).sort((a,b)=>a.localeCompare(b,"fr"));
+  p.innerHTML=`Liste étudiée : <b>${echappe(ref.join(", "))}</b>. C'est la plus testée des
+    ${n} derniers sondages, hors candidats officiellement retirés ; elle change donc avec eux.`+
+    (absents.length?` Testés dans d'autres listes et absents de celle-ci : ${echappe(absents.join(", "))}.`:"");
+}
+
 function renderListes(){
+  renderListePrevision();
   const host=document.getElementById("listes");
   const ls=boutonsListes();
   if(COURANT!=="gp-pooling" || ls.length<2){ host.hidden=true; return; }
@@ -349,11 +368,12 @@ function renderListes(){
     sw.appendChild(b);
   });
   const n=LISTES.regle?.n_recents??10;
-  const etat=LISTE.hors_classement
+  const compo=LISTE.candidats?`Candidats : ${echappe(LISTE.candidats.join(", "))}.<br>`:"";
+  const etat=compo+(LISTE.hors_classement
     ? `Cette liste n'est plus parmi les plus testées des ${n} derniers sondages.`
     : `Testée dans <b>${LISTE.n_recents}</b> des ${n} derniers sondages`+
       (LISTE.dans_le_classement_depuis?`, parmi les plus testées depuis le ${dateCourte(LISTE.dans_le_classement_depuis)}`:"")+
-      ` · courbe ajustée sur ses <b>${LISTE.n_total}</b> sondages.`;
+      ` · courbe ajustée sur ses <b>${LISTE.n_total}</b> sondages.`);
   // Mouvements groupés par jour : un sondage qui fait entrer une liste en fait
   // souvent sortir une autre le même jour, et c'est cette paire qu'on lit.
   const parJour={};

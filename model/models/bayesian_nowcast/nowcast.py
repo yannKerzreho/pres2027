@@ -35,7 +35,8 @@ from model.core.bank import Bank
 from model.core.base import ForecastModel, Nowcast, register
 from model.core.inference import run_numpyro_mcmc
 from model.core.lgssm import kalman_filter
-from model.core.live_dataset import SLOTS, aggregate_to_slots
+from model.core.live_dataset import aggregate_to_slots
+from model.models.bayesian_nowcast.slots import SLOTS, projette_slots
 from model.core.simulate import forecast_from_draws
 from pipeline.historical import load_calibration_frame, load_results
 
@@ -49,7 +50,7 @@ from .latent import PollPlan, helmert_basis, ilr_decode, ilr_encode, poll_observ
 # nouvel entrant sans candidature 2022) reçoit NEW_ENTRANT_FLOOR (§ci-dessous).
 # Noms EXACTS de data/historical/results_2022.csv (pas de fuzzy-matching ici :
 # ce mapping sert un but différent de celui, plus permissif, de
-# `live_dataset.map_candidate` — associer un slot 2027 à son analogue de
+# `slots.map_candidate` — associer un slot 2027 à son analogue de
 # CAMPAGNE PASSÉE, pas matcher un nom de sondage brut).
 HISTORICAL_2022_ANALOG = {
     "RN": "Marine Le Pen",
@@ -380,7 +381,8 @@ class NowcastData:
         spec §5.2). `deff` / `isotropic_obs_noise` : cf. `DEFF_DEFAULT` et
         `latent.poll_observation_values` — c'est là que se joue la largeur
         des intervalles."""
-        raw_polls = raw_polls[pd.to_datetime(raw_polls["date_fin"]) >= MIN_POLL_DATE]
+        raw_polls = projette_slots(
+            raw_polls[pd.to_datetime(raw_polls["date_fin"]) >= MIN_POLL_DATE])
         if roster_filter_exact:
             raw_polls = filter_scenarios_by_exact_slots(raw_polls, roster_filter_slots)
         else:

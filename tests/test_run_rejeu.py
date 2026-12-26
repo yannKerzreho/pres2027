@@ -26,7 +26,7 @@ class FauxModele:
     roster d'un modèle réel."""
     id = "faux-modele"
 
-    def used_polls(self, raw):
+    def used_polls(self, raw, as_of=None):
         return raw
 
 
@@ -168,3 +168,17 @@ def test_plafond_illimite_par_defaut(site):
     assert ecartees == []
     assert dates == ["2026-08-01", "2026-08-19", "2026-08-20",
                      "2026-08-21", "2026-08-22", "2026-08-25"]
+
+
+def test_rejoue_si_la_liste_change_a_sondages_identiques(site):
+    """Les mêmes sondages peuvent tester deux listes : la comparaison des seules
+    notices laisserait en ligne la prévision de l'ancienne."""
+    raw = _polls(("2026-11-01", "a"), ("2026-11-05", "b"))
+    raw["slot"] = "Le Pen"
+    _publie(site, "2026-11-01", ["a"])
+    f = site / "2026-11-01.json"
+    snap = json.loads(f.read_text())
+    f.write_text(json.dumps({**snap, "nowcast": {"RN": {}}}))
+    assert "2026-11-01" in dates_a_produire(FauxModele(), raw, "2026-11-10")[0]
+    f.write_text(json.dumps({**snap, "nowcast": {"Le Pen": {}}}))
+    assert "2026-11-01" not in dates_a_produire(FauxModele(), raw, "2026-11-10")[0]

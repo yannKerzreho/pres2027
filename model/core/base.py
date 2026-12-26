@@ -178,7 +178,7 @@ class ForecastModel(ABC):
         """{forecast_scrutin: {slot: {...}}, duels_probables: [...], drift_modele}."""
         ...
 
-    def used_polls(self, raw_polls: pd.DataFrame) -> pd.DataFrame:
+    def used_polls(self, raw_polls: pd.DataFrame, as_of: str | None = None) -> pd.DataFrame:
         """Sous-ensemble de `raw_polls` que ce modèle a RÉELLEMENT consommé.
 
         Par défaut : tout. Un modèle qui filtre en interne (roster exact, date
@@ -187,6 +187,9 @@ class ForecastModel(ABC):
         surcharge, le site annonce une base de sondages plus large que celle
         effectivement utilisée : le lecteur croit à une précision qui n'existe
         pas, et les points affichés ne correspondent pas à la courbe tracée.
+
+        `as_of` : date de la prévision, dont dépend la liste étudiée (un retrait
+        peut suivre le dernier sondage). Défaut : date du dernier sondage reçu.
         """
         return raw_polls
 
@@ -236,7 +239,7 @@ def assemble_snapshot(model: ForecastModel, as_of: str, nc: Nowcast, fc: dict,
     # Tout ce qui est publié décrit les sondages RÉELLEMENT utilisés, pas ceux
     # reçus en entrée (cf. `ForecastModel.used_polls`) : annoncer 22 sondages
     # quand le modèle en consomme 6 surestimerait la base aux yeux du lecteur.
-    used = model.used_polls(raw_polls)
+    used = model.used_polls(raw_polls, as_of)
     polls_list = model.display_polls(used)
     n_recus = int(raw_polls["notice"].nunique())
     n_utilises = int(used["notice"].nunique())

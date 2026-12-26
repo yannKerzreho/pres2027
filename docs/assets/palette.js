@@ -82,9 +82,8 @@
     "Knafo":          { parti: "REC",  couleur: "#7A66B0" },
   };
 
-  // Un slot du modèle peut être nommé par le PARTI et non par la personne
-  // (« RN » dans SLOTS, model/core/live_dataset.py). On le rattache ici à la
-  // candidature qu'il représente, plutôt que de dupliquer une couleur.
+  // Snapshots d'avant le 2026-12-26 : la candidature RN y porte le nom du PARTI.
+  // On la rattache ici à la personne, plutôt que de dupliquer une couleur.
   const SLOTS_PARTI = { "RN": "Le Pen" };
 
   const NEUTRES = ["#6B7280", "#8B7355", "#5F7A6B", "#7A6A80", "#4E6A78"];

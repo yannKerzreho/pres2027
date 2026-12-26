@@ -5,17 +5,14 @@ source primaire — cf. son docstring) en observations exploitables par le
 modèle bayésien :
 
   - **canonicalisation** des noms (accents / traits d'union hétérogènes) ;
-  - projection candidat -> **slot de candidature** : là où plusieurs personnalités
-    sont testées en alternative dans les sondages (le RN teste Le Pen *ou* Bardella,
-    le centre Attal *ou* Philippe, ...), le modèle de base n'en retient QU'UNE —
-    l'hypothèse la plus probable actuellement (cf. `SLOTS`) — plutôt que de les
-    fusionner, ce qui diluerait des profils de vote différents ;
+  - AUCUNE liste de candidats ici : `slot` est le nom tel que publié, et la liste
+    étudiée se déduit des sondages et des retraits (cf. `model/core/champs.py`) ;
   - agrégation par (sondage × hypothèse) puis moyenne par sondage → un vecteur de
     parts par slot et par sondage ;
   - calcul de l'horizon (jours avant le 1er tour du 18 avril 2027).
 
-Chaque slot porte son **bloc politique**, ce qui permet d'appliquer les house
-effects calibrés (biais/variance par institut × bloc) de la Phase 1.
+Le regroupement en slots et blocs politiques n'existe plus que dans le modèle de
+labo `bayesian_nowcast` (`slots.py`), hors du site.
 """
 
 from __future__ import annotations
@@ -30,43 +27,6 @@ import pandas as pd
 PARSED = Path(__file__).resolve().parents[2] / "data" / "parsed" / "intentions_2027_wiki.csv"
 ELECTION_T1 = pd.Timestamp("2027-04-18")
 
-# slot -> (bloc, liste de candidats fusionnés). Les alternatives qui ne coexistent
-# jamais dans une même hypothèse sont regroupées en un slot unique.
-#
-# Choix du modèle DE BASE (décidé le 2026-08-09, cf. session de conception) :
-# un seul candidat par bloc là où plusieurs personnalités sont testées en
-# alternative (Centre, PS-PP, LR, RN) — l'hypothèse actuellement la plus
-# probable, PAS une fusion qui dilue des profils de vote différents (Attal et
-# Philippe n'ont pas du tout le même niveau). Modéliser explicitement "qui se
-# présente" (reports de voix si un candidat change) est un chantier séparé,
-# volontairement hors de ce modèle de suivi. Pour changer l'hypothèse
-# retenue : modifier UNIQUEMENT la liste ci-dessous, rien d'autre dans le
-# code n'a besoin de changer (`map_candidate` référence directement `SLOTS`).
-SLOTS = {
-    "Arthaud (LO)":        ("gauche_radicale", ["Nathalie Arthaud"]),
-    # Poutou (NPA) retiré le 2026-08-11 : il n'est pas candidat. Ses dernières
-    # intentions dataient de 2023 (1026 jours avant la dernière mise à jour),
-    # ce qui produisait en plus un IC90 faussement étroit — le poids demi-vie
-    # de ces sondages était tombé à 1e-19, mais le bruit tiré restait celui,
-    # serré, d'un sondage de 1000 personnes (cf. `resample_slot`).
-    "Mélenchon (LFI)":     ("gauche_radicale", ["Jean-Luc Mélenchon"]),
-    # Ruffin retiré le 2026-08-11, imposé par le filtre de roster exact
-    # (`filter_scenarios_by_exact_slots`) : il n'est testé que dans 4 des 86
-    # hypothèses disponibles. Le garder rendait le roster introuvable — ZÉRO
-    # hypothèse ne testait les 11 slots ensemble, le modèle n'avait plus aucune
-    # donnée. Le conserver sans jamais de mesure aurait été pire : le repli à
-    # 1 % lui aurait donné une part du simplexe sans qu'aucun sondage ne l'ait
-    # mesurée.
-    "Roussel (PCF)":       ("gauche", ["Fabien Roussel"]),
-    "Glucksmann (PP)":     ("gauche", ["Raphaël Glucksmann"]),          # alternatives écartées : Olivier Faure, François Hollande
-    "Tondelier (EELV)":    ("ecologistes", ["Marine Tondelier"]),
-    "Philippe (Horizons)": ("centre", ["Édouard Philippe"]),           # alternatives écartées : Gabriel Attal, Sébastien Lecornu, Gérald Darmanin
-    "Retailleau (LR)":     ("droite", ["Bruno Retailleau"]),           # alternative écartée : Laurent Wauquiez (jamais testé en pratique)
-    "Dupont-Aignan":       ("droite_radicale", ["Nicolas Dupont-Aignan"]),
-    "RN":                  ("droite_radicale", ["Marine Le Pen"]),     # alternative écartée : Jordan Bardella (scénario d'inéligibilité)
-    "Zemmour (Reconquête)": ("droite_radicale", ["Éric Zemmour"]),
-}
-
 
 def _fold(s: str) -> str:
     """Clé insensible aux accents / casse / traits d'union pour apparier les noms."""
@@ -74,32 +34,6 @@ def _fold(s: str) -> str:
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = s.lower().replace("-", " ").replace(".", " ")
     return " ".join(s.split())
-
-
-# index : nom canonique folé -> (slot, bloc)
-_CANDIDATE_INDEX = {}
-for slot, (bloc, names) in SLOTS.items():
-    for nm in names:
-        _CANDIDATE_INDEX[_fold(nm)] = (slot, bloc)
-# tokens (dans l'ordre) de chaque nom complet folé, pour le repli nom-de-famille
-_CANDIDATE_TOKENS = [(key.split(), val) for key, val in _CANDIDATE_INDEX.items()]
-
-
-def map_candidate(name: str) -> tuple[str | None, str | None]:
-    """Résout un nom brut vers (slot, bloc). Match exact d'abord (nom complet
-    folé) ; à défaut, repli **nom de famille** : la source Wikipedia des
-    sondages ne publie que le nom de famille en en-tête de colonne ("Le Pen",
-    "Dupont-Aignan"), pas le nom complet — on matche si les tokens du nom brut
-    sont un SUFFIXE des tokens du nom complet (gère les noms composés)."""
-    folded = _fold(name)
-    hit = _CANDIDATE_INDEX.get(folded)
-    if hit is not None:
-        return hit
-    toks = folded.split()
-    if not toks:
-        return (None, None)
-    matches = {val for full_toks, val in _CANDIDATE_TOKENS if full_toks[-len(toks):] == toks}
-    return matches.pop() if len(matches) == 1 else (None, None)
 
 
 def load_live_observations(path: Path | None = None,
@@ -131,10 +65,8 @@ def load_raw_polls(path: Path | None = None, tour: str = "Premier tour",
         df = df[df["date_fin"] <= pd.Timestamp(as_of)]
     df["horizon"] = (ELECTION_T1 - df["date_fin"]).dt.days
     df = df[df["horizon"].notna() & (df["horizon"] >= 0)]
-    # slot/bloc ajoutés comme colonnes (utiles) mais SANS agréger — le brut reste
-    sb = df["candidat"].apply(map_candidate)
-    df["slot"] = sb.apply(lambda x: x[0])
-    df["bloc"] = sb.apply(lambda x: x[1])
+    # `slot` = vocabulaire d'affichage : le nom publié, un candidat = un slot.
+    df["slot"] = df["candidat"]
     # identifiant stable du scénario testé (institut × date × hypothèse) : un
     # modèle qui veut raisonner par scénario (masque de présence/absence des
     # candidats, reports de voix...) fait un simple groupby("scenario_id")
@@ -153,40 +85,6 @@ def load_raw_polls(path: Path | None = None, tour: str = "Premier tour",
                     + "|" + df["hypothese"].fillna("__unique__").astype(str))
     df["scenario_id"] = scenario_key.apply(lambda s: hashlib.sha1(s.encode()).hexdigest()[:12])
     return df.reset_index(drop=True)
-
-
-def filter_scenarios_by_exact_slots(raw: pd.DataFrame,
-                                    slots: set[str] | None = None) -> pd.DataFrame:
-    """Ne garde que les scénarios testant EXACTEMENT `slots` — ni moins, ni plus.
-
-    Un scénario est un `scenario_id` (institut × date × hypothèse), c'est-à-dire
-    un champ de candidats réellement soumis aux sondés. Deux scénarios aux champs
-    différents ne mesurent PAS la même quantité : la part d'Édouard Philippe
-    testé seul au centre n'est pas comparable à sa part testé face à Gabriel
-    Attal, où le vote centriste se partage. Les moyenner revient à additionner
-    des mesures prises dans des unités différentes — et comme le modèle
-    renormalise ensuite chaque tirage sur le simplexe, l'incohérence se propage
-    à tous les candidats, pas seulement à celui dont le champ a changé.
-
-    Sont donc écartés les scénarios auxquels il MANQUE un slot, et ceux qui
-    contiennent un candidat EN PLUS (non mappé vers un slot : Attal, Villepin…).
-    Le second cas est le moins intuitif mais tout aussi disqualifiant — c'est
-    exactement une variation du champ.
-
-    Ce filtre est volontairement coûteux en données. À utiliser quand la
-    cohérence des mesures prime sur leur nombre ; un modèle qui préfère
-    l'inverse peut ne pas l'appeler.
-    """
-    for col in ("scenario_id", "slot"):
-        if col not in raw.columns:
-            raise KeyError(
-                f"colonne '{col}' absente : ce filtre attend la sortie de "
-                f"`load_raw_polls`, qui identifie chaque scénario (institut × date × "
-                f"hypothèse). Une trame construite à la main doit fournir cette colonne.")
-    cible = set(SLOTS) if slots is None else set(slots)
-    ok = [sid for sid, sub in raw.groupby("scenario_id")
-          if set(sub["slot"].dropna()) == cible and not sub["slot"].isna().any()]
-    return raw[raw["scenario_id"].isin(ok)].reset_index(drop=True)
 
 
 def aggregate_to_slots(raw: pd.DataFrame) -> pd.DataFrame:
@@ -218,6 +116,8 @@ def aggregate_to_slots(raw: pd.DataFrame) -> pd.DataFrame:
     df = raw[raw["slot"].notna()].copy()
     if "notice_url" not in df.columns:            # compat si champ absent
         df["notice_url"] = None
+    if "bloc" not in df.columns:                  # labo seulement (bayesian_nowcast)
+        df["bloc"] = None
     df["hypothese"] = df["hypothese"].fillna("__unique__")
 
     # somme par (sondage, hypothèse, slot) — fusionne, au sein d'une même

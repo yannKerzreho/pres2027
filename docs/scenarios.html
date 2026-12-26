@@ -414,15 +414,14 @@ getJSON("./data/models.json")
   .then(() => Promise.all([getJSON(ARTEFACT), chargeDerniersSondages()]))
   .then(([d]) => {
     D = d;
-    // On part de la MÊME liste que l'onglet Suivi (RN = Le Pen), pour que les
-    // deux pages soient lisibles ensemble. « Tout le monde » reste à un clic,
-    // mais ce n'est pas une hypothèse de référence : elle fait concourir Le Pen
-    // ET Bardella, ce qu'aucun scrutin ne verra.
-    // Les candidats RETIRÉS (plus testés depuis 90 jours) restent dans le fit —
-    // leurs sondages y sont — mais on ne les coche pas d'office.
+    // On part de la MÊME liste que l'onglet Suivi (la plus testée des derniers
+    // sondages, cf. model/core/champs.py), pour que les deux pages soient
+    // lisibles ensemble. « Tout le monde » reste à un clic, mais ce n'est pas
+    // une hypothèse de référence : elle fait concourir Le Pen ET Bardella.
+    // Les candidats RETIRÉS (officiellement, ou plus testés depuis 90 jours)
+    // restent dans le fit — leurs sondages y sont — sans être cochés d'office.
     const retires = D.retires || [];
-    const base = (D.champ_modal || D.candidats).filter(x => x !== "Bardella" && !retires.includes(x));
-    if (!base.includes("Le Pen")) base.push("Le Pen");
+    const base = (D.champ_modal || D.candidats).filter(x => !retires.includes(x));
     on = D.candidats.map((c,i) => base.includes(c) && !masque(i));
     rendPicker(); dessine();
     document.getElementById("picker").addEventListener("click", e => {

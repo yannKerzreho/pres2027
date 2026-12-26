@@ -23,6 +23,7 @@ data/parsed/*.csv
 !data/parsed/intentions_2017_wiki.csv
 !data/parsed/intentions_2022_wiki.csv
 !data/parsed/intentions_2027_wiki.csv
+!data/parsed/retraits_2027.csv
 !data/parsed/intentions_2002_wiki.csv
 !data/parsed/intentions_2007_wiki.csv
 !data/parsed/intentions_2012_wiki.csv

@@ -130,6 +130,10 @@ def fetch_sections(page: str = DEFAULT_PAGE) -> list[dict]:
     return _api_get({"action": "parse", "page": page, "prop": "sections"})["parse"]["sections"]
 
 
+def fetch_page_wikitext(page: str = DEFAULT_PAGE) -> str:
+    return _api_get({"action": "parse", "page": page, "prop": "wikitext"})["parse"]["wikitext"]["*"]
+
+
 def fetch_section_wikitext(page: str, section_index: str) -> str:
     return _api_get({"action": "parse", "page": page, "prop": "wikitext",
                      "section": section_index})["parse"]["wikitext"]["*"]
@@ -1082,6 +1086,22 @@ def main():
 
     out_path = Path(args.out) if args.out else DEFAULT_OUT
     out = write_dataset(intentions, out_path)
+
+    # Retraits officiels : page 2027 seulement (les autres années sont closes).
+    # Un échec ici ne doit pas faire perdre les sondages du jour : on garde le
+    # fichier de la veille et on le signale.
+    if args.page == DEFAULT_PAGE and out_path == DEFAULT_OUT:
+        from sondages.retraits import maj_retraits
+        try:
+            r = maj_retraits(fetch_page_wikitext(args.page), intentions["candidat"].unique(),
+                             out_path.with_name("retraits_2027.csv"))
+            print("Retraits officiels : "
+                  + (", ".join(f"{c} ({d})" for c, d in zip(r["candidat"], r["date"])) or "aucun"))
+        except Exception as e:
+            from pipeline.alertes import signale
+            signale("retraits", "retraits de candidature non lus",
+                    f"Lecture impossible ({e!r}) : la liste de la veille est conservée.",
+                    niveau="warning")
 
     print(f"{report['n_tables']} tableaux, {report['n_raw']} lignes brutes -> "
           f"{report['n_kept']} retenues ({report['n_rejected_groups']} groupes "

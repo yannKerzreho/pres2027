@@ -1,14 +1,12 @@
 """`ForecastModel` : branchement de `spatial_pooling` sur le contrat du dépôt.
 
 Le graphe principal du site compare les modèles entre eux, donc il faut qu'ils
-parlent du même champ. Ce modèle raisonne par CANDIDAT (Le Pen ET Bardella sont
-deux paramètres, c'est tout son intérêt) alors que les autres raisonnent par
-SLOT, où le RN est une seule case. Poussé tel quel, le nowcast afficherait le RN
-coupé en deux et le lecteur conclurait à un effondrement.
+parlent du même champ. Ce modèle connaît TOUS les candidats testés (Le Pen ET
+Bardella) : poussé tel quel, le nowcast ferait concourir le RN deux fois.
 
-On projette donc le nowcast sur le champ `SLOTS`, qui se trouve être le champ le
-plus fréquemment testé par les instituts sur 2026 — ce n'est pas un choix
-arbitraire mais l'hypothèse de référence des sondeurs. Tout autre champ reste
+On projette donc le nowcast sur la liste du jour, la même que `gp-pooling` : la
+plus testée des derniers sondages, sans candidat retiré
+(`model/core/champs.py`). Tout autre champ reste
 accessible sans ré-inférence via `pi_draws_for_mask`, et c'est ce que sert
 l'onglet scénarios du site.
 """
@@ -20,7 +18,8 @@ import pandas as pd
 import xarray as xr
 
 from model.core.base import ForecastModel, Nowcast, register
-from model.core.live_dataset import SLOTS
+from model.core.champs import champ_du_jour, retires_au
+from model.core.live_dataset import _fold
 from model.core.simulate import forecast_from_draws
 
 from .fit import fit_spatial_pooling, pi_draws_for_mask
@@ -35,21 +34,6 @@ N_DRAWS_EXPORT = 300
 # qu'on ne veut pas voir publiée non plus ; les fits cassés étaient au-delà de 5.
 RHAT_PUBLIABLE = 1.2
 GRAINE_SECOURS = 2027
-
-
-def _slot_de(candidat: str) -> str | None:
-    """Nom de slot correspondant à un candidat du roster, s'il y en a un.
-
-    Le roster nomme les candidats par leur patronyme (`Le Pen`, `Dupont-Aignan`)
-    là où `SLOTS` porte le nom complet (`Marine Le Pen`) : on teste donc le
-    SUFFIXE. Une première version comparait `candidat in nom.split()`, ce qui
-    échouait silencieusement sur tous les patronymes composés — Le Pen sortait
-    du scénario par défaut, et le nowcast était publié sans le RN.
-    """
-    for slot, (_, membres) in SLOTS.items():
-        if any(candidat == m or m.endswith(" " + candidat) for m in membres):
-            return slot
-    return None
 
 
 @register
@@ -106,23 +90,21 @@ class SpatialPooling(ForecastModel):
                 f"{fit.diagnostics['rhat_max']}, ESS min {fit.diagnostics['ess_min']}, "
                 f"pires sites {fit.diagnostics['rhat_pires_sites']}) : rien n'est publié, "
                 "l'artefact de la veille reste en ligne.")
-        _export_scenarios(fit, as_of)
+        champ = champ_du_jour(polls, as_of)
+        self._champ = {_fold(c) for c in champ["candidats"]}
+        _export_scenarios(fit, as_of, self._champ)
 
-        slots = [(_slot_de(c), i) for i, c in enumerate(fit.candidates)]
-        garde = [(s, i) for s, i in slots if s is not None]
-        if len(garde) < 2:
+        mask = np.array([float(_fold(c) in self._champ) for c in fit.candidates])
+        labels = [c for c, m in zip(fit.candidates, mask) if m]
+        if len(labels) < 2:
             raise RuntimeError(
-                f"aucun candidat du roster ne correspond aux SLOTS : {fit.candidates}")
-        mask = np.zeros(len(fit.candidates))
-        for _, i in garde:
-            mask[i] = 1.0
+                f"aucun candidat du roster dans la liste du jour {champ['candidats']} : "
+                f"{fit.candidates}")
         pi = pi_draws_for_mask(fit, mask)[:, mask.astype(bool)]
-        labels = [s for s, _ in garde]
 
         diag = dict(fit.diagnostics)
-        diag["scenario"] = "champ SLOTS (= champ le plus testé sur 2026)"
-        diag["candidats_hors_scenario"] = [c for c, (s, _) in
-                                           zip(fit.candidates, slots) if s is None]
+        diag["scenario"] = "liste la plus testée des derniers sondages, hors candidats retirés"
+        diag["candidats_hors_scenario"] = [c for c in fit.candidates if c not in labels]
         return Nowcast(
             draws=xr.DataArray(pi, dims=("draw", "candidat"),
                                coords={"candidat": labels}),
@@ -137,7 +119,7 @@ class SpatialPooling(ForecastModel):
         return forecast_from_draws(projeter_au_scrutin(pi, horizon_days, load_law()),
                                    labels, horizon_days)
 
-    def used_polls(self, raw_polls: pd.DataFrame) -> pd.DataFrame:
+    def used_polls(self, raw_polls: pd.DataFrame, as_of: str | None = None) -> pd.DataFrame:
         """Le modèle filtre par date plancher ET par roster : sans cette
         surcharge le site annoncerait une base plus large que celle consommée."""
         raw = raw_polls[pd.to_datetime(raw_polls["date_fin"]) >= MIN_POLL_DATE]
@@ -147,15 +129,15 @@ class SpatialPooling(ForecastModel):
         return raw[raw["candidat"].isin(cands)]
 
     def display_polls(self, raw_polls: pd.DataFrame) -> list[dict]:
-        """Points du graphe dans le vocabulaire SLOTS, pour rester superposable
+        """Points du graphe restreints à la liste du jour, pour rester superposable
         aux autres modèles. On moyenne les hypothèses d'un même sondage qui
         testent le slot — un point par sondage."""
         raw = self.used_polls(raw_polls).copy()
         if raw.empty:
             return []
-        raw["slot"] = [_slot_de(c) for c in raw["candidat"]]
-        raw = raw[raw["slot"].notna()]
-        # part renormalisée sur le champ SLOTS de chaque hypothèse
+        raw["slot"] = raw["candidat"]
+        raw = raw[[_fold(c) in self._champ for c in raw["candidat"]]]
+        # part renormalisée sur la liste du jour dans chaque hypothèse
         raw["hyp"] = raw["hypothese"].fillna("__u__")
         out = []
         for (notice, hyp), g in raw.groupby(["notice", "hyp"], sort=False):
@@ -174,7 +156,7 @@ class SpatialPooling(ForecastModel):
                 for v in moy.values()]
 
 
-def _export_scenarios(fit, as_of: str) -> None:
+def _export_scenarios(fit, as_of: str, champ: set[str]) -> None:
     """Écrit les TIRAGES pour l'onglet scénarios du site.
 
     Le point de l'architecture : pour un champ arbitraire coché par un visiteur,
@@ -191,13 +173,9 @@ def _export_scenarios(fit, as_of: str) -> None:
     from model.core.opinion import load_law
     law = load_law()
 
-    # Champ le plus fréquemment testé : sert de point de départ à l'onglet, pour
-    # que le visiteur parte de l'hypothèse de référence des instituts plutôt que
-    # d'une liste arbitraire.
-    from collections import Counter
-    from .roster import build_poll_arrays
-    tm = fit.tested_mask > 0
-    modal = Counter(tuple(np.flatnonzero(r)) for r in tm).most_common(1)[0][0]
+    # La liste du jour sert de point de départ à l'onglet : la même que la page
+    # Suivi, pour que les deux se lisent ensemble.
+    retires = retires_au(as_of)
 
     S = len(fit.mu_draws)
     sel = np.linspace(0, S - 1, min(N_DRAWS_EXPORT, S)).astype(int)
@@ -206,10 +184,11 @@ def _export_scenarios(fit, as_of: str) -> None:
         "as_of": as_of,
         "candidats": list(fit.candidates),
         "ancres": [round(float(x), 4) for x in fit.anchors],
-        "champ_modal": [fit.candidates[i] for i in modal],
-        # Toujours dans le fit, mais plus testés depuis MAX_LAST_POLL_AGE_DAYS :
-        # la page ne les coche pas par défaut.
-        "retires": list(fit.diagnostics.get("candidats_retires", [])),
+        "champ_modal": [c for c in fit.candidates if _fold(c) in champ],
+        # Toujours dans le fit, mais retirés officiellement ou plus testés depuis
+        # MAX_LAST_POLL_AGE_DAYS : la page ne les coche pas par défaut.
+        "retires": [c for c in fit.candidates if _fold(c) in retires
+                    or c in fit.diagnostics.get("candidats_retires", [])],
         "grille": {"v": [round(float(x), 4) for x in np.asarray(V)],
                    "w": [round(float(x), 6) for x in np.asarray(W)]},
         "tirages": {"mu": r4(fit.mu_draws[sel]), "sigma": r4(fit.sigma_draws[sel]),
