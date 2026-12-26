@@ -6,10 +6,6 @@
    "dernier": "2026-12-17",
    "n_sondages": 99
   },
-  "Arthaud (LO)": {
-   "dernier": "2026-12-17",
-   "n_sondages": 99
-  },
   "Asselineau": {
    "dernier": "2026-11-26",
    "n_sondages": 2
@@ -78,10 +74,6 @@
    "dernier": "2026-12-17",
    "n_sondages": 83
   },
-  "Glucksmann (PP)": {
-   "dernier": "2026-12-17",
-   "n_sondages": 83
-  },
   "Guedj": {
    "dernier": "2026-09-29",
    "n_sondages": 1
@@ -138,15 +130,7 @@
    "dernier": "2026-12-17",
    "n_sondages": 102
   },
-  "Mélenchon (LFI)": {
-   "dernier": "2026-12-17",
-   "n_sondages": 102
-  },
   "Philippe": {
-   "dernier": "2026-12-17",
-   "n_sondages": 96
-  },
-  "Philippe (Horizons)": {
    "dernier": "2026-12-17",
    "n_sondages": 96
   },
@@ -162,15 +146,7 @@
    "dernier": "2023-10-20",
    "n_sondages": 6
   },
-  "RN": {
-   "dernier": "2026-12-17",
-   "n_sondages": 95
-  },
   "Retailleau": {
-   "dernier": "2026-12-17",
-   "n_sondages": 82
-  },
-  "Retailleau (LR)": {
    "dernier": "2026-12-17",
    "n_sondages": 82
   },
@@ -186,10 +162,6 @@
    "dernier": "2026-12-17",
    "n_sondages": 100
   },
-  "Roussel (PCF)": {
-   "dernier": "2026-12-17",
-   "n_sondages": 100
-  },
   "Royal": {
    "dernier": "2026-09-29",
    "n_sondages": 2
@@ -199,10 +171,6 @@
    "n_sondages": 18
   },
   "Tondelier": {
-   "dernier": "2026-12-15",
-   "n_sondages": 86
-  },
-  "Tondelier (EELV)": {
    "dernier": "2026-12-15",
    "n_sondages": 86
   },
@@ -219,10 +187,6 @@
    "n_sondages": 18
   },
   "Zemmour": {
-   "dernier": "2026-12-17",
-   "n_sondages": 101
-  },
-  "Zemmour (Reconquête)": {
    "dernier": "2026-12-17",
    "n_sondages": 101
   }
