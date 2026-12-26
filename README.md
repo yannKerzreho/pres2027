@@ -62,8 +62,8 @@ Spécification complète :
 [`spec_gp_pooling.md`](model/models/gp_pooling/spec_gp_pooling.md).
 
 - **Liste du jour** — aucune liste de candidats n'est écrite à la main : la
-  prévision porte sur la liste la plus testée des 10 derniers sondages, hors
-  candidats officiellement retirés (retraits lus sur Wikipédia, cf.
+  prévision porte sur les candidats testés dans au moins 7 des 10 derniers
+  sondages, hors candidats officiellement retirés (lus sur Wikipédia, cf.
   [`champs.py`](model/core/champs.py)).
 - **Roster exact** — seules sont retenues les hypothèses testant *exactement* ces
   candidats, ni moins ni plus. La part d'un candidat dépend du champ face auquel

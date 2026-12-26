@@ -40,7 +40,7 @@
   <div class="presets">
     <span>Raccourcis&nbsp;:</span>
     <a data-preset="tous">tout le monde</a>
-    <a data-preset="sondage">hypothèse la plus sondée</a>
+    <a data-preset="sondage">liste de la prévision</a>
     <a data-preset="rn-lepen">RN = Le&nbsp;Pen</a>
     <a data-preset="rn-bardella">RN = Bardella</a>
   </div>
@@ -414,8 +414,8 @@ getJSON("./data/models.json")
   .then(() => Promise.all([getJSON(ARTEFACT), chargeDerniersSondages()]))
   .then(([d]) => {
     D = d;
-    // On part de la MÊME liste que l'onglet Suivi (la plus testée des derniers
-    // sondages, cf. model/core/champs.py), pour que les deux pages soient
+    // On part de la MÊME liste que l'onglet Suivi (les candidats en course
+    // dans les derniers sondages, cf. model/core/champs.py), pour que les deux pages soient
     // lisibles ensemble. « Tout le monde » reste à un clic, mais ce n'est pas
     // une hypothèse de référence : elle fait concourir Le Pen ET Bardella.
     // Les candidats RETIRÉS (officiellement, ou plus testés depuis 90 jours)

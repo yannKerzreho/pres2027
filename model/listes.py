@@ -11,8 +11,8 @@ Ce module ajuste le MÊME modèle sur chacune des listes les plus testées, pour
 le lecteur voie aussi ces mesures-là.
 
 La règle de sélection (10 derniers sondages, retraits officiels) et la définition
-d'une liste sont dans `model/core/champs.py`. La première du classement est la
-liste de la prévision.
+d'une liste sont dans `model/core/champs.py`. La première est toujours celle de la
+prévision, les suivantes sont les plus testées des autres.
 
 Sorties (`docs/data/gp-listes/`)
 -------------------------------
@@ -37,8 +37,8 @@ import pandas as pd
 
 from model.core.base import SITE_DATA
 from model.core.champs import (  # noqa: F401  (réexportés)
-    MIN_RECENTS, MIN_TOTAL, N_MAX, N_RECENTS, champ_du_jour, champs, charge_retraits,
-    classement, cle_champ, id_champ,
+    MIN_RECENTS, MIN_TOTAL, N_MAX, N_RECENTS, PART_PRESENCE, champ_du_jour, champs,
+    charge_retraits, classement, cle_champ, id_champ, listes_affichees, presence,
 )
 from model.core.live_dataset import _fold, load_raw_polls
 from model.models.gp_pooling.model import GPPooling
@@ -61,7 +61,7 @@ def historique(ch: pd.DataFrame, as_of, depuis=DEPUIS, retraits=None) -> tuple[l
     precedent: dict[str, dict] = {}
     evenements, entree = [], {}
     for j in jours:
-        courant = {x["cle"]: x for x in classement(ch, j, retraits=retraits)}
+        courant = {x["cle"]: x for x in listes_affichees(ch, j, retraits, ch)}
         jour = str(j.date())
         for cle in courant.keys() - precedent.keys():
             evenements.append({"date": jour, "type": "entree", "id": id_champ(cle),
@@ -92,7 +92,7 @@ def libelle_liste(candidats: list[str], reference: list[str] | None) -> str:
     plus = [a[k] for k in sorted(a.keys() - r.keys())]
     moins = [r[k] for k in sorted(r.keys() - a.keys())]
     if not plus and not moins:
-        return "la plus testée"
+        return "liste de la prévision"
     morceaux = (["avec " + ", ".join(plus)] if plus else []) + \
                (["sans " + ", ".join(moins)] if moins else [])
     return ", ".join(morceaux)
@@ -134,10 +134,11 @@ def produire(raw: pd.DataFrame, as_of: str, dossier: Path | None = None) -> dict
     dossier.mkdir(parents=True, exist_ok=True)
     raw = raw[raw["date_fin"] <= pd.Timestamp(as_of)]
     ch = champs(raw)
-    top = classement(ch, as_of)
+    top = listes_affichees(raw, as_of, ch=ch)
     evenements, depuis = historique(ch, as_of)
-    jour = champ_du_jour(raw, as_of)
-    ref, ref_noms = (jour["cle"], jour["candidats"]) if jour else (None, None)
+    ref, ref_noms = (top[0]["cle"], top[0]["candidats"]) if top else (None, None)
+    n_presence, _ = presence(ch, as_of)
+    nom = {_fold(c): c for noms in ch["candidats"] for c in noms}
 
     listes, gardes = [], {"listes.json"}
     for rang, e in enumerate(top, 1):
@@ -169,7 +170,10 @@ def produire(raw: pd.DataFrame, as_of: str, dossier: Path | None = None) -> dict
         "as_of": as_of, "genere_le": date.today().isoformat(),
         "regle": {"n_recents": N_RECENTS, "n_max": N_MAX, "min_recents": MIN_RECENTS,
                   "min_total": MIN_TOTAL,
+                  "part_presence": PART_PRESENCE,
                   "champ": "ensemble exact des candidats testés dans l'hypothèse"},
+        # sondages récents testant chaque candidat (au moins une hypothèse)
+        "presence": {nom[c]: k for c, k in sorted(n_presence.items(), key=lambda x: (-x[1], x[0]))},
         "retraits": {c: str(j.date()) for c, j in charge_retraits().items()
                      if j <= pd.Timestamp(as_of)},
         "reference": {"cle": ref, "id": id_champ(ref) if ref else None,

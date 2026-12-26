@@ -4,9 +4,8 @@ Le graphe principal du site compare les modèles entre eux, donc il faut qu'ils
 parlent du même champ. Ce modèle connaît TOUS les candidats testés (Le Pen ET
 Bardella) : poussé tel quel, le nowcast ferait concourir le RN deux fois.
 
-On projette donc le nowcast sur la liste du jour, la même que `gp-pooling` : la
-plus testée des derniers sondages, sans candidat retiré
-(`model/core/champs.py`). Tout autre champ reste
+On projette donc le nowcast sur la liste du jour, la même que `gp-pooling` :
+les candidats en course dans les derniers sondages (`model/core/champs.py`). Tout autre champ reste
 accessible sans ré-inférence via `pi_draws_for_mask`, et c'est ce que sert
 l'onglet scénarios du site.
 """
@@ -103,7 +102,7 @@ class SpatialPooling(ForecastModel):
         pi = pi_draws_for_mask(fit, mask)[:, mask.astype(bool)]
 
         diag = dict(fit.diagnostics)
-        diag["scenario"] = "liste la plus testée des derniers sondages, hors candidats retirés"
+        diag["scenario"] = "candidats en course dans les derniers sondages, hors retirés"
         diag["candidats_hors_scenario"] = [c for c in fit.candidates if c not in labels]
         return Nowcast(
             draws=xr.DataArray(pi, dims=("draw", "candidat"),

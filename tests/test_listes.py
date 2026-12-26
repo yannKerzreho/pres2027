@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from model.core.live_dataset import load_raw_polls
-from model.core.champs import champ_du_jour
+from model.core.champs import PART_PRESENCE, champ_du_jour, presence
 from model.listes import (
     GPListe, champs, classement, cle_champ, historique, id_champ, libelle_liste, produire,
 )
@@ -90,13 +90,13 @@ def test_historique_note_entrees_et_sorties():
     evts, depuis = historique(champs(_raw(sondages)), "2026-03-01", depuis="2026-01-01")
     entrees = [(e["date"], e["id"]) for e in evts if e["type"] == "entree"]
     sorties = [(e["date"], e["id"]) for e in evts if e["type"] == "sortie"]
-    assert ("2026-01-03", id_champ(cle_champ(A))) in entrees     # 3e sondage : MIN_TOTAL
+    assert ("2026-01-01", id_champ(cle_champ(A))) in entrees     # prévision : sans plancher
     assert any(i == id_champ(cle_champ(A)) for _, i in sorties)   # poussée hors des 10 derniers
     assert depuis == {cle_champ(B): "2026-02-03"}
 
 
 def test_libelle_dit_la_difference_avec_la_prevision():
-    assert libelle_liste(A, A) == "la plus testée"
+    assert libelle_liste(A, A) == "liste de la prévision"
     assert libelle_liste(B, A) == "avec Attal, sans Philippe"
     assert libelle_liste(A + ["Attal"], A) == "avec Attal"
 
@@ -123,12 +123,31 @@ def test_historique_note_la_sortie_au_jour_du_retrait():
 
 
 def test_prevision_sans_liste_ecrite_a_la_main():
-    """gp-pooling suit la liste la plus testée, quels que soient les candidats."""
+    """gp-pooling suit la liste des sondages, quels que soient les candidats."""
     X = ["Inconnu", "Nouveau", "Le Pen"]
     raw = _raw([(f"s{i}", f"2026-10-0{i + 1}", [X]) for i in range(3)] + [("t", "2026-10-09", [A])])
     raw["slot"] = raw["candidat"]
     used = GPPooling().used_polls(raw, "2026-10-31")
     assert set(used["slot"]) == set(X) and used["notice"].nunique() == 3
+
+
+def test_un_candidat_teste_partout_est_dans_la_prevision():
+    """2026-12-26 : Lisnard, dans 10 sondages sur 10, était absent de la prévision
+    parce que les grandes listes s'éparpillent en variantes."""
+    grand = A + ["Lisnard", "Retailleau"]
+    raw = _raw([("s1", "2026-10-01", [grand + ["Riner"], A]), ("s2", "2026-10-02", [grand + ["Polony"], A]),
+                ("s3", "2026-10-03", [grand, A]), ("s4", "2026-10-04", [grand + ["Villepin"], A])])
+    assert classement(champs(raw), "2026-10-31", retraits={})[0]["cle"] == cle_champ(A)
+    choisi = champ_du_jour(raw, "2026-10-31", {})["candidats"]
+    assert {"Lisnard", "Retailleau"} <= set(choisi)
+
+
+def test_prevision_reelle_contient_tous_les_candidats_en_course():
+    raw = load_raw_polls(as_of="2026-12-17")
+    n, total = presence(champs(raw), "2026-12-17")
+    choisi = set(champ_du_jour(raw, "2026-12-17")["cle"].split("|"))
+    assert {c for c, k in n.items() if k >= PART_PRESENCE * total} <= choisi
+    assert "lisnard" in choisi and "tondelier" not in n
 
 
 def test_tondelier_absente_de_la_prevision_apres_son_retrait():
@@ -162,7 +181,7 @@ def test_produire_ecrit_le_manifeste_et_nettoie(raw_reel, tmp_path):
     m = produire(raw_reel, "2026-11-13", dossier=tmp_path)
     assert not (tmp_path / "perimee.json").exists()
     assert 1 <= len(m["listes"]) <= 3
-    assert m["listes"][0]["reference"]             # la plus testée EST la prévision
+    assert m["listes"][0]["reference"]             # la prévision en tête
     for x in m["listes"]:
         if x["reference"]:
             assert x["fichier"] is None            # le front réutilise le snapshot gp-pooling

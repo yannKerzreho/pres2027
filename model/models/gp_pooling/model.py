@@ -26,8 +26,8 @@ version de la spec (elle dégrade la vraisemblance de 465 unités).
 
 Roster exact
 ------------
-On ne consomme que les hypothèses testant EXACTEMENT la liste du jour : la plus
-testée des derniers sondages, sans candidat retiré (`model/core/champs.py`). Le CLR suppose un champ complet, et deux
+On ne consomme que les hypothèses testant EXACTEMENT la liste du jour, celle des
+candidats en course dans les derniers sondages (`model/core/champs.py`). Le CLR suppose un champ complet, et deux
 champs différents ne mesurent pas la même quantité. C'est ce qui rend ce modèle
 nettement plus simple que sa première version : aucune imputation des slots
 manquants n'est nécessaire.
@@ -166,8 +166,8 @@ class GPPooling(ForecastModel):
     avertissement = ("Attention : ce sont des probabilités, pas des prédictions. Seuls "
                      "les sondages testant exactement la même liste de candidats sont "
                      "comparables, d'où le faible nombre de points. La prévision porte sur "
-                     "la liste la plus testée du moment : un candidat absent de cette liste "
-                     "n'y figure pas, même s'il est en campagne.")
+                     "la liste des candidats régulièrement testés dans les derniers sondages, "
+                     "hors candidats retirés.")
     trains_on_history = True
     # Rubrique « Suivi des intentions » : les quatre critères d'acceptation de la
     # spec §8 sont atteints (couverture prédictive 0,870 / 0,900 / 0,906 / 0,900

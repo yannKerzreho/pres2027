@@ -310,9 +310,8 @@ function renderDuels(latest){
 // Les sondages ne se comparent qu'à champ identique : chaque liste testée est
 // une courbe à part, ajustée sur TOUT son historique. `listes.json` dit quelles
 // listes sont les plus testées en ce moment ; la courbe d'une liste n'est
-// chargée qu'au clic (l'accueil reste à un seul snapshot). La plus testée est
-// aussi celle de la prévision : elle n'a pas de fichier, c'est le snapshot du
-// modèle, déjà chargé.
+// chargée qu'au clic (l'accueil reste à un seul snapshot). Celle de la prévision
+// n'a pas de fichier : c'est le snapshot du modèle, déjà chargé.
 let LISTES=null, LISTE=null;
 const COURBES={};
 
@@ -328,20 +327,20 @@ function boutonsListes(){
   return ls;
 }
 
-// Sur quelle liste porte la prévision, et qui n'y est PAS : un candidat testé
-// ailleurs mais absent de cette liste disparaît des barres, le lecteur doit
-// savoir que c'est la liste et non un score nul.
+// Sur quelle liste porte la prévision, et qui n'y est PAS : un candidat testé de
+// temps en temps manque aux barres, le lecteur doit savoir que c'est la règle et
+// non un score nul.
 function renderListePrevision(){
   const p=document.getElementById("listePrevision");
   const ref=LISTES?.reference?.candidats;
   p.hidden=!(COURANT==="gp-pooling" && ref);
   if(p.hidden) return;
-  const n=LISTES.regle?.n_recents??10;
-  const absents=[...new Set((LISTES.listes||[]).flatMap(x=>x.candidats||[]))]
-    .filter(c=>!ref.includes(c)).sort((a,b)=>a.localeCompare(b,"fr"));
-  p.innerHTML=`Liste étudiée : <b>${echappe(ref.join(", "))}</b>. C'est la plus testée des
-    ${n} derniers sondages, hors candidats officiellement retirés ; elle change donc avec eux.`+
-    (absents.length?` Testés dans d'autres listes et absents de celle-ci : ${echappe(absents.join(", "))}.`:"");
+  const n=LISTES.regle?.n_recents??10, seuil=Math.ceil(n*(LISTES.regle?.part_presence??0.7)-1e-9);
+  const absents=Object.entries(LISTES.presence||{}).filter(([c])=>!ref.includes(c))
+    .map(([c,k])=>`${echappe(c)} (${k} sur ${n})`);
+  p.innerHTML=`Candidats retenus : <b>${echappe(ref.join(", "))}</b>. La liste réunit ceux que testent
+    au moins ${seuil} des ${n} derniers sondages, hors candidats officiellement retirés.`+
+    (absents.length?` Testés moins souvent : ${absents.join(", ")}.`:"");
 }
 
 function renderListes(){
@@ -369,10 +368,9 @@ function renderListes(){
   });
   const n=LISTES.regle?.n_recents??10;
   const compo=LISTE.candidats?`Candidats : ${echappe(LISTE.candidats.join(", "))}.<br>`:"";
-  const etat=compo+(LISTE.hors_classement
-    ? `Cette liste n'est plus parmi les plus testées des ${n} derniers sondages.`
-    : `Testée dans <b>${LISTE.n_recents}</b> des ${n} derniers sondages`+
-      (LISTE.dans_le_classement_depuis?`, parmi les plus testées depuis le ${dateCourte(LISTE.dans_le_classement_depuis)}`:"")+
+  const etat=compo+(LISTE.hors_classement ? ""
+    : `Cette liste exacte est testée dans <b>${LISTE.n_recents}</b> des ${n} derniers sondages`+
+      (LISTE.dans_le_classement_depuis?`, affichée depuis le ${dateCourte(LISTE.dans_le_classement_depuis)}`:"")+
       ` · courbe ajustée sur ses <b>${LISTE.n_total}</b> sondages.`);
   // Mouvements groupés par jour : un sondage qui fait entrer une liste en fait
   // souvent sortir une autre le même jour, et c'est cette paire qu'on lit.
@@ -384,7 +382,7 @@ function renderListes(){
       j.sortie.length?`sortie de ${j.sortie.join(", ")}`:""].filter(Boolean).join(" ; ");
   });
   document.getElementById("listesNote").innerHTML=etat+
-    (evts.length?`<br><span class="mouvements">Derniers mouvements du classement — ${evts.join(" · ")}</span>`:"");
+    (evts.length?`<br><span class="mouvements">Derniers changements de listes — ${evts.join(" · ")}</span>`:"");
 }
 
 // Chart B : intentions + sondages en points, pour la liste choisie.
