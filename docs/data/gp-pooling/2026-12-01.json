@@ -5,183 +5,246 @@
     "genere_le": "2026-12-26",
     "as_of": "2026-12-01",
     "scrutin_t1": "2027-04-18",
-    "n_sondages": 7,
+    "n_sondages": 2,
     "n_sondages_disponibles": 92,
     "horizon_prevision_jours": 138,
     "instituts": [
-      "Cluster17",
-      "Elabe",
-      "Ifop",
-      "Ipsos",
-      "Opinion Way",
+      "Harris Interactive",
       "YouGov"
     ]
   },
   "nowcast": {
     "Arthaud": {
-      "mean": 0.0067,
+      "mean": 0.0103,
       "ic90": [
-        0.0047,
-        0.0093
+        0.0069,
+        0.0147
+      ]
+    },
+    "Attal": {
+      "mean": 0.0403,
+      "ic90": [
+        0.0299,
+        0.0526
       ]
     },
     "Dupont-Aignan": {
-      "mean": 0.0223,
+      "mean": 0.0139,
       "ic90": [
-        0.0166,
-        0.0289
+        0.0095,
+        0.019
       ]
     },
     "Glucksmann": {
-      "mean": 0.1137,
+      "mean": 0.101,
       "ic90": [
-        0.0887,
-        0.1412
+        0.0773,
+        0.1272
       ]
     },
     "Le Pen": {
-      "mean": 0.3246,
+      "mean": 0.3101,
       "ic90": [
-        0.2711,
-        0.3805
+        0.2558,
+        0.3673
       ]
     },
     "Lisnard": {
-      "mean": 0.0939,
+      "mean": 0.1013,
       "ic90": [
-        0.0731,
-        0.117
+        0.0784,
+        0.1278
       ]
     },
     "Mélenchon": {
-      "mean": 0.1817,
+      "mean": 0.1738,
       "ic90": [
-        0.1449,
-        0.221
+        0.1372,
+        0.2144
       ]
     },
     "Philippe": {
-      "mean": 0.117,
+      "mean": 0.0818,
       "ic90": [
-        0.0914,
-        0.1453
+        0.063,
+        0.1036
       ]
     },
     "Retailleau": {
-      "mean": 0.0545,
+      "mean": 0.0475,
       "ic90": [
-        0.0419,
-        0.0694
+        0.0358,
+        0.0615
+      ]
+    },
+    "Riner": {
+      "mean": 0.0366,
+      "ic90": [
+        0.0271,
+        0.0479
       ]
     },
     "Roussel": {
-      "mean": 0.0237,
+      "mean": 0.0138,
       "ic90": [
-        0.018,
-        0.0305
+        0.0096,
+        0.0191
       ]
     },
     "Tondelier": {
-      "mean": 0.0297,
+      "mean": 0.0255,
       "ic90": [
-        0.0224,
-        0.0382
+        0.0182,
+        0.0343
+      ]
+    },
+    "Villepin": {
+      "mean": 0.0138,
+      "ic90": [
+        0.0096,
+        0.0191
       ]
     },
     "Zemmour": {
-      "mean": 0.0321,
+      "mean": 0.0303,
       "ic90": [
-        0.0243,
-        0.0412
+        0.0223,
+        0.04
       ]
     }
   },
   "forecast_scrutin": {
     "Arthaud": {
-      "part_moyenne": 0.0072,
+      "part_moyenne": 0.0108,
       "ic90": [
-        0.0021,
-        0.0167
+        0.0032,
+        0.0246
       ],
       "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0021,
-        0.0038,
-        0.0059,
+        0.0032,
+        0.0057,
         0.009,
-        0.0167
+        0.0136,
+        0.0246
       ],
       "densite": {
-        "x0": 0.0012,
-        "dx": 0.001223,
+        "x0": 0.0016,
+        "dx": 0.001804,
         "y": [
-          45,
-          96,
+          41,
+          93,
           100,
-          89,
-          72,
+          81,
+          77,
           59,
-          40,
-          30,
-          22,
-          22,
-          15,
-          10,
-          7,
+          48,
+          38,
+          25,
+          20,
+          13,
+          13,
+          9,
+          4,
+          6,
           5,
-          5,
-          5,
+          3,
           3,
           1,
           2,
           1,
           2,
           1,
-          0,
+          1
+        ]
+      }
+    },
+    "Attal": {
+      "part_moyenne": 0.0416,
+      "ic90": [
+        0.0125,
+        0.0948
+      ],
+      "p_qualifie_top2": 0.0115,
+      "p_arrive_premier": 0.0015,
+      "quantiles": [
+        0.0125,
+        0.0231,
+        0.035,
+        0.052,
+        0.0948
+      ],
+      "densite": {
+        "x0": 0.0075,
+        "dx": 0.006645,
+        "y": [
+          46,
+          86,
+          100,
+          92,
+          79,
+          66,
+          45,
+          34,
+          31,
+          22,
+          15,
+          13,
+          8,
+          7,
+          8,
+          5,
+          4,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
           1
         ]
       }
     },
     "Dupont-Aignan": {
-      "part_moyenne": 0.0234,
+      "part_moyenne": 0.0147,
       "ic90": [
-        0.007,
-        0.0528
+        0.0042,
+        0.0344
       ],
-      "p_qualifie_top2": 0.0005,
+      "p_qualifie_top2": 0.0003,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.007,
-        0.0126,
-        0.0192,
-        0.0298,
-        0.0528
+        0.0042,
+        0.0078,
+        0.0119,
+        0.0182,
+        0.0344
       ],
       "densite": {
-        "x0": 0.0043,
-        "dx": 0.003673,
+        "x0": 0.0024,
+        "dx": 0.002559,
         "y": [
-          48,
-          92,
+          47,
           100,
-          96,
-          76,
+          100,
+          95,
+          70,
           56,
-          46,
-          38,
+          42,
           32,
-          23,
-          18,
-          11,
-          10,
-          7,
-          6,
-          3,
+          22,
+          15,
+          15,
+          9,
+          8,
+          4,
+          4,
           4,
           3,
           3,
           2,
+          1,
           1,
           1,
           1,
@@ -190,273 +253,319 @@
       }
     },
     "Glucksmann": {
-      "part_moyenne": 0.1167,
+      "part_moyenne": 0.1011,
       "ic90": [
-        0.0382,
-        0.2489
+        0.0346,
+        0.2137
       ],
-      "p_qualifie_top2": 0.2052,
-      "p_arrive_premier": 0.056,
+      "p_qualifie_top2": 0.1815,
+      "p_arrive_premier": 0.0385,
       "quantiles": [
-        0.0382,
-        0.0695,
-        0.1022,
-        0.1456,
-        0.2489
+        0.0346,
+        0.0597,
+        0.0896,
+        0.127,
+        0.2137
       ],
       "densite": {
-        "x0": 0.0214,
-        "dx": 0.014456,
+        "x0": 0.0192,
+        "dx": 0.012946,
         "y": [
           29,
-          59,
-          84,
+          61,
           100,
+          97,
           88,
-          85,
-          72,
-          70,
-          50,
-          29,
-          35,
-          26,
-          21,
-          18,
-          12,
-          8,
-          10,
-          7,
-          4,
-          5,
-          2,
-          2,
-          2,
-          2
-        ]
-      }
-    },
-    "Le Pen": {
-      "part_moyenne": 0.3102,
-      "ic90": [
-        0.135,
-        0.5397
-      ],
-      "p_qualifie_top2": 0.8825,
-      "p_arrive_premier": 0.6705,
-      "quantiles": [
-        0.135,
-        0.2181,
-        0.2947,
-        0.3884,
-        0.5397
-      ],
-      "densite": {
-        "x0": 0.0753,
-        "dx": 0.024655,
-        "y": [
-          11,
-          25,
-          43,
-          64,
-          80,
-          85,
-          100,
-          96,
-          94,
-          77,
-          85,
-          77,
-          69,
-          59,
-          42,
-          41,
-          28,
-          28,
-          20,
-          17,
-          13,
-          10,
-          7,
-          4
-        ]
-      }
-    },
-    "Lisnard": {
-      "part_moyenne": 0.0951,
-      "ic90": [
-        0.0314,
-        0.2028
-      ],
-      "p_qualifie_top2": 0.124,
-      "p_arrive_premier": 0.033,
-      "quantiles": [
-        0.0314,
-        0.0548,
-        0.0808,
-        0.121,
-        0.2028
-      ],
-      "densite": {
-        "x0": 0.0179,
-        "dx": 0.012465,
-        "y": [
-          33,
-          74,
-          100,
-          98,
-          100,
-          78,
-          64,
-          55,
+          84,
+          75,
+          60,
           48,
-          32,
-          30,
-          26,
-          19,
-          16,
+          37,
+          27,
+          27,
+          17,
+          12,
           11,
-          7,
-          7,
+          10,
+          6,
           6,
           4,
-          4,
-          4,
-          2,
+          3,
+          3,
+          3,
           1,
           1
         ]
       }
     },
-    "Mélenchon": {
-      "part_moyenne": 0.1784,
+    "Le Pen": {
+      "part_moyenne": 0.3011,
       "ic90": [
-        0.0659,
-        0.3528
+        0.1285,
+        0.5259
       ],
-      "p_qualifie_top2": 0.5323,
-      "p_arrive_premier": 0.1785,
+      "p_qualifie_top2": 0.8982,
+      "p_arrive_premier": 0.6945,
       "quantiles": [
-        0.0659,
-        0.1122,
-        0.1598,
-        0.2287,
-        0.3528
+        0.1285,
+        0.2083,
+        0.2882,
+        0.3777,
+        0.5259
       ],
       "densite": {
-        "x0": 0.0388,
-        "dx": 0.019062,
+        "x0": 0.0785,
+        "dx": 0.024306,
         "y": [
-          23,
-          52,
-          72,
-          96,
+          20,
+          34,
+          55,
+          75,
+          82,
+          91,
+          94,
+          98,
+          95,
           100,
-          85,
-          84,
-          72,
-          58,
-          49,
-          50,
-          41,
-          31,
+          77,
+          71,
+          67,
+          52,
+          45,
+          44,
+          26,
+          25,
           23,
-          17,
-          16,
           12,
+          10,
+          9,
+          5,
+          6
+        ]
+      }
+    },
+    "Lisnard": {
+      "part_moyenne": 0.1019,
+      "ic90": [
+        0.0327,
+        0.2172
+      ],
+      "p_qualifie_top2": 0.189,
+      "p_arrive_premier": 0.0447,
+      "quantiles": [
+        0.0327,
+        0.0609,
+        0.0877,
+        0.1287,
+        0.2172
+      ],
+      "densite": {
+        "x0": 0.0184,
+        "dx": 0.013402,
+        "y": [
+          32,
+          66,
+          84,
+          100,
+          99,
+          80,
+          63,
+          60,
+          48,
+          36,
+          28,
+          21,
+          18,
+          10,
+          13,
+          8,
+          7,
+          4,
+          5,
+          4,
+          2,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    "Mélenchon": {
+      "part_moyenne": 0.171,
+      "ic90": [
+        0.0606,
+        0.3423
+      ],
+      "p_qualifie_top2": 0.5775,
+      "p_arrive_premier": 0.1988,
+      "quantiles": [
+        0.0606,
+        0.1055,
+        0.1531,
+        0.2188,
+        0.3423
+      ],
+      "densite": {
+        "x0": 0.0341,
+        "dx": 0.01878,
+        "y": [
+          25,
+          50,
+          76,
+          100,
+          96,
+          89,
+          85,
+          67,
+          57,
+          57,
+          46,
+          37,
+          30,
+          24,
+          22,
+          14,
+          14,
+          9,
           9,
           6,
-          7,
-          6,
-          3,
-          3,
-          3
+          5,
+          4,
+          2,
+          2
         ]
       }
     },
     "Philippe": {
-      "part_moyenne": 0.1217,
+      "part_moyenne": 0.0838,
       "ic90": [
-        0.041,
-        0.2554
+        0.0265,
+        0.1781
       ],
-      "p_qualifie_top2": 0.2273,
-      "p_arrive_premier": 0.057,
+      "p_qualifie_top2": 0.11,
+      "p_arrive_premier": 0.0185,
       "quantiles": [
-        0.041,
-        0.0723,
-        0.1077,
-        0.1543,
-        0.2554
+        0.0265,
+        0.0483,
+        0.0717,
+        0.1081,
+        0.1781
       ],
       "densite": {
-        "x0": 0.0221,
-        "dx": 0.014102,
+        "x0": 0.0143,
+        "dx": 0.010761,
         "y": [
-          24,
-          56,
-          90,
+          32,
+          63,
+          97,
           100,
-          90,
-          89,
-          89,
-          70,
-          58,
-          45,
-          38,
-          35,
-          31,
-          22,
-          13,
-          14,
-          11,
+          96,
+          81,
+          66,
+          61,
+          49,
+          42,
+          32,
+          28,
+          21,
+          18,
+          12,
           10,
-          6,
-          6,
-          6,
+          9,
           4,
+          6,
+          3,
           4,
+          1,
+          3,
           1
         ]
       }
     },
     "Retailleau": {
-      "part_moyenne": 0.0572,
+      "part_moyenne": 0.0499,
       "ic90": [
-        0.0178,
-        0.1258
+        0.0149,
+        0.1113
       ],
-      "p_qualifie_top2": 0.0232,
-      "p_arrive_premier": 0.0043,
+      "p_qualifie_top2": 0.022,
+      "p_arrive_premier": 0.0027,
       "quantiles": [
-        0.0178,
-        0.0323,
-        0.0488,
-        0.073,
-        0.1258
+        0.0149,
+        0.0283,
+        0.0418,
+        0.0631,
+        0.1113
       ],
       "densite": {
-        "x0": 0.0094,
-        "dx": 0.007937,
+        "x0": 0.0085,
+        "dx": 0.00748,
         "y": [
-          34,
-          74,
+          38,
+          73,
+          94,
           100,
-          99,
-          96,
-          82,
-          62,
-          52,
-          47,
+          77,
+          66,
+          54,
+          41,
           32,
-          27,
-          20,
+          26,
+          18,
           16,
+          13,
+          9,
+          8,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "Riner": {
+      "part_moyenne": 0.037,
+      "ic90": [
+        0.0119,
+        0.0842
+      ],
+      "p_qualifie_top2": 0.005,
+      "p_arrive_premier": 0.0005,
+      "quantiles": [
+        0.0119,
+        0.0209,
+        0.031,
+        0.0467,
+        0.0842
+      ],
+      "densite": {
+        "x0": 0.0067,
+        "dx": 0.005122,
+        "y": [
+          32,
+          74,
+          92,
+          100,
+          77,
+          68,
+          59,
+          40,
+          38,
+          28,
+          22,
+          18,
+          13,
           10,
-          11,
-          7,
-          7,
+          8,
+          6,
           5,
-          3,
+          5,
+          5,
           3,
           3,
           2,
@@ -466,137 +575,183 @@
       }
     },
     "Roussel": {
-      "part_moyenne": 0.0249,
+      "part_moyenne": 0.0144,
       "ic90": [
-        0.0073,
-        0.057
+        0.0041,
+        0.0335
       ],
-      "p_qualifie_top2": 0.0005,
+      "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0073,
-        0.0134,
-        0.0204,
-        0.0311,
-        0.057
+        0.0041,
+        0.0077,
+        0.0118,
+        0.0183,
+        0.0335
       ],
       "densite": {
-        "x0": 0.0042,
-        "dx": 0.003982,
+        "x0": 0.0022,
+        "dx": 0.002365,
         "y": [
-          45,
-          90,
-          100,
+          46,
           97,
-          75,
+          100,
+          100,
+          80,
           64,
-          49,
-          36,
-          27,
-          19,
+          45,
+          38,
+          31,
+          21,
           16,
           12,
-          11,
-          7,
-          6,
+          12,
+          10,
+          5,
           5,
           4,
           3,
-          2,
-          2,
-          2,
-          2,
-          2,
-          1
+          3,
+          1,
+          1,
+          1,
+          1,
+          0
         ]
       }
     },
     "Tondelier": {
-      "part_moyenne": 0.0308,
+      "part_moyenne": 0.0264,
       "ic90": [
-        0.009,
-        0.0679
+        0.0078,
+        0.0603
       ],
-      "p_qualifie_top2": 0.002,
-      "p_arrive_premier": 0.0003,
+      "p_qualifie_top2": 0.0018,
+      "p_arrive_premier": 0.0,
       "quantiles": [
-        0.009,
-        0.017,
-        0.0261,
-        0.0388,
-        0.0679
+        0.0078,
+        0.0142,
+        0.0215,
+        0.0331,
+        0.0603
       ],
       "densite": {
-        "x0": 0.0048,
-        "dx": 0.004828,
+        "x0": 0.0043,
+        "dx": 0.00434,
         "y": [
-          40,
-          82,
+          38,
+          78,
           100,
-          92,
-          93,
-          74,
-          50,
-          41,
-          34,
-          24,
+          82,
+          69,
+          54,
+          36,
+          30,
+          25,
           19,
           14,
+          13,
+          8,
+          7,
+          5,
+          3,
+          2,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "Villepin": {
+      "part_moyenne": 0.0144,
+      "ic90": [
+        0.0042,
+        0.0335
+      ],
+      "p_qualifie_top2": 0.0,
+      "p_arrive_premier": 0.0,
+      "quantiles": [
+        0.0042,
+        0.0078,
+        0.0119,
+        0.0182,
+        0.0335
+      ],
+      "densite": {
+        "x0": 0.0026,
+        "dx": 0.002273,
+        "y": [
+          50,
+          83,
+          100,
+          90,
+          68,
+          60,
+          50,
+          35,
+          27,
+          22,
+          16,
           12,
-          7,
-          7,
+          8,
+          8,
+          6,
           4,
           4,
-          2,
+          3,
           2,
           2,
           1,
-          1,
           2,
+          1,
           1
         ]
       }
     },
     "Zemmour": {
-      "part_moyenne": 0.0344,
+      "part_moyenne": 0.0318,
       "ic90": [
-        0.0104,
-        0.077
+        0.0095,
+        0.0717
       ],
-      "p_qualifie_top2": 0.0025,
-      "p_arrive_premier": 0.0005,
+      "p_qualifie_top2": 0.0032,
+      "p_arrive_premier": 0.0003,
       "quantiles": [
-        0.0104,
-        0.0191,
-        0.0284,
-        0.0434,
-        0.077
+        0.0095,
+        0.0175,
+        0.0268,
+        0.0401,
+        0.0717
       ],
       "densite": {
-        "x0": 0.0056,
-        "dx": 0.005517,
+        "x0": 0.0049,
+        "dx": 0.004832,
         "y": [
-          39,
-          79,
-          100,
-          96,
-          75,
-          61,
-          49,
           34,
-          29,
+          77,
+          100,
+          91,
+          82,
+          68,
+          54,
+          44,
+          37,
           24,
-          13,
           15,
-          10,
-          7,
-          5,
+          13,
+          12,
+          11,
+          8,
+          3,
+          3,
+          3,
+          3,
+          3,
           2,
-          4,
-          2,
-          2,
-          2,
-          1,
           1,
           1,
           1
@@ -610,56 +765,56 @@
         "Le Pen",
         "Mélenchon"
       ],
-      "probabilite": 0.4455
-    },
-    {
-      "candidats": [
-        "Le Pen",
-        "Philippe"
-      ],
-      "probabilite": 0.172
-    },
-    {
-      "candidats": [
-        "Glucksmann",
-        "Le Pen"
-      ],
-      "probabilite": 0.1512
+      "probabilite": 0.494
     },
     {
       "candidats": [
         "Le Pen",
         "Lisnard"
       ],
-      "probabilite": 0.0917
-    },
-    {
-      "candidats": [
-        "Mélenchon",
-        "Philippe"
-      ],
-      "probabilite": 0.0355
+      "probabilite": 0.1452
     },
     {
       "candidats": [
         "Glucksmann",
-        "Mélenchon"
+        "Le Pen"
       ],
-      "probabilite": 0.0315
+      "probabilite": 0.142
     },
     {
       "candidats": [
         "Le Pen",
-        "Retailleau"
+        "Philippe"
       ],
-      "probabilite": 0.0182
+      "probabilite": 0.0815
     },
     {
       "candidats": [
         "Lisnard",
         "Mélenchon"
       ],
-      "probabilite": 0.0168
+      "probabilite": 0.0307
+    },
+    {
+      "candidats": [
+        "Glucksmann",
+        "Mélenchon"
+      ],
+      "probabilite": 0.0265
+    },
+    {
+      "candidats": [
+        "Mélenchon",
+        "Philippe"
+      ],
+      "probabilite": 0.0203
+    },
+    {
+      "candidats": [
+        "Le Pen",
+        "Retailleau"
+      ],
+      "probabilite": 0.0158
     }
   ],
   "drift_modele": "l'opinion a encore 138 jours pour bouger d'ici au vote, et le résultat des urnes s'écarte toujours un peu des intentions déclarées",
@@ -669,1060 +824,431 @@
     "sigma": 0.5893,
     "sigma_h": 0.1258,
     "sigma_p": 0.0389,
-    "n_sondages": 7,
+    "n_sondages": 2,
     "instituts": [
-      "Cluster17",
-      "Elabe",
-      "Ifop",
-      "Ipsos",
-      "Opinion Way",
+      "Harris Interactive",
       "YouGov"
     ],
-    "age_sondage_le_plus_recent_j": 14.0,
+    "age_sondage_le_plus_recent_j": 12.0,
     "sd_latente_par_slot": {
-      "Arthaud": 0.2001,
-      "Dupont-Aignan": 0.1618,
-      "Glucksmann": 0.145,
-      "Le Pen": 0.1411,
-      "Lisnard": 0.1455,
-      "Mélenchon": 0.1426,
-      "Philippe": 0.145,
-      "Retailleau": 0.1495,
-      "Roussel": 0.1597,
-      "Tondelier": 0.1565,
-      "Zemmour": 0.1561
+      "Arthaud": 0.223,
+      "Attal": 0.1677,
+      "Dupont-Aignan": 0.2055,
+      "Glucksmann": 0.154,
+      "Le Pen": 0.1469,
+      "Lisnard": 0.154,
+      "Mélenchon": 0.1495,
+      "Philippe": 0.1565,
+      "Retailleau": 0.1637,
+      "Riner": 0.1709,
+      "Roussel": 0.2055,
+      "Tondelier": 0.1856,
+      "Villepin": 0.2055,
+      "Zemmour": 0.1748
     }
   },
   "trajectoire": {
     "dates": [
-      "2026-10-15",
-      "2026-10-16",
-      "2026-10-22",
-      "2026-10-29",
-      "2026-11-05",
-      "2026-11-10",
-      "2026-11-12",
-      "2026-11-16",
       "2026-11-17",
       "2026-11-19",
-      "2026-11-26",
+      "2026-11-24",
       "2026-12-01"
     ],
     "slots": {
       "Arthaud": {
         "mean": [
-          0.006,
-          0.0061,
-          0.0062,
-          0.0064,
-          0.0065,
-          0.0067,
-          0.0067,
-          0.0067,
-          0.0068,
-          0.0067,
-          0.0067,
-          0.0067
+          0.0103,
+          0.0102,
+          0.0102,
+          0.0103
         ],
         "ic90_lo": [
-          0.0045,
-          0.0046,
-          0.0047,
-          0.0048,
-          0.0049,
-          0.005,
-          0.005,
-          0.005,
-          0.0051,
-          0.0049,
-          0.0047,
-          0.0047
+          0.0073,
+          0.0072,
+          0.0071,
+          0.0068
         ],
         "ic90_hi": [
-          0.0079,
-          0.0078,
-          0.008,
-          0.0083,
-          0.0084,
-          0.0086,
-          0.0086,
-          0.0088,
-          0.0088,
-          0.0088,
-          0.0092,
-          0.0093
+          0.0142,
+          0.014,
+          0.0143,
+          0.0146
+        ]
+      },
+      "Attal": {
+        "mean": [
+          0.0402,
+          0.0403,
+          0.0401,
+          0.0404
+        ],
+        "ic90_lo": [
+          0.0319,
+          0.032,
+          0.031,
+          0.0297
+        ],
+        "ic90_hi": [
+          0.0496,
+          0.0497,
+          0.0509,
+          0.0528
         ]
       },
       "Dupont-Aignan": {
         "mean": [
-          0.0222,
-          0.0223,
-          0.0219,
-          0.0223,
-          0.0226,
-          0.0229,
-          0.0225,
-          0.0224,
-          0.0224,
-          0.0223,
-          0.0223,
-          0.0224
+          0.014,
+          0.0139,
+          0.0138,
+          0.0139
         ],
         "ic90_lo": [
-          0.0181,
-          0.0184,
-          0.0181,
-          0.0182,
-          0.0186,
-          0.019,
-          0.0185,
-          0.0181,
-          0.0182,
-          0.0179,
-          0.0172,
-          0.0168
+          0.0102,
+          0.0101,
+          0.0098,
+          0.0097
         ],
         "ic90_hi": [
-          0.0266,
-          0.0266,
-          0.0263,
-          0.0271,
-          0.0272,
-          0.0272,
-          0.0272,
-          0.027,
-          0.027,
-          0.0274,
-          0.0282,
-          0.0293
+          0.0187,
+          0.0185,
+          0.0188,
+          0.0194
         ]
       },
       "Glucksmann": {
         "mean": [
-          0.1259,
-          0.1262,
-          0.1248,
-          0.1223,
-          0.1197,
-          0.1177,
-          0.1163,
-          0.114,
-          0.1135,
-          0.1133,
-          0.1139,
-          0.1137
+          0.1004,
+          0.1008,
+          0.1009,
+          0.1014
         ],
         "ic90_lo": [
-          0.1095,
-          0.1103,
-          0.1086,
-          0.1043,
-          0.1027,
-          0.103,
-          0.101,
-          0.0978,
-          0.0974,
-          0.0958,
-          0.092,
-          0.0894
+          0.0824,
+          0.0835,
+          0.0812,
+          0.0776
         ],
         "ic90_hi": [
-          0.1441,
-          0.1438,
-          0.1424,
-          0.1413,
-          0.1382,
-          0.1338,
-          0.133,
-          0.1317,
-          0.131,
-          0.1332,
-          0.1387,
-          0.1422
+          0.1201,
+          0.1203,
+          0.1236,
+          0.1284
         ]
       },
       "Le Pen": {
         "mean": [
-          0.3207,
-          0.3209,
-          0.3216,
-          0.3229,
-          0.3231,
-          0.3227,
-          0.324,
-          0.3251,
-          0.3245,
-          0.3253,
-          0.3246,
-          0.3248
+          0.3112,
+          0.3108,
+          0.3111,
+          0.3099
         ],
         "ic90_lo": [
-          0.2889,
-          0.2894,
-          0.2902,
-          0.2871,
-          0.2891,
-          0.2936,
-          0.2933,
-          0.2931,
-          0.291,
-          0.2879,
-          0.2757,
-          0.2708
+          0.2726,
+          0.2716,
+          0.2662,
+          0.2569
         ],
         "ic90_hi": [
-          0.3521,
-          0.3531,
-          0.3544,
-          0.3602,
-          0.3588,
-          0.3527,
-          0.3565,
-          0.36,
-          0.3604,
-          0.3632,
-          0.3749,
-          0.3806
+          0.352,
+          0.3524,
+          0.3593,
+          0.3679
         ]
       },
       "Lisnard": {
         "mean": [
-          0.0693,
-          0.0695,
-          0.0732,
-          0.0798,
-          0.0867,
-          0.0925,
-          0.0928,
-          0.094,
-          0.0942,
-          0.0941,
-          0.094,
-          0.0936
+          0.1002,
+          0.1009,
+          0.1008,
+          0.101
         ],
         "ic90_lo": [
-          0.0589,
-          0.0596,
-          0.0626,
-          0.0674,
-          0.0737,
-          0.0806,
-          0.0802,
-          0.0809,
-          0.0801,
-          0.0789,
-          0.0752,
-          0.0729
+          0.0828,
+          0.0833,
+          0.0808,
+          0.0781
         ],
         "ic90_hi": [
-          0.0804,
-          0.0805,
-          0.0845,
-          0.0934,
-          0.1008,
-          0.1051,
-          0.1067,
-          0.1081,
-          0.1099,
-          0.11,
-          0.1148,
-          0.1171
+          0.1196,
+          0.1205,
+          0.123,
+          0.1266
         ]
       },
       "Mélenchon": {
         "mean": [
-          0.1672,
-          0.1673,
-          0.1703,
-          0.1732,
-          0.1767,
-          0.179,
-          0.1795,
-          0.181,
-          0.1818,
-          0.1821,
-          0.1817,
-          0.1816
+          0.1735,
+          0.1742,
+          0.1746,
+          0.1739
         ],
         "ic90_lo": [
-          0.1466,
-          0.1466,
-          0.1489,
-          0.1494,
-          0.1532,
-          0.1582,
-          0.1577,
-          0.1587,
-          0.1579,
-          0.1571,
-          0.1493,
-          0.1453
+          0.1463,
+          0.1471,
+          0.1425,
+          0.1372
         ],
         "ic90_hi": [
-          0.1895,
-          0.1892,
-          0.1932,
-          0.1984,
-          0.2019,
-          0.2007,
-          0.2028,
-          0.2061,
-          0.2064,
-          0.2101,
-          0.2171,
-          0.2228
+          0.2036,
+          0.2035,
+          0.2086,
+          0.2137
         ]
       },
       "Philippe": {
         "mean": [
-          0.1473,
-          0.1466,
-          0.1407,
-          0.1335,
-          0.1271,
-          0.1226,
-          0.1213,
-          0.1179,
-          0.1169,
-          0.1166,
-          0.1168,
-          0.117
+          0.081,
+          0.0815,
+          0.0814,
+          0.0816
         ],
         "ic90_lo": [
-          0.1287,
-          0.1278,
-          0.1222,
-          0.1144,
-          0.1093,
-          0.1075,
-          0.1053,
-          0.1014,
-          0.1006,
-          0.0986,
-          0.094,
-          0.0916
+          0.0663,
+          0.067,
+          0.0642,
+          0.0621
         ],
         "ic90_hi": [
-          0.167,
-          0.1658,
-          0.1601,
-          0.1548,
-          0.146,
-          0.139,
-          0.1383,
-          0.1361,
-          0.1353,
-          0.1355,
-          0.1417,
-          0.1457
+          0.0973,
+          0.0981,
+          0.1004,
+          0.1035
         ]
       },
       "Retailleau": {
         "mean": [
-          0.0619,
-          0.0615,
-          0.0591,
-          0.057,
-          0.0546,
-          0.0529,
-          0.0534,
-          0.0543,
-          0.0547,
-          0.0546,
-          0.0549,
-          0.0549
+          0.0482,
+          0.0476,
+          0.0474,
+          0.0476
         ],
         "ic90_lo": [
-          0.0526,
-          0.0526,
-          0.0504,
-          0.0477,
-          0.0459,
-          0.045,
-          0.0454,
-          0.0456,
-          0.0462,
-          0.0452,
-          0.0433,
-          0.0421
+          0.0384,
+          0.0382,
+          0.0367,
+          0.0357
         ],
         "ic90_hi": [
-          0.0718,
-          0.0711,
-          0.0687,
-          0.0673,
-          0.064,
-          0.0615,
-          0.0623,
-          0.0637,
-          0.0645,
-          0.0651,
-          0.0684,
-          0.0696
+          0.0589,
+          0.0583,
+          0.0598,
+          0.0617
+        ]
+      },
+      "Riner": {
+        "mean": [
+          0.0364,
+          0.0366,
+          0.0367,
+          0.0367
+        ],
+        "ic90_lo": [
+          0.0287,
+          0.029,
+          0.028,
+          0.0273
+        ],
+        "ic90_hi": [
+          0.0451,
+          0.0454,
+          0.0469,
+          0.048
         ]
       },
       "Roussel": {
         "mean": [
-          0.0197,
-          0.0198,
-          0.0209,
-          0.0216,
-          0.0222,
-          0.0227,
-          0.0229,
-          0.0235,
-          0.0236,
-          0.0236,
-          0.0236,
-          0.0236
+          0.014,
+          0.0139,
+          0.0138,
+          0.0137
         ],
         "ic90_lo": [
-          0.0161,
-          0.0161,
-          0.0171,
-          0.0176,
-          0.0181,
-          0.0188,
-          0.0189,
-          0.0192,
-          0.0193,
-          0.0188,
-          0.0183,
-          0.0178
+          0.0102,
+          0.0102,
+          0.0099,
+          0.0095
         ],
         "ic90_hi": [
-          0.024,
-          0.0239,
-          0.0251,
-          0.026,
-          0.0267,
-          0.0271,
-          0.0276,
-          0.0284,
-          0.0284,
-          0.0288,
-          0.03,
-          0.0307
+          0.0187,
+          0.0184,
+          0.0187,
+          0.019
         ]
       },
       "Tondelier": {
         "mean": [
-          0.0273,
-          0.0274,
-          0.0283,
-          0.0284,
-          0.0284,
-          0.0284,
-          0.0287,
-          0.0293,
-          0.0295,
-          0.0294,
-          0.0295,
-          0.0296
+          0.0261,
+          0.0253,
+          0.0253,
+          0.0253
         ],
         "ic90_lo": [
-          0.0224,
-          0.0228,
-          0.0237,
-          0.0234,
-          0.0234,
-          0.0237,
-          0.0238,
-          0.0241,
-          0.0243,
-          0.0238,
-          0.0229,
-          0.0224
+          0.0201,
+          0.0192,
+          0.0189,
+          0.0182
         ],
         "ic90_hi": [
-          0.0327,
-          0.0326,
-          0.0336,
-          0.034,
-          0.0341,
-          0.0334,
-          0.0341,
-          0.0352,
-          0.0353,
-          0.0357,
-          0.0374,
-          0.0381
+          0.0332,
+          0.0322,
+          0.0333,
+          0.0342
+        ]
+      },
+      "Villepin": {
+        "mean": [
+          0.0141,
+          0.0138,
+          0.0138,
+          0.0138
+        ],
+        "ic90_lo": [
+          0.0101,
+          0.0101,
+          0.0099,
+          0.0095
+        ],
+        "ic90_hi": [
+          0.0189,
+          0.0181,
+          0.0186,
+          0.019
         ]
       },
       "Zemmour": {
         "mean": [
-          0.0324,
-          0.0325,
-          0.0331,
-          0.0328,
-          0.0325,
-          0.0321,
-          0.032,
-          0.0319,
-          0.0321,
-          0.0319,
-          0.032,
-          0.0321
+          0.0303,
+          0.0303,
+          0.0302,
+          0.0303
         ],
         "ic90_lo": [
-          0.027,
-          0.0272,
-          0.0277,
-          0.027,
-          0.0271,
-          0.0269,
-          0.0267,
-          0.0265,
-          0.0265,
-          0.0261,
-          0.0249,
-          0.0241
+          0.0235,
+          0.0236,
+          0.023,
+          0.0221
         ],
         "ic90_hi": [
-          0.0384,
-          0.0383,
-          0.039,
-          0.0392,
-          0.0385,
-          0.0379,
-          0.038,
-          0.038,
-          0.0384,
-          0.0387,
-          0.0404,
-          0.0412
+          0.0377,
+          0.0382,
+          0.0386,
+          0.0399
         ]
       }
     }
   },
   "polls": [
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Arthaud",
-      "part": 0.005,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "part": 0.01,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
+      "slot": "Attal",
+      "part": 0.04,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Dupont-Aignan",
-      "part": 0.02,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "part": 0.01,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Glucksmann",
       "part": 0.11,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Le Pen",
       "part": 0.31,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Lisnard",
-      "part": 0.07,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "part": 0.11,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Mélenchon",
       "part": 0.18,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Philippe",
-      "part": 0.17,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
+      "part": 0.09,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
-      "slot": "Retailleau",
-      "part": 0.07,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
-      "slot": "Roussel",
-      "part": 0.015,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
-      "slot": "Tondelier",
-      "part": 0.02,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-15",
-      "institut": "Cluster17",
-      "slot": "Zemmour",
-      "part": 0.03,
-      "notice": "Cluster17 14-15 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Arthaud",
-      "part": 0.005,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Dupont-Aignan",
-      "part": 0.03,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Glucksmann",
-      "part": 0.11,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Le Pen",
-      "part": 0.305,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Lisnard",
-      "part": 0.1,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Mélenchon",
-      "part": 0.2,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Philippe",
-      "part": 0.135,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Retailleau",
-      "part": 0.05,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Roussel",
-      "part": 0.02,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Tondelier",
-      "part": 0.015,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Cluster17",
-      "slot": "Zemmour",
-      "part": 0.03,
-      "notice": "Cluster17 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Arthaud",
-      "part": 0.005,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Dupont-Aignan",
-      "part": 0.03,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Glucksmann",
-      "part": 0.15,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Le Pen",
-      "part": 0.315,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Lisnard",
-      "part": 0.055,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Mélenchon",
-      "part": 0.155,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Philippe",
-      "part": 0.155,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Retailleau",
-      "part": 0.065,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Roussel",
-      "part": 0.015,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Tondelier",
-      "part": 0.025,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-16",
-      "institut": "Elabe",
-      "slot": "Zemmour",
-      "part": 0.03,
-      "notice": "Elabe 14-16 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Arthaud",
-      "part": 0.0,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Dupont-Aignan",
-      "part": 0.015,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Glucksmann",
-      "part": 0.1,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Le Pen",
-      "part": 0.35,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Lisnard",
-      "part": 0.1,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Mélenchon",
-      "part": 0.195,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Philippe",
-      "part": 0.12,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Retailleau",
       "part": 0.04,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Roussel",
-      "part": 0.025,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Tondelier",
-      "part": 0.025,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-11-16",
-      "institut": "Ifop",
-      "slot": "Zemmour",
-      "part": 0.03,
-      "notice": "Ifop 13-16 novembre (WP)",
-      "notice_url": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Arthaud",
-      "part": 0.005,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Dupont-Aignan",
-      "part": 0.015,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Glucksmann",
-      "part": 0.13,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Le Pen",
-      "part": 0.32,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Lisnard",
-      "part": 0.065,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Mélenchon",
-      "part": 0.17,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Philippe",
-      "part": 0.14,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Retailleau",
-      "part": 0.055,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Roussel",
-      "part": 0.025,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Tondelier",
-      "part": 0.035,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
-    {
-      "date_fin": "2026-10-22",
-      "institut": "Ipsos",
-      "slot": "Zemmour",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
+      "slot": "Riner",
       "part": 0.04,
-      "notice": "Ipsos 21-22 octobre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Arthaud",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
+      "slot": "Roussel",
       "part": 0.01,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Dupont-Aignan",
-      "part": 0.02,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Glucksmann",
-      "part": 0.12,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Le Pen",
-      "part": 0.34,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Lisnard",
-      "part": 0.11,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Mélenchon",
-      "part": 0.16,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Philippe",
-      "part": 0.12,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Retailleau",
-      "part": 0.04,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
-      "slot": "Roussel",
-      "part": 0.02,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Tondelier",
-      "part": 0.03,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+      "part": 0.01,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
-      "date_fin": "2026-11-10",
-      "institut": "Opinion Way",
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
+      "slot": "Villepin",
+      "part": 0.01,
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-19",
+      "institut": "Harris Interactive",
       "slot": "Zemmour",
       "part": 0.03,
-      "notice": "Opinion Way 9-10 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+      "notice": "Harris Interactive 18-19 novembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
     },
     {
       "date_fin": "2026-11-17",
@@ -1735,6 +1261,14 @@
     {
       "date_fin": "2026-11-17",
       "institut": "YouGov",
+      "slot": "Attal",
+      "part": 0.04,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
       "slot": "Dupont-Aignan",
       "part": 0.02,
       "notice": "YouGov 12-17 novembre (WP)",
@@ -1744,38 +1278,6 @@
       "date_fin": "2026-11-17",
       "institut": "YouGov",
       "slot": "Glucksmann",
-      "part": 0.1,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Le Pen",
-      "part": 0.33,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Lisnard",
-      "part": 0.1,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Mélenchon",
-      "part": 0.19,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Philippe",
       "part": 0.09,
       "notice": "YouGov 12-17 novembre (WP)",
       "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
@@ -1783,7 +1285,31 @@
     {
       "date_fin": "2026-11-17",
       "institut": "YouGov",
-      "slot": "Retailleau",
+      "slot": "Le Pen",
+      "part": 0.32,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
+      "slot": "Lisnard",
+      "part": 0.09,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
+      "slot": "Mélenchon",
+      "part": 0.17,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
+      "slot": "Philippe",
       "part": 0.07,
       "notice": "YouGov 12-17 novembre (WP)",
       "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
@@ -1791,7 +1317,15 @@
     {
       "date_fin": "2026-11-17",
       "institut": "YouGov",
-      "slot": "Roussel",
+      "slot": "Retailleau",
+      "part": 0.06,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
+      "slot": "Riner",
       "part": 0.03,
       "notice": "YouGov 12-17 novembre (WP)",
       "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
@@ -1799,8 +1333,24 @@
     {
       "date_fin": "2026-11-17",
       "institut": "YouGov",
+      "slot": "Roussel",
+      "part": 0.02,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
       "slot": "Tondelier",
-      "part": 0.04,
+      "part": 0.05,
+      "notice": "YouGov 12-17 novembre (WP)",
+      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+    },
+    {
+      "date_fin": "2026-11-17",
+      "institut": "YouGov",
+      "slot": "Villepin",
+      "part": 0.02,
       "notice": "YouGov 12-17 novembre (WP)",
       "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
     },

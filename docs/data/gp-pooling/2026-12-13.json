@@ -5,70 +5,103 @@
     "genere_le": "2026-12-26",
     "as_of": "2026-12-13",
     "scrutin_t1": "2027-04-18",
-    "n_sondages": 4,
+    "n_sondages": 1,
     "n_sondages_disponibles": 98,
     "horizon_prevision_jours": 126,
     "instituts": [
-      "Elabe",
-      "Ifop",
-      "YouGov"
+      "Harris Interactive"
     ]
   },
   "nowcast": {
     "Arthaud": {
-      "mean": 0.01,
+      "mean": 0.0102,
       "ic90": [
-        0.0076,
-        0.0129
+        0.0063,
+        0.0151
+      ]
+    },
+    "Attal": {
+      "mean": 0.0501,
+      "ic90": [
+        0.0355,
+        0.0666
       ]
     },
     "Dupont-Aignan": {
-      "mean": 0.0309,
+      "mean": 0.0102,
       "ic90": [
-        0.0248,
-        0.038
+        0.0064,
+        0.0152
       ]
     },
     "Glucksmann": {
-      "mean": 0.1473,
+      "mean": 0.1,
       "ic90": [
-        0.1237,
-        0.174
+        0.0737,
+        0.1294
       ]
     },
     "Le Pen": {
-      "mean": 0.3733,
+      "mean": 0.3075,
       "ic90": [
-        0.3288,
-        0.4177
+        0.2463,
+        0.3732
+      ]
+    },
+    "Lisnard": {
+      "mean": 0.16,
+      "ic90": [
+        0.1211,
+        0.2052
       ]
     },
     "Mélenchon": {
-      "mean": 0.1997,
+      "mean": 0.1707,
       "ic90": [
-        0.17,
-        0.2329
+        0.1299,
+        0.2189
       ]
     },
     "Philippe": {
-      "mean": 0.1632,
+      "mean": 0.0601,
       "ic90": [
-        0.1369,
-        0.1899
+        0.0433,
+        0.0795
+      ]
+    },
+    "Retailleau": {
+      "mean": 0.0402,
+      "ic90": [
+        0.0283,
+        0.0544
+      ]
+    },
+    "Riner": {
+      "mean": 0.0103,
+      "ic90": [
+        0.0064,
+        0.0153
       ]
     },
     "Roussel": {
-      "mean": 0.0317,
+      "mean": 0.0103,
       "ic90": [
-        0.0255,
-        0.0387
+        0.0064,
+        0.0152
+      ]
+    },
+    "Villepin": {
+      "mean": 0.0202,
+      "ic90": [
+        0.0134,
+        0.0286
       ]
     },
     "Zemmour": {
-      "mean": 0.0439,
+      "mean": 0.0502,
       "ic90": [
-        0.0356,
-        0.0534
+        0.0357,
+        0.067
       ]
     }
   },
@@ -76,366 +109,596 @@
     "Arthaud": {
       "part_moyenne": 0.0108,
       "ic90": [
-        0.0032,
+        0.003,
         0.025
       ],
       "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0032,
-        0.0059,
-        0.0089,
+        0.003,
+        0.0057,
+        0.0088,
         0.0135,
         0.025
       ],
       "densite": {
-        "x0": 0.0018,
-        "dx": 0.001705,
+        "x0": 0.0016,
+        "dx": 0.001757,
         "y": [
-          39,
-          84,
+          42,
+          85,
           100,
-          87,
-          75,
-          63,
-          47,
-          35,
-          25,
-          22,
-          19,
-          12,
-          10,
+          86,
+          68,
+          60,
+          48,
+          34,
+          30,
+          21,
+          14,
+          11,
+          9,
+          6,
           7,
-          7,
-          5,
-          3,
-          3,
           4,
+          4,
+          2,
+          2,
+          2,
           2,
           1,
           1,
-          0,
           1
+        ]
+      }
+    },
+    "Attal": {
+      "part_moyenne": 0.0521,
+      "ic90": [
+        0.0166,
+        0.1137
+      ],
+      "p_qualifie_top2": 0.0168,
+      "p_arrive_premier": 0.003,
+      "quantiles": [
+        0.0166,
+        0.0295,
+        0.0439,
+        0.0664,
+        0.1137
+      ],
+      "densite": {
+        "x0": 0.0091,
+        "dx": 0.007347,
+        "y": [
+          32,
+          76,
+          96,
+          100,
+          81,
+          71,
+          56,
+          42,
+          39,
+          28,
+          25,
+          19,
+          17,
+          9,
+          9,
+          7,
+          6,
+          5,
+          3,
+          3,
+          1,
+          1,
+          1,
+          2
         ]
       }
     },
     "Dupont-Aignan": {
-      "part_moyenne": 0.0328,
+      "part_moyenne": 0.0109,
       "ic90": [
-        0.0097,
-        0.0752
+        0.003,
+        0.0257
       ],
-      "p_qualifie_top2": 0.001,
+      "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0097,
-        0.018,
-        0.0274,
-        0.041,
-        0.0752
+        0.003,
+        0.0056,
+        0.0088,
+        0.0135,
+        0.0257
       ],
       "densite": {
-        "x0": 0.0057,
-        "dx": 0.004912,
+        "x0": 0.0015,
+        "dx": 0.001842,
         "y": [
-          39,
-          83,
-          100,
-          92,
-          77,
-          66,
-          54,
           41,
+          89,
+          100,
+          83,
+          70,
+          60,
+          44,
           31,
-          26,
+          27,
+          17,
           15,
-          13,
-          12,
           9,
+          10,
           7,
-          5,
           3,
+          5,
+          2,
           4,
           3,
-          3,
           2,
-          2,
-          2,
-          1
+          1,
+          1,
+          1,
+          2
         ]
       }
     },
     "Glucksmann": {
-      "part_moyenne": 0.15,
+      "part_moyenne": 0.1003,
       "ic90": [
-        0.0509,
-        0.307
+        0.0331,
+        0.2128
       ],
-      "p_qualifie_top2": 0.263,
-      "p_arrive_premier": 0.0675,
+      "p_qualifie_top2": 0.148,
+      "p_arrive_premier": 0.0302,
       "quantiles": [
-        0.0509,
-        0.0911,
-        0.1353,
-        0.1906,
-        0.307
+        0.0331,
+        0.059,
+        0.0864,
+        0.1271,
+        0.2128
       ],
       "densite": {
-        "x0": 0.0295,
-        "dx": 0.017412,
+        "x0": 0.0191,
+        "dx": 0.01245,
         "y": [
-          32,
-          68,
-          94,
-          95,
+          31,
+          66,
+          92,
           100,
-          99,
-          96,
-          78,
-          68,
-          54,
-          43,
-          36,
-          29,
-          25,
-          14,
-          12,
+          93,
+          84,
+          67,
+          61,
+          53,
+          39,
+          33,
+          27,
+          19,
+          18,
           13,
-          8,
-          6,
+          11,
+          9,
           5,
           4,
-          3,
+          4,
+          4,
+          4,
           2,
-          3
+          2
         ]
       }
     },
     "Le Pen": {
-      "part_moyenne": 0.3603,
+      "part_moyenne": 0.3,
       "ic90": [
-        0.1655,
-        0.6087
+        0.1251,
+        0.5309
       ],
-      "p_qualifie_top2": 0.8895,
-      "p_arrive_premier": 0.6745,
+      "p_qualifie_top2": 0.8672,
+      "p_arrive_premier": 0.6405,
       "quantiles": [
-        0.1655,
-        0.2611,
-        0.3479,
-        0.4484,
-        0.6087
+        0.1251,
+        0.2088,
+        0.2824,
+        0.3775,
+        0.5309
       ],
       "densite": {
-        "x0": 0.0981,
-        "dx": 0.026208,
+        "x0": 0.0722,
+        "dx": 0.024747,
         "y": [
-          16,
-          20,
-          42,
-          59,
-          63,
-          81,
-          100,
-          92,
-          91,
-          97,
-          95,
-          75,
-          69,
-          63,
-          58,
-          46,
-          38,
+          17,
           30,
-          26,
+          44,
+          68,
+          87,
+          90,
+          99,
+          100,
+          82,
+          78,
+          77,
+          72,
+          54,
+          55,
+          42,
+          35,
+          31,
           23,
-          19,
+          18,
+          15,
           12,
-          7,
-          5
+          10,
+          6,
+          3
+        ]
+      }
+    },
+    "Lisnard": {
+      "part_moyenne": 0.1589,
+      "ic90": [
+        0.0567,
+        0.3206
+      ],
+      "p_qualifie_top2": 0.4363,
+      "p_arrive_premier": 0.148,
+      "quantiles": [
+        0.0567,
+        0.0988,
+        0.1412,
+        0.2018,
+        0.3206
+      ],
+      "densite": {
+        "x0": 0.0302,
+        "dx": 0.017207,
+        "y": [
+          21,
+          46,
+          78,
+          84,
+          100,
+          91,
+          84,
+          71,
+          67,
+          51,
+          43,
+          38,
+          29,
+          24,
+          20,
+          17,
+          14,
+          10,
+          9,
+          5,
+          6,
+          4,
+          5,
+          3
         ]
       }
     },
     "Mélenchon": {
-      "part_moyenne": 0.2008,
+      "part_moyenne": 0.1667,
       "ic90": [
-        0.0717,
-        0.3905
+        0.059,
+        0.3383
       ],
-      "p_qualifie_top2": 0.5072,
-      "p_arrive_premier": 0.1628,
+      "p_qualifie_top2": 0.463,
+      "p_arrive_premier": 0.1655,
       "quantiles": [
-        0.0717,
-        0.1266,
-        0.1839,
-        0.2553,
-        0.3905
+        0.059,
+        0.1033,
+        0.1466,
+        0.2119,
+        0.3383
       ],
       "densite": {
-        "x0": 0.0384,
-        "dx": 0.020512,
+        "x0": 0.0337,
+        "dx": 0.01904,
         "y": [
-          22,
-          47,
-          74,
-          91,
+          26,
+          55,
+          79,
+          95,
           100,
-          94,
-          97,
-          93,
-          76,
-          72,
-          59,
-          44,
-          41,
+          99,
+          80,
+          64,
+          58,
+          52,
           36,
-          25,
+          33,
+          26,
           22,
-          21,
-          11,
+          17,
           12,
+          10,
           9,
-          6,
-          7,
+          5,
+          4,
+          2,
+          5,
           4,
           2
         ]
       }
     },
     "Philippe": {
-      "part_moyenne": 0.1654,
+      "part_moyenne": 0.0631,
       "ic90": [
-        0.0595,
-        0.3346
+        0.0193,
+        0.1409
       ],
-      "p_qualifie_top2": 0.3352,
-      "p_arrive_premier": 0.0953,
+      "p_qualifie_top2": 0.0393,
+      "p_arrive_premier": 0.0077,
       "quantiles": [
-        0.0595,
-        0.1024,
-        0.1477,
-        0.2097,
-        0.3346
+        0.0193,
+        0.035,
+        0.0523,
+        0.0799,
+        0.1409
       ],
       "densite": {
-        "x0": 0.0305,
-        "dx": 0.018348,
+        "x0": 0.0114,
+        "dx": 0.009373,
         "y": [
-          24,
-          44,
-          79,
-          94,
-          100,
-          94,
-          83,
+          40,
           78,
-          72,
-          49,
-          45,
-          37,
-          29,
-          24,
+          100,
+          91,
+          73,
+          66,
+          48,
+          42,
+          31,
+          18,
+          22,
           19,
-          17,
-          14,
+          10,
           9,
-          9,
-          7,
+          5,
           5,
           3,
+          4,
+          3,
           2,
+          3,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    "Retailleau": {
+      "part_moyenne": 0.0421,
+      "ic90": [
+        0.013,
+        0.0947
+      ],
+      "p_qualifie_top2": 0.0092,
+      "p_arrive_premier": 0.001,
+      "quantiles": [
+        0.013,
+        0.0236,
+        0.0351,
+        0.0525,
+        0.0947
+      ],
+      "densite": {
+        "x0": 0.0073,
+        "dx": 0.006377,
+        "y": [
+          37,
+          82,
+          100,
+          98,
+          80,
+          69,
+          54,
+          38,
+          33,
+          23,
+          18,
+          13,
+          10,
+          10,
+          8,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          0
+        ]
+      }
+    },
+    "Riner": {
+      "part_moyenne": 0.011,
+      "ic90": [
+        0.003,
+        0.026
+      ],
+      "p_qualifie_top2": 0.0,
+      "p_arrive_premier": 0.0,
+      "quantiles": [
+        0.003,
+        0.0057,
+        0.009,
+        0.0139,
+        0.026
+      ],
+      "densite": {
+        "x0": 0.0016,
+        "dx": 0.001945,
+        "y": [
+          50,
+          99,
+          100,
+          94,
+          77,
+          59,
+          41,
+          35,
+          26,
+          17,
+          15,
+          9,
+          8,
+          5,
+          5,
+          5,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
           2
         ]
       }
     },
     "Roussel": {
-      "part_moyenne": 0.034,
+      "part_moyenne": 0.0108,
       "ic90": [
-        0.0102,
-        0.0754
+        0.003,
+        0.0253
       ],
-      "p_qualifie_top2": 0.0003,
+      "p_qualifie_top2": 0.0,
       "p_arrive_premier": 0.0,
       "quantiles": [
-        0.0102,
-        0.0186,
-        0.0285,
-        0.0433,
-        0.0754
+        0.003,
+        0.0057,
+        0.0088,
+        0.0138,
+        0.0253
       ],
       "densite": {
-        "x0": 0.0061,
-        "dx": 0.004961,
+        "x0": 0.0017,
+        "dx": 0.001711,
         "y": [
-          43,
-          80,
-          100,
-          92,
-          83,
-          64,
-          55,
           42,
-          33,
-          28,
-          20,
-          18,
-          12,
-          13,
-          7,
+          90,
+          100,
+          95,
+          78,
+          60,
+          47,
+          41,
+          29,
+          26,
+          17,
+          14,
+          9,
+          8,
+          8,
           5,
-          4,
-          3,
           4,
           3,
           2,
           1,
+          2,
+          2,
+          2,
+          1
+        ]
+      }
+    },
+    "Villepin": {
+      "part_moyenne": 0.0212,
+      "ic90": [
+        0.006,
+        0.049
+      ],
+      "p_qualifie_top2": 0.0005,
+      "p_arrive_premier": 0.0,
+      "quantiles": [
+        0.006,
+        0.0114,
+        0.0174,
+        0.0266,
+        0.049
+      ],
+      "densite": {
+        "x0": 0.0035,
+        "dx": 0.003348,
+        "y": [
+          45,
+          83,
+          96,
+          100,
+          74,
+          62,
+          53,
+          36,
+          30,
+          21,
+          15,
+          12,
+          11,
+          11,
+          5,
+          5,
+          3,
+          4,
+          3,
           1,
-          2
+          2,
+          2,
+          1,
+          1
         ]
       }
     },
     "Zemmour": {
-      "part_moyenne": 0.0458,
+      "part_moyenne": 0.0522,
       "ic90": [
-        0.0139,
-        0.1046
+        0.016,
+        0.1158
       ],
-      "p_qualifie_top2": 0.0037,
-      "p_arrive_premier": 0.0,
+      "p_qualifie_top2": 0.0198,
+      "p_arrive_premier": 0.004,
       "quantiles": [
-        0.0139,
-        0.0251,
-        0.0382,
-        0.058,
-        0.1046
+        0.016,
+        0.0288,
+        0.044,
+        0.0662,
+        0.1158
       ],
       "densite": {
-        "x0": 0.0074,
-        "dx": 0.006686,
+        "x0": 0.0092,
+        "dx": 0.007681,
         "y": [
-          37,
-          83,
+          38,
+          80,
           100,
-          95,
-          92,
+          89,
+          76,
           69,
-          63,
-          45,
-          35,
-          28,
-          23,
-          17,
+          52,
+          44,
+          34,
+          29,
+          18,
           14,
-          10,
-          11,
+          14,
+          9,
           7,
           5,
           5,
-          3,
-          3,
           2,
+          3,
+          3,
           1,
+          2,
           1,
           1
         ]
@@ -448,56 +711,56 @@
         "Le Pen",
         "Mélenchon"
       ],
-      "probabilite": 0.4205
+      "probabilite": 0.3633
     },
     {
       "candidats": [
         "Le Pen",
-        "Philippe"
+        "Lisnard"
       ],
-      "probabilite": 0.2627
+      "probabilite": 0.339
     },
     {
       "candidats": [
         "Glucksmann",
         "Le Pen"
       ],
-      "probabilite": 0.2025
+      "probabilite": 0.1072
     },
     {
       "candidats": [
-        "Mélenchon",
+        "Lisnard",
+        "Mélenchon"
+      ],
+      "probabilite": 0.0688
+    },
+    {
+      "candidats": [
+        "Le Pen",
         "Philippe"
       ],
-      "probabilite": 0.0488
+      "probabilite": 0.027
     },
     {
       "candidats": [
         "Glucksmann",
         "Mélenchon"
       ],
-      "probabilite": 0.037
+      "probabilite": 0.02
     },
     {
       "candidats": [
         "Glucksmann",
-        "Philippe"
+        "Lisnard"
       ],
-      "probabilite": 0.0235
+      "probabilite": 0.017
     },
     {
       "candidats": [
         "Le Pen",
         "Zemmour"
       ],
-      "probabilite": 0.003
-    },
-    {
-      "candidats": [
-        "Dupont-Aignan",
-        "Le Pen"
-      ],
-      "probabilite": 0.0005
+      "probabilite": 0.013
     }
   ],
   "drift_modele": "l'opinion a encore 126 jours pour bouger d'ici au vote, et le résultat des urnes s'écarte toujours un peu des intentions déclarées",
@@ -507,550 +770,361 @@
     "sigma": 0.5893,
     "sigma_h": 0.1258,
     "sigma_p": 0.0389,
-    "n_sondages": 4,
+    "n_sondages": 1,
     "instituts": [
-      "Elabe",
-      "Ifop",
-      "YouGov"
+      "Harris Interactive"
     ],
-    "age_sondage_le_plus_recent_j": 2.0,
+    "age_sondage_le_plus_recent_j": 10.0,
     "sd_latente_par_slot": {
-      "Arthaud": 0.1562,
-      "Dupont-Aignan": 0.1236,
-      "Glucksmann": 0.1065,
-      "Le Pen": 0.1031,
-      "Mélenchon": 0.1051,
-      "Philippe": 0.1061,
-      "Roussel": 0.1232,
-      "Zemmour": 0.1181
+      "Arthaud": 0.2606,
+      "Attal": 0.1891,
+      "Dupont-Aignan": 0.2606,
+      "Glucksmann": 0.1781,
+      "Le Pen": 0.1703,
+      "Lisnard": 0.1738,
+      "Mélenchon": 0.1734,
+      "Philippe": 0.1855,
+      "Retailleau": 0.1943,
+      "Riner": 0.2606,
+      "Roussel": 0.2606,
+      "Villepin": 0.2187,
+      "Zemmour": 0.1891
     }
   },
   "trajectoire": {
     "dates": [
-      "2026-11-17",
-      "2026-11-24",
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-11",
+      "2026-12-03",
+      "2026-12-10",
       "2026-12-13"
     ],
     "slots": {
       "Arthaud": {
         "mean": [
-          0.0099,
-          0.01,
-          0.01,
-          0.01,
-          0.01,
-          0.0101,
-          0.0101,
-          0.0101
+          0.0102,
+          0.0103,
+          0.0103
         ],
         "ic90_lo": [
-          0.0072,
-          0.0074,
-          0.0076,
-          0.0076,
-          0.0077,
-          0.0077,
-          0.0077,
-          0.0076
+          0.0066,
+          0.0064,
+          0.0065
         ],
         "ic90_hi": [
-          0.013,
-          0.013,
-          0.0128,
-          0.0127,
-          0.0128,
-          0.0129,
-          0.0128,
-          0.0131
+          0.0151,
+          0.0154,
+          0.0155
+        ]
+      },
+      "Attal": {
+        "mean": [
+          0.0505,
+          0.0506,
+          0.0507
+        ],
+        "ic90_lo": [
+          0.0378,
+          0.0369,
+          0.0363
+        ],
+        "ic90_hi": [
+          0.0655,
+          0.0673,
+          0.0686
         ]
       },
       "Dupont-Aignan": {
         "mean": [
-          0.0283,
-          0.0295,
-          0.0305,
-          0.0307,
-          0.0307,
-          0.0307,
-          0.031,
-          0.0309
+          0.0101,
+          0.0102,
+          0.0102
         ],
         "ic90_lo": [
-          0.022,
-          0.0234,
-          0.0247,
-          0.0246,
-          0.025,
-          0.0251,
-          0.0253,
-          0.0247
+          0.0066,
+          0.0064,
+          0.0063
         ],
         "ic90_hi": [
-          0.0356,
-          0.0366,
-          0.0371,
-          0.0376,
-          0.0373,
-          0.0372,
-          0.0375,
-          0.0379
+          0.0148,
+          0.0151,
+          0.0152
         ]
       },
       "Glucksmann": {
         "mean": [
-          0.1306,
-          0.133,
-          0.1351,
-          0.1363,
-          0.1454,
-          0.1467,
-          0.1471,
-          0.147
+          0.1002,
+          0.1003,
+          0.1002
         ],
         "ic90_lo": [
-          0.1083,
-          0.1109,
-          0.1146,
-          0.1158,
-          0.1239,
-          0.1252,
-          0.1253,
-          0.1233
+          0.0776,
+          0.0753,
+          0.0742
         ],
         "ic90_hi": [
-          0.1559,
-          0.1565,
-          0.1571,
-          0.1596,
-          0.169,
-          0.1694,
-          0.171,
-          0.1729
+          0.1263,
+          0.1302,
+          0.13
         ]
       },
       "Le Pen": {
         "mean": [
-          0.3841,
-          0.3804,
-          0.3778,
-          0.3771,
-          0.3732,
-          0.3728,
-          0.3734,
-          0.3731
+          0.3088,
+          0.3086,
+          0.3077
         ],
         "ic90_lo": [
-          0.3384,
-          0.3369,
-          0.3378,
-          0.3367,
-          0.3326,
-          0.3343,
-          0.3332,
-          0.3286
+          0.2556,
+          0.2489,
+          0.2442
         ],
         "ic90_hi": [
-          0.4304,
-          0.4245,
-          0.419,
-          0.421,
-          0.4144,
-          0.4134,
-          0.4147,
-          0.4182
+          0.3637,
+          0.3716,
+          0.3741
+        ]
+      },
+      "Lisnard": {
+        "mean": [
+          0.1596,
+          0.1596,
+          0.1604
+        ],
+        "ic90_lo": [
+          0.1257,
+          0.1226,
+          0.1208
+        ],
+        "ic90_hi": [
+          0.1971,
+          0.2028,
+          0.2053
         ]
       },
       "Mélenchon": {
         "mean": [
-          0.2075,
-          0.2046,
-          0.2021,
-          0.2015,
-          0.201,
-          0.2002,
-          0.1993,
-          0.1999
+          0.1691,
+          0.1695,
+          0.1691
         ],
         "ic90_lo": [
-          0.1739,
-          0.1734,
-          0.1733,
-          0.1721,
-          0.1736,
-          0.1721,
-          0.1725,
-          0.1698
+          0.1347,
+          0.1301,
+          0.1277
         ],
         "ic90_hi": [
-          0.2429,
-          0.2371,
-          0.2331,
-          0.2326,
-          0.2314,
-          0.2296,
-          0.2284,
-          0.2333
+          0.2073,
+          0.2144,
+          0.2154
         ]
       },
       "Philippe": {
         "mean": [
-          0.1674,
-          0.1696,
-          0.1707,
-          0.1704,
-          0.164,
-          0.1638,
-          0.1633,
-          0.1631
+          0.0601,
+          0.0601,
+          0.0602
         ],
         "ic90_lo": [
-          0.1386,
-          0.1418,
-          0.1457,
-          0.1447,
-          0.141,
-          0.1399,
-          0.1394,
-          0.1374
+          0.0453,
+          0.0442,
+          0.0433
         ],
         "ic90_hi": [
-          0.1983,
-          0.1996,
-          0.1978,
-          0.1972,
-          0.1892,
-          0.1884,
-          0.189,
-          0.1905
+          0.0775,
+          0.0791,
+          0.0796
+        ]
+      },
+      "Retailleau": {
+        "mean": [
+          0.0402,
+          0.0402,
+          0.0403
+        ],
+        "ic90_lo": [
+          0.0292,
+          0.0287,
+          0.0285
+        ],
+        "ic90_hi": [
+          0.0527,
+          0.0542,
+          0.0549
+        ]
+      },
+      "Riner": {
+        "mean": [
+          0.0102,
+          0.0102,
+          0.0102
+        ],
+        "ic90_lo": [
+          0.0066,
+          0.0065,
+          0.0063
+        ],
+        "ic90_hi": [
+          0.0147,
+          0.015,
+          0.0153
         ]
       },
       "Roussel": {
         "mean": [
-          0.0303,
-          0.0306,
-          0.0309,
-          0.031,
-          0.0318,
-          0.0317,
-          0.0318,
-          0.0317
+          0.0102,
+          0.0102,
+          0.0101
         ],
         "ic90_lo": [
-          0.0237,
-          0.0243,
-          0.025,
-          0.0254,
-          0.0259,
-          0.0261,
-          0.0258,
-          0.0253
+          0.0065,
+          0.0064,
+          0.0062
         ],
         "ic90_hi": [
-          0.0381,
-          0.038,
-          0.0374,
-          0.0375,
-          0.0385,
-          0.038,
-          0.0384,
-          0.039
+          0.0148,
+          0.0151,
+          0.0152
+        ]
+      },
+      "Villepin": {
+        "mean": [
+          0.0203,
+          0.0202,
+          0.0203
+        ],
+        "ic90_lo": [
+          0.0143,
+          0.0137,
+          0.0136
+        ],
+        "ic90_hi": [
+          0.0279,
+          0.0284,
+          0.0283
         ]
       },
       "Zemmour": {
         "mean": [
-          0.0419,
-          0.0423,
-          0.043,
-          0.0431,
-          0.0439,
-          0.0441,
-          0.044,
-          0.0441
+          0.0503,
+          0.0501,
+          0.0502
         ],
         "ic90_lo": [
-          0.0333,
-          0.0341,
-          0.0353,
-          0.0352,
-          0.0361,
-          0.0363,
-          0.0362,
-          0.0358
+          0.0377,
+          0.0359,
+          0.0356
         ],
         "ic90_hi": [
-          0.0519,
-          0.0514,
-          0.0516,
-          0.0521,
-          0.0527,
-          0.0526,
-          0.0527,
-          0.0532
+          0.0651,
+          0.0674,
+          0.0679
         ]
       }
     }
   },
   "polls": [
     {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Arthaud",
       "part": 0.01,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Attal",
+      "part": 0.05,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Dupont-Aignan",
-      "part": 0.035,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Glucksmann",
-      "part": 0.155,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Le Pen",
-      "part": 0.385,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Mélenchon",
-      "part": 0.19,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Philippe",
-      "part": 0.155,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Roussel",
-      "part": 0.03,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-11",
-      "institut": "Elabe",
-      "slot": "Zemmour",
-      "part": 0.04,
-      "notice": "Elabe 10-11 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
-      "slot": "Arthaud",
       "part": 0.01,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
-      "slot": "Dupont-Aignan",
-      "part": 0.035,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Glucksmann",
-      "part": 0.13,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+      "part": 0.1,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Le Pen",
-      "part": 0.36,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+      "part": 0.31,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Lisnard",
+      "part": 0.16,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Mélenchon",
-      "part": 0.2,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
-      "slot": "Philippe",
-      "part": 0.19,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
-      "slot": "Roussel",
-      "part": 0.03,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-30",
-      "institut": "Ifop",
-      "slot": "Zemmour",
-      "part": 0.045,
-      "notice": "Ifop 27-30 novembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Arthaud",
-      "part": 0.01,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Dupont-Aignan",
-      "part": 0.03,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Glucksmann",
-      "part": 0.155,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Le Pen",
-      "part": 0.35,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Mélenchon",
-      "part": 0.2,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
-      "slot": "Philippe",
       "part": 0.17,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Philippe",
+      "part": 0.06,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Retailleau",
+      "part": 0.04,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Riner",
+      "part": 0.01,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Roussel",
-      "part": 0.035,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+      "part": 0.01,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     },
     {
-      "date_fin": "2026-12-09",
-      "institut": "Ifop",
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
+      "slot": "Villepin",
+      "part": 0.02,
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    {
+      "date_fin": "2026-12-03",
+      "institut": "Harris Interactive",
       "slot": "Zemmour",
       "part": 0.05,
-      "notice": "Ifop 7-9 décembre (WP)",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Arthaud",
-      "part": 0.01,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Dupont-Aignan",
-      "part": 0.02,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Glucksmann",
-      "part": 0.12,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Le Pen",
-      "part": 0.4,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Mélenchon",
-      "part": 0.22,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Philippe",
-      "part": 0.16,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Roussel",
-      "part": 0.03,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
-    },
-    {
-      "date_fin": "2026-11-17",
-      "institut": "YouGov",
-      "slot": "Zemmour",
-      "part": 0.04,
-      "notice": "YouGov 12-17 novembre (WP)",
-      "notice_url": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+      "notice": "Harris Interactive 2-3 décembre (WP)",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
     }
   ]
 }
