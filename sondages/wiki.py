@@ -211,6 +211,9 @@ def _top_level_split(s: str):
 _FILE_NS = re.compile(r"\s*:?\s*(fichier|file|image)\s*:", re.I)
 
 
+_TAG = re.compile(r"</?[a-z][^<>]*>", re.I)
+
+
 def _desamorce(raw: str) -> tuple[str, str | None, list[str], set[str]]:
     """Désamorce les templates connus ; renvoie (texte, URL externe, noms des
     wikiliens internes DANS L'ORDRE, noms des templates INCONNUS restants).
@@ -261,7 +264,12 @@ def _desamorce(raw: str) -> tuple[str, str | None, list[str], set[str]]:
     ext = code.filter_external_links()
     url = str(ext[0].url) if ext else None
     links = code.filter_wikilinks()
-    text = re.sub(r"\s+", " ", code.strip_code().strip())
+    # `strip_code` laisse tel quel un tag JAMAIS REFERMÉ : l'en-tête 2026-12-25
+    # « Tondelier<br><small>(LE)<br><small></small> » donnait un candidat
+    # « Tondelier <small> » distinct de Tondelier (56 lignes, spatial-pooling
+    # bloqué). Seuls les tags sont visés : « <0,5 » n'est pas touché.
+    text = _TAG.sub(" ", code.strip_code())
+    text = re.sub(r"\s+", " ", text).strip()
     if len(links) > 1 and "/" in text:
         linked_names = [_link_name(l) for l in links]
     else:

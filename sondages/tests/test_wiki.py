@@ -10,7 +10,7 @@ from sondages.wiki import (
     _MONTHS, _parse_dates, _top_level_split, _desamorce, parse_wikitables,
     extract_notices, build_dataset,
 )
-from sondages import schema
+from sondages import schema, wiki
 
 
 def test_months_index_correct():
@@ -581,3 +581,22 @@ def test_corrige_dates_apres_scrutin():
     out, _ = corrige_dates_apres_scrutin(ancien, nouveau, "2022")
     assert out.loc[0, ["date_debut", "date_fin", "date_notice"]].tolist() == ["2021-12-28", "2021-12-31", "2021-12-31"]
     assert out.loc[1, "date_fin"] == "2022-03-03"     # date plausible jamais touchée
+
+
+def test_balise_jamais_refermee_dans_un_en_tete():
+    """Page 2027 au 2026-12-25 : un `<small>` sans fermeture créait un candidat
+    « Tondelier <small> », distinct de Tondelier."""
+    brut = ('[[Marine Tondelier|Tondelier]]<br><small>([[Les Écologistes|LE]])'
+            '<br><small></small>')
+    assert wiki._header_names([wiki._parse_cell(brut)]) == ["Tondelier"]
+    assert wiki._parse_cell("<0,5")["text"] == "<0,5"
+
+
+def test_balise_mal_fermee_ne_triple_pas_l_hypothese():
+    """Ifop 13-16 nov. 2026 : le « / » du `</small>` orphelin faisait lire la
+    cellule « Autres » comme une alternative « A / B », et le même bulletin
+    sortait trois fois (variante_1, _alt_Riner, _alt_Ruffin)."""
+    c = wiki._parse_cell("4<br><small>'''[[Teddy Riner|Riner]]'''</small><hr>"
+                         "2<br><small>'''[[François Ruffin|Ruffin]]</small>'''")
+    assert len(c["linked_names"]) == 1
+    assert [e["linked_names"] for e in c["entries"]] == [["Riner"], ["Ruffin"]]
