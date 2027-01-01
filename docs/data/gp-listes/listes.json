@@ -147,24 +147,6 @@
   {
    "date": "2026-03-22",
    "type": "entree",
-   "id": "78307d1e",
-   "candidats": [
-    "Arthaud",
-    "Bardella",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Mélenchon",
-    "Philippe",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "libelle": "avec Bardella, Tondelier, sans Attal, Le Pen, Lisnard, Riner, Villepin"
-  },
-  {
-   "date": "2026-03-22",
-   "type": "entree",
    "id": "04966243",
    "candidats": [
     "Arthaud",
@@ -179,6 +161,24 @@
     "Zemmour"
    ],
    "libelle": "avec Bardella, Tondelier, sans Le Pen, Lisnard, Philippe, Riner, Villepin"
+  },
+  {
+   "date": "2026-03-22",
+   "type": "entree",
+   "id": "78307d1e",
+   "candidats": [
+    "Arthaud",
+    "Bardella",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Mélenchon",
+    "Philippe",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "avec Bardella, Tondelier, sans Attal, Le Pen, Lisnard, Riner, Villepin"
   },
   {
    "date": "2026-03-22",
@@ -297,25 +297,6 @@
   {
    "date": "2026-07-10",
    "type": "entree",
-   "id": "26fa8eae",
-   "candidats": [
-    "Arthaud",
-    "Attal",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Mélenchon",
-    "Philippe",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "libelle": "avec Tondelier, sans Lisnard, Riner, Villepin"
-  },
-  {
-   "date": "2026-07-10",
-   "type": "entree",
    "id": "39fd3710",
    "candidats": [
     "Arthaud",
@@ -333,13 +314,14 @@
   },
   {
    "date": "2026-07-10",
-   "type": "sortie",
-   "id": "78307d1e",
+   "type": "entree",
+   "id": "26fa8eae",
    "candidats": [
     "Arthaud",
-    "Bardella",
+    "Attal",
     "Dupont-Aignan",
     "Glucksmann",
+    "Le Pen",
     "Mélenchon",
     "Philippe",
     "Retailleau",
@@ -347,7 +329,7 @@
     "Tondelier",
     "Zemmour"
    ],
-   "libelle": "avec Bardella, Tondelier, sans Attal, Le Pen, Lisnard, Riner, Villepin"
+   "libelle": "avec Tondelier, sans Lisnard, Riner, Villepin"
   },
   {
    "date": "2026-07-10",
@@ -367,6 +349,24 @@
     "Zemmour"
    ],
    "libelle": "avec Bardella, Tondelier, sans Le Pen, Lisnard, Riner, Villepin"
+  },
+  {
+   "date": "2026-07-10",
+   "type": "sortie",
+   "id": "78307d1e",
+   "candidats": [
+    "Arthaud",
+    "Bardella",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Mélenchon",
+    "Philippe",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "avec Bardella, Tondelier, sans Attal, Le Pen, Lisnard, Riner, Villepin"
   },
   {
    "date": "2026-09-03",
@@ -768,6 +768,24 @@
   {
    "date": "2026-11-16",
    "type": "sortie",
+   "id": "1e7ab50b",
+   "candidats": [
+    "Arthaud",
+    "Attal",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Mélenchon",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "avec Tondelier, sans Lisnard, Philippe, Riner, Villepin"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "sortie",
    "id": "bd11f4f6",
    "candidats": [
     "Arthaud",
@@ -785,24 +803,6 @@
     "Zemmour"
    ],
    "libelle": "avec Bouamrane, Tondelier, sans Riner, Villepin"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "sortie",
-   "id": "1e7ab50b",
-   "candidats": [
-    "Arthaud",
-    "Attal",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Mélenchon",
-    "Retailleau",
-    "Roussel",
-    "Tondelier",
-    "Zemmour"
-   ],
-   "libelle": "avec Tondelier, sans Lisnard, Philippe, Riner, Villepin"
   },
   {
    "date": "2026-11-17",
@@ -886,22 +886,6 @@
   {
    "date": "2026-12-09",
    "type": "entree",
-   "id": "9dd80565",
-   "candidats": [
-    "Arthaud",
-    "Dupont-Aignan",
-    "Glucksmann",
-    "Le Pen",
-    "Mélenchon",
-    "Philippe",
-    "Roussel",
-    "Zemmour"
-   ],
-   "libelle": "sans Attal, Lisnard, Retailleau, Riner, Villepin"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "entree",
    "id": "ec2cf9b9",
    "candidats": [
     "Arthaud",
@@ -922,22 +906,19 @@
   },
   {
    "date": "2026-12-09",
-   "type": "sortie",
-   "id": "0a2f81fb",
+   "type": "entree",
+   "id": "9dd80565",
    "candidats": [
     "Arthaud",
-    "Attal",
     "Dupont-Aignan",
     "Glucksmann",
     "Le Pen",
-    "Lisnard",
     "Mélenchon",
-    "Retailleau",
+    "Philippe",
     "Roussel",
-    "Tondelier",
     "Zemmour"
    ],
-   "libelle": "avec Tondelier, sans Philippe, Riner, Villepin"
+   "libelle": "sans Attal, Lisnard, Retailleau, Riner, Villepin"
   },
   {
    "date": "2026-12-09",
@@ -957,6 +938,25 @@
     "Zemmour"
    ],
    "libelle": "avec Tondelier, sans Attal, Riner, Villepin"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "sortie",
+   "id": "0a2f81fb",
+   "candidats": [
+    "Arthaud",
+    "Attal",
+    "Dupont-Aignan",
+    "Glucksmann",
+    "Le Pen",
+    "Lisnard",
+    "Mélenchon",
+    "Retailleau",
+    "Roussel",
+    "Tondelier",
+    "Zemmour"
+   ],
+   "libelle": "avec Tondelier, sans Philippe, Riner, Villepin"
   },
   {
    "date": "2026-12-11",
