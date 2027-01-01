@@ -600,3 +600,38 @@ def test_balise_mal_fermee_ne_triple_pas_l_hypothese():
                          "2<br><small>'''[[François Ruffin|Ruffin]]</small>'''")
     assert len(c["linked_names"]) == 1
     assert [e["linked_names"] for e in c["entries"]] == [["Riner"], ["Ruffin"]]
+
+
+# --- Refonte des tableaux du 2027-01-01 : 70 sondages sur 70 perdus ----------
+_TABLEAU_2027 = """{| class="wikitable"
+|+ {{date|Octobre-Décembre 2026}}
+! rowspan=2 | Sondeur
+! rowspan=2 | Date
+! rowspan=2 | Échantillon
+! [[Jean-Luc Mélenchon|Mélenchon]]
+! [[Marine Le Pen|Le Pen]]
+|- style="line-height:5px;"
+| {{Infobox Parti politique français/couleurs|LFI}} |
+| {{Infobox Parti politique français/couleurs|RN}} |
+|-
+| [https://www.commission-des-sondages.fr/files/notices/2026/decembre/1-x.pdf Ifop]
+| 14-16 décembre
+| 1000
+| 45
+| 55
+|}"""
+
+
+def test_legende_collee_aux_en_tetes():
+    (grid, _, _), = wiki.parse_wikitables_avec_legende(_TABLEAU_2027)
+    recs = wiki.extract_notices(grid, "Premier tour", None, [], "2026")
+    assert {r["candidat"]: r["intention"] for r in recs} == {"Mélenchon": 45, "Le Pen": 55}
+
+
+def test_tableau_en_commentaire_ignore():
+    assert wiki.parse_wikitables_avec_legende(f"<!--{_TABLEAU_2027}-->") == []
+
+
+def test_dates_a_cheval_avec_deux_annees():
+    assert wiki._parse_dates("30 décembre 2026 - 4 janvier 2027") == ("2026-12-30", "2027-01-04")
+    assert wiki._parse_dates("29 décembre - 3 janvier", "2027") == ("2026-12-29", "2027-01-03")

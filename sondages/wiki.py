@@ -355,6 +355,11 @@ def _split_row_cells(line_block: str) -> list[str]:
     cells, marker = [], None
     for line in line_block.split("\n"):
         line = line.rstrip()
+        if line[:2] == "|+":
+            # Légende du tableau, pas une cellule. Sans `|-` avant les en-têtes
+            # (page 2027 depuis le 2027-01-01), elle fixait `marker` à « | » et
+            # toute la ligne des candidats (« ! ») était jetée.
+            continue
         if line[:1] in ("!", "|") and line[:2] not in ("|-", "|}"):
             marker = marker or line[0]
             if line[0] != marker:
@@ -421,6 +426,8 @@ def parse_wikitables_with_titles(section_wikitext: str) -> list[tuple[list[list[
 def parse_wikitables_avec_legende(section_wikitext: str
                                   ) -> list[tuple[list[list[dict]], str | None, tuple[str, int] | None]]:
     """Comme `parse_wikitables_with_titles`, + (année, mois) de la légende."""
+    # Un tableau en commentaire (gabarit du mois à venir) n'est pas publié.
+    section_wikitext = re.sub(r"<!--.*?-->", "", section_wikitext, flags=re.S)
     titres = [(m.start(), m.group(1).strip()) for m in _BOITE_TITRE.finditer(section_wikitext)]
     out = []
     for m in re.finditer(r"\{\|.*?\n\|\}", section_wikitext, re.S):
@@ -443,12 +450,12 @@ def _parse_dates(raw: str, year_hint: str | None = None,
     """« 22-24 juin 2026 », « 9 - 10 juillet 2026 », « 7-8 juillet » (année
     souvent ABSENTE du texte -> `year_hint`, tiré de l'URL de la notice qui
     contient toujours .../AAAA/mois/...), « 29 juin-2 juillet 2021 » (à cheval
-    sur deux mois), « 5 juin 2026 »."""
+    sur deux mois), « 30 décembre 2026 - 4 janvier 2027 », « 5 juin 2026 »."""
     raw = re.sub(r"\s+", " ", raw.strip())
     # à cheval sur deux mois : essayé EN PREMIER, sinon le motif "même mois"
     # ci-dessous matche juste le premier jour et ignore silencieusement la
     # fin de plage (et son année, si elle n'est là que sur le 2e mois).
-    m = re.match(r"(\d{1,2})\s+([A-Za-zà-ÿ]+)\.?\s*(?:[-–]|au)\s*"
+    m = re.match(r"(\d{1,2})\s+([A-Za-zà-ÿ]+)\.?(?:\s+\d{4})?\s*(?:[-–]|au)\s*"
                 r"(\d{1,2})\s+([A-Za-zà-ÿ]+)\.?(?:\s+(\d{4}))?", raw)
     if m:
         d1, mois1, d2, mois2, an = m.groups()
